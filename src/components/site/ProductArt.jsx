@@ -3,7 +3,7 @@ import React from "react";
 export function ProductArt({ p, className = "" }) {
   if (p.frame === "triptych") {
     return (
-      <div className={bg-[#FAF8F5] border border-[#E5DDCF] p-3 sm:p-4 ${className}}>
+      <div className={bg-stone-50 border border-stone-200 p-3 sm:p-4 ${className}}>
         <div className="grid grid-cols-3 gap-2 sm:gap-3">
           {p.triptych.map((a, i) => (
             <div key={i} className="relative aspect-[3/4] overflow-hidden">
@@ -20,7 +20,7 @@ export function ProductArt({ p, className = "" }) {
   }
 
   return (
-    <div className={bg-[#FAF8F5] border border-[#E5DDCF] p-3 sm:p-4 ${className}}>
+    <div className={bg-stone-50 border border-stone-200 p-3 sm:p-4 ${className}}>
       <div className={relative aspect-[4/3] overflow-hidden ${p.frame}}>
         <img
           src={p.texture}
