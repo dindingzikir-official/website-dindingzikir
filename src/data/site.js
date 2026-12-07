@@ -91,7 +91,7 @@ export const PRODUCTS = [
         medium: "Tinta sepia di kanvas linen bertekstur — harmoni triptych",
         desc: "Tiga zikir utama — Subhanallah, Alhamdulillah, Allahu Akbar — dirancang untuk dinding panjang ruang tamu atau koridor rumah.",
         base: 1150000,
-        texture: "/images/tex_washi.jpeg",
+        texture: "/images/tex_sepia_triptych.jpeg",
         frame: "sepia",
         art: "text-[#4A3B2A]",
         seal: null,
