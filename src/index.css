@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --washi: #f8f6f0;
+    --sand: #f2ece1;
+    --ink: #1f1d1b;
+    --clay: #9d5438;
+    --hairline: #e5ddcf;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+html.lenis,
+html.lenis body {
+    height: auto;
+}
+.lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+}
+
+body {
+    margin: 0;
+    background: var(--washi);
+    color: var(--ink);
+    font-family: "Plus Jakarta Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* film grain — seluruh halaman terasa seperti kertas handmade */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    pointer-events: none;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+img {
+    display: block;
+}
+
+.font-display {
+    font-family: "Cormorant Garamond", Georgia, serif;
+}
+.font-arabic {
+    font-family: "Amiri", "Traditional Arabic", serif;
+}
+.font-mono-meta {
+    font-family: "IBM Plex Mono", monospace;
+}
+
+::selection {
+    background: #9d5438;
+    color: #f8f6f0;
+}
+
+@keyframes marquee {
+    to {
+        transform: translateX(-50%);
+    }
+}
+.marquee-track {
+    animation: marquee 48s linear infinite;
+}
+.marquee:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+/* kaligrafi relief plester — timbul dengan bayangan alami */
+.art-relief {
+    color: #e9e3d8;
+    text-shadow:
+        2px 3px 5px rgba(31, 29, 27, 0.35),
+        -1px -1px 1px rgba(255, 255, 255, 0.45);
+}
+
+.link-draw {
+    position: relative;
+}
+.link-draw::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 100%;
+    height: 1px;
+    background: currentColor;
+    transform: scaleX(0.35);
+    transform-origin: left;
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.link-draw:hover::after {
+    transform: scaleX(1);
+}

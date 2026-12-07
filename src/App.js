@@ -1,0 +1,71 @@
+import { useEffect, Component } from "react";
+import Lenis from "lenis";
+import "@/App.css";
+import Nav from "@/components/site/Nav";
+import Hero from "@/components/site/Hero";
+import Marquee from "@/components/site/Marquee";
+import Filosofi from "@/components/site/Filosofi";
+import CtaBand from "@/components/site/CtaBand";
+import Katalog from "@/components/site/Katalog";
+import Galeri from "@/components/site/Galeri";
+import Testimoni from "@/components/site/Testimoni";
+import Footer from "@/components/site/Footer";
+
+class ErrorBoundary extends Component {
+    constructor(props) {
+        super(props);
+        this.state = { err: false };
+    }
+    static getDerivedStateFromError() {
+        return { err: true };
+    }
+    render() {
+        return this.state.err ? (
+            <div className="p-10 font-display text-2xl">Terjadi kesalahan. Muat ulang halaman.</div>
+        ) : (
+            this.props.children
+        );
+    }
+}
+
+function Site() {
+    useEffect(() => {
+        const lenis = new Lenis({ lerp: 0.09, smoothWheel: true });
+        window.__lenis = lenis;
+        let raf;
+        const loop = (t) => {
+            lenis.raf(t);
+            raf = requestAnimationFrame(loop);
+        };
+        raf = requestAnimationFrame(loop);
+        return () => {
+            cancelAnimationFrame(raf);
+            lenis.destroy();
+            window.__lenis = null;
+        };
+    }, []);
+
+    return (
+        <div className="bg-[#F8F6F0] text-[#1F1D1B] min-h-screen">
+            <Nav />
+            <main>
+                <Hero />
+                <Marquee />
+                <Filosofi />
+                <CtaBand />
+                <Katalog />
+                <Galeri />
+                <Testimoni />
+            </main>
+            <Footer />
+        </div>
+    );
+}
+
+export default function App() {
+    return (
+        <ErrorBoundary>
+            <Site />
+        </ErrorBoundary>
+    );
+}
