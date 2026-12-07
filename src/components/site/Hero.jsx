@@ -95,14 +95,15 @@ export default function Hero() {
                             className="relative bg-[#FAF8F5] border border-[#E5DDCF] p-3 shadow-[0_30px_60px_-30px_rgba(31,29,27,0.25)]"
                         >
                             <div className="overflow-hidden">
-                                <motion.img
-                                    src="/images/hero_room.jpeg"
-                                    alt="Kamar tidur bernuansa wabi-sabi dengan karya kaligrafi dindingzikir"
-                                    initial={{ scale: 1.12 }}
-                                    animate={{ scale: 1 }}
-                                    transition={{ duration: 1.6, ease: EASE, delay: 0.55 }}
-                                    className="w-full aspect-[4/5] object-cover"
-                                />
+                                <video
+  src="/images/hero_room.mp4"
+  poster="/images/hero_room.jpeg"
+  autoPlay
+  loop
+  muted
+  playsInline
+  className="w-full aspect-[4/5] object-cover"
+/>
                             </div>
                         </motion.div>
                         <EnsoMark animate className="absolute -top-12 -left-12 w-28 h-28 hidden sm:block" />
