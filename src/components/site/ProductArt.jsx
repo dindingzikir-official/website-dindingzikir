@@ -38,3 +38,5 @@ export function ProductArt({ p, className = "" }) {
     </div>
   );
 }
+
+export default ProductArt;
