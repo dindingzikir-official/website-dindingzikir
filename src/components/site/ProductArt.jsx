@@ -1,47 +1,39 @@
-import { TRIPTYCH } from "@/data/site";
+import React from "react";
 
-export default function ProductArt({ p, className = "" }) {
-    if (p.frame === "sepia") {
-        return (
-            <div className={`bg-[#FAF8F5] border border-[#E5DDCF] p-3 sm:p-4 ${className}`}>
-                <div className="grid grid-cols-3 gap-2 sm:gap-3">
-                    {TRIPTYCH.map((ar) => (
-                        <div key={ar} className="relative aspect-[3/4] overflow-hidden">
-                            <img
-                                src={p.texture}
-                                alt=""
-                                className="absolute inset-0 w-full h-full object-cover sepia-[0.55] brightness-[0.97] transition-transform duration-1000 group-hover:scale-[1.04]"
-                            />
-                           
-                            </div>
-                        </div>
-                    ))}
-                </div>
-            </div>
-        );
-    }
-
-    const relief = p.art === "relief";
-    const long = p.arabic.length > 20;
-
+export function ProductArt({ p }) {
+  if (p.triptych) {
     return (
-        <div className={`bg-[#FAF8F5] border border-[#E5DDCF] p-3 sm:p-4 ${className}`}>
-            <div className={`relative aspect-[4/3] overflow-hidden ${p.frame}`}>
-                <img
-                    src={p.texture}
-                    alt={`Karya kaligrafi ${p.name}`}
-                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-[1.04]"
-                />
-                
-                    {p.seal && (
-                        <span
-                            aria-hidden="true"
-                            className="absolute bottom-5 right-5 w-5 h-5 rounded-[3px] shadow-sm"
-                            style={{ background: p.seal }}
-                        />
-                    )}
-                </div>
+      <div className="relative aspect-[4/3] w-full bg-[#EFECE6] p-4 sm:p-8 flex items-center justify-center overflow-hidden">
+        <div className="grid grid-cols-3 gap-2.5 sm:gap-5 w-full max-w-[90%]">
+          {p.triptych.map((a, idx) => (
+            <div
+              key={idx}
+              className="relative aspect-[3/4] bg-[#F7F5F0] border border-[#2C2A29]/25 shadow-sm overflow-hidden"
+            >
+              <img
+                src={p.image}
+                alt={${p.title} ${idx + 1}}
+                className="w-full h-full object-cover"
+              />
             </div>
+          ))}
         </div>
+      </div>
     );
+  }
+
+  return (
+    <div className="relative aspect-[4/3] w-full bg-[#EFECE6] overflow-hidden">
+      <img
+        src={p.image}
+        alt={p.title}
+        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+      />
+      {p.seal && (
+        <span className="absolute bottom-4 right-4 w-6 h-6 border border-[#A63A2A]/70 text-[#A63A2A]/80 font-arabic text-xs flex items-center justify-center select-none">
+          ذِكْر
+        </span>
+      )}
+    </div>
+  );
 }
