@@ -26,7 +26,7 @@ export default function Katalog() {
                     </Reveal>
                     <Reveal delay={0.1} className="lg:col-span-5 lg:pt-3">
                         <p className="text-sm sm:text-base text-[#5C5650] leading-relaxed max-w-md">
-                            Tersedia ukuran 30×40, 50×70, 60×90 cm, atau custom. Tekan{" "}
+                            Tersedia ukuran 20x20, 30×40, 50×70, 60×90 cm, atau custom. Tekan{" "}
                             <span className="text-[#1F1D1B] font-medium">Pesan</span> untuk menyusun pesanan, atau
                             ikon chat untuk tanya langsung.
                         </p>
