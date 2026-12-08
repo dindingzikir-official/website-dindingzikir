@@ -18,12 +18,12 @@ export function ProductArt({ p, className = "" }) {
 
   return (
     <div className={"bg-stone-50 border border-stone-200 p-3 sm:p-4 " + className}>
-      <div className={"relative aspect-[4/3] overflow-hidden " + (p.frame || "")}>
+      <div className={"relative " + (p.frame || "")}>
         <img
           src={p.texture}
           alt={p.name}
           style={{ filter: "none", opacity: 1 }}
-          className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-[1.04]"
+          className="absolute inset-0 w-full h-auto object-contain transition-transform duration-1000 group-hover:scale-[1.04]"
         />
         {p.seal && (
           <span
