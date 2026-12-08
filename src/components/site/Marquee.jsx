@@ -1,21 +1,16 @@
-import { ZIKR } from "@/data/site";
-
 function Row() {
     return (
         <div className="flex items-center shrink-0">
-            {ZIKR.map((z) => (
-                <span key={z.latin} className="flex items-center shrink-0">
-                    <span dir="rtl" className="font-arabic text-xl sm:text-2xl text-[#1F1D1B] px-8 whitespace-nowrap">
-                        {z.ar}
-                    </span>
-                    <span className="font-mono-meta text-[11px] tracking-[0.3em] uppercase text-[#8C847A] whitespace-nowrap">
-                        {z.latin}
-                    </span>
-                    <span className="px-8 text-[#9D5438]" aria-hidden="true">
-                        •
-                    </span>
-                </span>
-            ))}
+            {["Dilukis Tangan", "Bisa Custom Nama", "Siap Kirim", "Kartu Doa Tulisan Tangan", "Tasbih Kayu", "Mulai Rp 295.000"].map((t) => (
+  <span key={t} className="flex items-center shrink-0">
+    <span className="font-mono-meta text-[11px] tracking-[0.3em] uppercase text-[#8C847A] whitespace-nowrap px-8">
+      {t}
+    </span>
+    <span className="px-8 text-[#9D5438]" aria-hidden="true">
+      -
+    </span>
+  </span>
+))}
         </div>
     );
 }
