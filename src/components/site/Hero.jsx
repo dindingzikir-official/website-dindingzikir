@@ -28,7 +28,7 @@ export default function Hero() {
                         className="font-mono-meta text-[11px] sm:text-xs tracking-[0.3em] uppercase text-[#8C847A] flex items-center gap-3"
                     >
                         <span className="w-2 h-2 rounded-full bg-[#9D5438]" />
-                        Seni dinding zikir buatan tangan
+                        Hampers & Hadiah Doa - Handmade
                         <span dir="rtl" className="font-arabic text-base normal-case tracking-normal text-[#9D5438]">
                             ذِكْر
                         </span>
@@ -39,9 +39,10 @@ export default function Hero() {
                             delay={0.2}
                             lines={[
                                 <>
-                                    Zikir yang <em className="text-[#9D5438]">menetap</em>
-                                </>,
-                                <>di dinding rumah.</>,
+  Hampers <em className="text-[#9D5438]">Zikir.</em>
+</>,
+<>Hadiah yang didoakan,</>,
+<>bukan cuma dibungkus.</>,
                             ]}
                         />
                     </h1>
@@ -52,8 +53,7 @@ export default function Hero() {
                         transition={{ duration: 0.9, delay: 0.7, ease: EASE }}
                         className="text-sm sm:text-base text-[#5C5650] leading-relaxed max-w-md pt-7"
                     >
-                        Kaligrafi kalimat zikir di atas tekstur alami: kayu, tanah liat, kertas serat.
-                        Sederhana, tak sempurna, dan menenangkan setiap kali dipandang.
+                        Satu lukisan kaligrafi mini dilukis tangan, tasbih kayu, dan kartu doa tulisan tangan. Siap kirim untuk Ramadan, Idul Fitri, pernikahan, dan kelahiran.
                     </motion.p>
 
                     <motion.div
@@ -69,7 +69,7 @@ export default function Hero() {
                             rel="noopener noreferrer"
                             className="group inline-flex items-center gap-3 bg-[#1F1D1B] text-[#F8F6F0] px-7 py-4 text-sm tracking-wide hover:bg-[#9D5438] transition-colors duration-500"
                         >
-                            Pesan Sekarang
+                            Pesan Hampers
                             <WaIcon className="w-4 h-4 transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                         </a>
                         <a
@@ -81,7 +81,7 @@ export default function Hero() {
                             }}
                             className="link-draw text-sm tracking-wide text-[#1F1D1B] pb-1"
                         >
-                            Lihat Katalog
+                            Lihat Lukisan Dinding
                         </a>
                     </motion.div>
                 </div>
