@@ -22,7 +22,7 @@ export function ProductArt({ p, className = "" }) {
         <img
           src={p.texture}
           alt={p.name}
-          style={{ filter: "none", opacity: 1 }}
+          style={{ filter: "saturate(1.4) contrast(1.1) sepia(0.15)", opacity: 1 }}
           className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-[1.04]"
         />
         {p.seal && (
