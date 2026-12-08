@@ -13,8 +13,8 @@ const POINTS = [
     },
     {
         n: "03",
-        t: "Pengingat yang menetap",
-        d: "Bukan sekadar hiasan. Setiap kali pandangan singgah di dinding, ada satu kalimat zikir yang menyapa dan mengingatkan.",
+        t: "Spons Saksi",
+        d: "Setiap karya dikirim bersama spons yg melukisnya.Karena lukisan tanpa saksi, itu cuma gambar.",
     },
 ];
 
