@@ -18,7 +18,7 @@ export function ProductArt({ p, className = "" }) {
 
   return (
     <div className={"bg-stone-50 border border-stone-200 p-3 sm:p-4 " + className}>
-      <div className={"relative " + (p.frame || "")}>
+      <div className={"relative aspect-[4/3] overflow-hidden " + (p.frame || "")}>
         <img
           src={p.texture}
           alt={p.name}
