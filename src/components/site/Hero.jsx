@@ -102,7 +102,7 @@ export default function Hero() {
   loop
   muted
   playsInline
-  className="w-full aspect-[16/10] object-cover"
+  className="w-full aspect-[9/16] object-cover"
 />
                             </div>
                         </motion.div>
