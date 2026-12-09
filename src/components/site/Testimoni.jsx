@@ -30,8 +30,10 @@ export default function Testimoni() {
                             <span aria-hidden="true" className="font-display text-5xl leading-none text-[#C97B54]">
                                 &ldquo;
                             </span>
-                            <p className="font-display italic text-lg sm:text-xl leading-relaxed pt-2">{t.quote}</p>
-                            <div className="mt-auto pt-8">
+                           <p className="font-display italic text-lg sm:text-xl leading-relaxed pt-4">
+  {t.quote || t.text || t.message}
+</p>
+<div className="mt-auto pt-8">
                                 <p
                                     data-testid={`testimonial-name-${i}`}
                                     className="font-mono-meta text-xs tracking-[0.2em] uppercase"
