@@ -1,21 +1,21 @@
 import { Reveal } from "./Reveal";
 
 const POINTS = [
-    {
-        n: "01",
-        t: "Tak sempurna, justru luhur",
-        d: "Retak halus, serat kertas, dan tekstur plester dibiarkan apa adanya. Setiap karya lahir dari tangan — tak ada dua yang sama persis.",
-    },
-    {
-        n: "02",
-        t: "Ruang yang bernapas",
-        d: "Kaligrafi diletakkan dengan banyak ruang kosong. Mata beristirahat, hati ikut tenang, ruangan tetap terasa lapang.",
-    },
-    {
-        n: "03",
-        t: "Spons Saksi",
-        d: "Setiap karya dikirim bersama spons yg melukisnya.Karena lukisan tanpa saksi, itu cuma gambar.",
-    },
+  {
+    n: "01",
+    t: "SIDQ / Kejujuran",
+    d: "Hadiah yang jujur, dari tangan yang jujur. Tidak ada yang disembunyikan, semua lahir dari ketulusan.",
+  },
+  {
+    n: "02",
+    t: "TADHIYAH / Pengorbanan",
+    d: "Setiap goresan adalah pengorbanan waktu, tenaga, dan hati. Karena hadiah terbaik selalu butuh pengorbanan.",
+  },
+  {
+    n: "03",
+    t: "WAFA / Kesetiaan",
+    d: "Hadiah yang setia menemani. Digantung di dinding, diingat di hati, tidak luntur walau waktu berjalan.",
+  },
 ];
 
 export default function Filosofi() {
