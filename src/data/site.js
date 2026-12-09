@@ -47,8 +47,7 @@ export const PRODUCTS = [
     arabic: "KHUSUS",
     name: "Hadiah Untuk Boss & Orang Spesial",
     medium: "Lukisan 20x20 cm + Box Kayu Jati - Untuk Meja Boss",
-    desc: "Karya Pertama MAHABBAH (Cinta) - Seri THE SACRED ALCHEMY OF LOVE. Custom Nama Boss + Kalimat Motivasi atau Sufistik. 
-    Hanya ada 1 di dunia, tidak ada duplikatnya.",
+    desc: "Karya Pertama MAHABBAH (Cinta) - Seri THE SACRED ALCHEMY OF LOVE. Custom Nama Boss + Kalimat Motivasi atau Sufistik. Hanya ada 1 di dunia, tidak ada duplikatnya.",
     base: 850000,
     texture: "/images/hampers-mahabbah.jpeg",
     frame: "border-[12px] border-[#26221E]",
