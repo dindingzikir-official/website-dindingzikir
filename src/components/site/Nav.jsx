@@ -24,7 +24,7 @@ export default function Nav() {
         <header className="fixed top-0 inset-x-0 z-50 bg-[#F8F6F0]/85 backdrop-blur-md border-b border-[#E5DDCF]">
             <div className="mx-auto max-w-7xl px-5 sm:px-8 h-16 lg:h-[72px] flex items-center justify-between gap-6">
                 <a href="#" onClick={goTop} data-testid="nav-brand" className="flex items-center gap-3">
-                    <EnsoMark className="w-8 h-8" />
+                    <img src="/images/logo-dz.png" alt="Dinding Zikir" className="h-10 w-auto" />
                     <span className="font-display text-xl sm:text-2xl tracking-wide">dindingzikir</span>
                     <span dir="rtl" className="font-arabic text-lg text-[#9D5438] hidden sm:inline pt-1">
                         ذِكْر
