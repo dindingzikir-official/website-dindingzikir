@@ -107,7 +107,7 @@ export const GALLERY = [
   {
     title: "Kamar Tidur",
     note: "MAHABBAH di kamar pink",
-    texture: "/images/mockup-mahabbah-kamar-pink.jpeg",
+    texture: "/images/mockup-mahabbah-ruangtidurpink.jpeg",
   },
   {
     title: "Sudut Tenang",
