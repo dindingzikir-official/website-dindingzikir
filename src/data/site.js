@@ -100,19 +100,29 @@ export const PRODUCTS = [
 
 export const GALLERY = [
   {
-    title: "Sudut salat",
-    note: "Lukisan di ruang tenang",
-    texture: "/images/hampers-sidq.jpeg",
+    title: "Ruang Kerja",
+    note: "MAHABBAH di meja kerja",
+    texture: "/images/mockup-mahabbah-ruangkerja.jpeg",
   },
   {
-    title: "Detail goresan",
-    note: "Tekstur cat & serat kayu",
-    texture: "/images/box-jati-2.jpeg",
+    title: "Kamar Tidur",
+    note: "MAHABBAH di kamar pink",
+    texture: "/images/mockup-mahabbah-kamar-pink.jpeg",
   },
   {
-    title: "Box Kayu Jati",
-    note: "Bisa dipakai lagi",
-    texture: "/images/box-jati-4.jpeg",
+    title: "Sudut Tenang",
+    note: "TADHIYAH di tempat tidur",
+    texture: "/images/mockup-tadhiyah-tempattidur.jpeg",
+  },
+  {
+    title: "Tepi Pantai",
+    note: "WAFA di tepi pantai",
+    texture: "/images/mockup-wafa-tepipantai.jpeg",
+  },
+  {
+    title: "Ruang Makan",
+    note: "SIDQ di ruang makan private",
+    texture: "/images/mockup-sidq-ruangmakan.jpeg",
   },
 ];
 export const TESTIMONI = [
