@@ -38,9 +38,9 @@ export default function Testimoni() {
                                     data-testid={`testimonial-name-${i}`}
                                     className="font-mono-meta text-xs tracking-[0.2em] uppercase"
                                 >
-                                    {t.name} · {t.city}
+                                    {t.name} · {t.role}
                                 </p>
-                                <p className="text-xs text-[#F8F6F0]/50 pt-1.5">{t.work}</p>
+                                <p className="text-xs text-[#F8F6F0]/50 pt-1.5">{t.product}</p>
                             </div>
                         </Reveal>
                     ))}
