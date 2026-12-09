@@ -115,3 +115,23 @@ export const GALLERY = [
     texture: "/images/box-jati-4.jpeg",
   },
 ];
+export const TESTIMONI = [
+  {
+    name: "Hamba Allah",
+    role: "Pembeli Hampers",
+    text: "MasyaAllah, lukisannya cantik banget. Box Kayu Jatinya juga kepake lagi buat perhiasan. Kado yang paling berkesan.",
+    product: "Hampers 1 Lukisan",
+  },
+  {
+    name: "Karyawan Corporate",
+    role: "Hadiah Untuk Boss",
+    text: "Kita pesen custom nama Boss + kalimat Motivasi. Bossnya sampe terharu, karena cuma ada satu di dunia. Ukuran 20x20 cm pas banget ditaruh di meja kerja.",
+    product: "Hadiah Untuk Boss",
+  },
+  {
+    name: "Pasangan Pengantin",
+    role: "Kado Nikahan",
+    text: "Dikasih Hampers 4 Lukisan lengkap. Ada sertifikat aslinya, ada kartu ucapan. Berasa banget premiumnya.",
+    product: "Hampers Lengkap 4 Lukisan",
+  },
+];
