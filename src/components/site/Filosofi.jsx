@@ -33,25 +33,25 @@ export default function Filosofi() {
                     <Reveal className="lg:col-span-5">
                         <div className="overflow-hidden bg-[#FAF8F5] border border-[#E5DDCF] p-2.5">
                             <img
-                                src="/images/filosofi_living.jpeg"
-                                alt="Koleksi dindingzikir di ruang tamu bernuansa wabi-sabi"
+                                src="/images/hampers_ruang.jpeg"
+                                alt="Hampers Dinding Zikir di ruang tamu"
                                 className="w-full aspect-[3/4] object-cover hover:scale-[1.03] transition-transform duration-1000"
                             />
                         </div>
                         <p className="font-mono-meta text-[11px] tracking-[0.2em] uppercase text-[#8C847A] pt-4">
-                            fig. 01 — Koleksi di ruang tamu
+                            fig. 01 — hampers SIDQ, TADHIYAH, WAFA
                         </p>
                     </Reveal>
 
                     <div className="lg:col-span-7 flex flex-col">
                         <Reveal>
                             <h2 className="font-display font-light text-[clamp(2.2rem,5vw,4rem)] leading-[1.05] tracking-tight">
-                                Wabi sabi: <em className="text-[#9D5438]">indah dalam</em> yang sederhana.
+                                Hampers yang: <em className="text-[#9D5438]">lahir dari</em> hati.
                             </h2>
                             <p className="text-sm sm:text-base text-[#5C5650] leading-relaxed max-w-xl pt-6">
-                                Di tengah hari yang serba cepat, rumah seharusnya menjadi tempat untuk pulang dan
-                                menenangkan diri. dindingzikir memadukan filosofi wabi sabi — keindahan pada
-                                ketidaksempurnaan dan tekstur alami — dengan kalimat zikir yang menenangkan jiwa.
+                              Bukan sekadar hadiah. Setiap paket Hampers Dinding Zikir dibuat dengan tangan, 
+                              ditulis dengan hati, dan diberi makna. SIDQ untuk kejujuran, TADHIYAH untuk pengorbanan, 
+                              WAFA untuk kesetiaan. Hadiah yang tidak hanya dilihat, tapi juga dirasakan.
                             </p>
                         </Reveal>
 
