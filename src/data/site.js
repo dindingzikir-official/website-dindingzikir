@@ -77,7 +77,7 @@ export const PRODUCTS = [
     medium: "2 Lukisan 20x20 cm + 2 Box Kayu Jati",
     desc: "2 Lukisan pilihan + 2 Box Kayu Jati yang bisa dipakai lagi untuk perhiasan, skincare & aksesoris. + 2 Sertifikat Asli + 2 Kartu Ucapan + Serutan Kayu Aromatherapy + 2 Kartu Storytelling + Spons Bukti Keaslian. BISA CUSTOM: Kalimat MOTIVASI & SUFISTIK (Muhasabah) sesuai request. Cocok untuk Hadiah CEO, Ultah, Peresmian, Nikahan & Corporate.",
     base: 1550000,
-    texture: "/images/box-jati-2.jpeg",
+    texture: "/images/hampers-tadhiyah.jpeg",
     frame: "border-[12px] border-[#26221E]",
     art: "text-[#1F1D1B]",
     seal: "TADHIYAH",
