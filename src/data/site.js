@@ -40,14 +40,28 @@ export const ZIKR = [
 export const TRIPTYCH = ["سُبْحَانَ ٱللَّٰهِ", "ٱلْحَمْدُ لِلَّٰهِ", "ٱللَّٰهُ أَكْبَرُ"];
 
 export const PRODUCTS = [
-   {
+     {
+    id: "custom-boss",
+    series: "Custom Spesial",
+    tag: "BISA CUSTOM NAMA - KHUSUS",
+    arabic: "KHUSUS",
+    name: "Hadiah Untuk Boss & Orang Spesial",
+    medium: "Custom Nama + Kalimat Motivasi / Sufistik",
+    desc: "Karyawan mau kasih hadiah buat Bossnya? Udah ada Namanya. Khusus. Kita buatkan Lukisan Kaligrafi dengan Kata MOTIVASI atau SUFISTIK (Muhasabah) yang sesuai karakter Boss kamu. Box Kayu Jati diukir Nama + Tanggal + Pesan Khusus. Bukan hadiah pasaran. Satu-satunya di dunia, cuma untuk dia. Cocok untuk Hadiah CEO, Ultah Boss, Peresmian Kantor, Promosi Jabatan & Perpisahan.",
+    base: 850000,
+    texture: "/images/hampers-sidq.jpeg",
+    frame: "border-[12px] border-[#26221E]",
+    art: "text-[#1F1D1B]",
+    seal: "KHUSUS",
+  },
+  {
     id: "paket-1",
     series: "Hampers",
     tag: "Paket 1",
     arabic: "SIDQ",
     name: "Hampers 1 Lukisan",
     medium: "1 Lukisan + Box Kayu Jati",
-    desc: "1 Lukisan pilihan (SIDQ / TADHIYAH / WAFA / MAHABBAH) + 1 Box Kayu Jati yang bisa dipakai lagi untuk perhiasan, skincare & aksesoris. + Sertifikat Asli + Kartu Ucapan + Serutan Kayu Aromatherapy + Kartu Storytelling + Spons Bukti Keaslian.",
+    desc: "1 Lukisan pilihan (SIDQ / TADHIYAH / WAFA / MAHABBAH) + 1 Box Kayu Jati yang bisa dipakai lagi untuk perhiasan, skincare & aksesoris. + Sertifikat Asli + Kartu Ucapan + Serutan Kayu Aromatherapy + Kartu Storytelling + Spons Bukti Keaslian. BISA CUSTOM: Kalimat MOTIVASI & SUFISTIK (Muhasabah) sesuai request. Cocok untuk Hadiah CEO, Ultah, Peresmian, Nikahan & Corporate.",
     base: 850000,
     texture: "/images/hampers-sidq.jpeg",
     frame: "border-[12px] border-[#26221E]",
@@ -61,7 +75,7 @@ export const PRODUCTS = [
     arabic: "TADHIYAH",
     name: "Hampers 2 Lukisan",
     medium: "2 Lukisan + 2 Box Kayu Jati",
-    desc: "2 Lukisan pilihan + 2 Box Kayu Jati yang bisa dipakai lagi untuk perhiasan, skincare & aksesoris. + 2 Sertifikat Asli + 2 Kartu Ucapan + Serutan Kayu Aromatherapy + 2 Kartu Storytelling + Spons Bukti Keaslian.",
+    desc: "2 Lukisan pilihan + 2 Box Kayu Jati yang bisa dipakai lagi untuk perhiasan, skincare & aksesoris. + 2 Sertifikat Asli + 2 Kartu Ucapan + Serutan Kayu Aromatherapy + 2 Kartu Storytelling + Spons Bukti Keaslian. BISA CUSTOM: Kalimat MOTIVASI & SUFISTIK (Muhasabah) sesuai request. Cocok untuk Hadiah CEO, Ultah, Peresmian, Nikahan & Corporate.",
     base: 1550000,
     texture: "/images/box-jati-2.jpeg",
     frame: "border-[12px] border-[#26221E]",
@@ -75,39 +89,11 @@ export const PRODUCTS = [
     arabic: "WAFA",
     name: "Hampers Lengkap 4 Lukisan",
     medium: "4 Lukisan + 4 Box Kayu Jati",
-    desc: "Lengkap! 4 Lukisan SIDQ, TADHIYAH, WAFA, MAHABBAH + 4 Box Kayu Jati ukir nama & tanggal. Bisa dipakai lagi untuk perhiasan, skincare & aksesoris. + 4 Sertifikat Asli + 4 Kartu Ucapan + Serutan Kayu Aromatherapy + 4 Kartu Storytelling + Spons Bukti Keaslian. Cocok untuk kado nikahan, WO & corporate.",
+    desc: "Lengkap! 4 Lukisan SIDQ, TADHIYAH, WAFA, MAHABBAH + 4 Box Kayu Jati ukir nama & tanggal. Bisa dipakai lagi untuk perhiasan, skincare & aksesoris. + 4 Sertifikat Asli + 4 Kartu Ucapan + Serutan Kayu Aromatherapy + 4 Kartu Storytelling + Spons Bukti Keaslian. BISA CUSTOM: Kalimat MOTIVASI & SUFISTIK (Muhasabah) sesuai request. Cocok untuk Hadiah CEO, Ultah, Peresmian, Nikahan, WO & Corporate.",
     base: 2950000,
     texture: "/images/box-jati-4.jpeg",
     frame: "border-[12px] border-[#26221E]",
     art: "text-[#1F1D1B]",
     seal: "WAFA",
   },
-];
-
-export const GALLERY = [
-    { index: "01", caption: "Sudut salat, cahaya pagi", location: "Mushola rumah", img: "/images/gal_prayer.jpeg", wide: true },
-    { index: "02", caption: "Detail goresan & serpih emas", location: "Tekstur kanvas, makro", img: "/images/gal_detail.jpeg", wide: false },
-    { index: "03", caption: "Lorong masuk, set tiga kanvas", location: "Foyer hunian", img: "triptych", wide: false },
-    { index: "04", caption: "Ruang keluarga, panel kayu", location: "Ruang keluarga", img: "/images/gal_family.jpeg", wide: true },
-];
-
-export const TESTIMONI = [
-    {
-        quote: "Begitu dipasang di ruang tamu, suasananya langsung berubah. Teduh, tapi tetap modern dan tidak kaku.",
-        name: "Anindya Pramesti",
-        city: "Jakarta Selatan",
-        work: "Subhanallah · 50×70 cm",
-    },
-    {
-        quote: "Teksturnya terasa sekali saat dilihat dari dekat. Tamu yang berkunjung selalu bertanya beli di mana.",
-        name: "Rifqi Handoko",
-        city: "Yogyakarta",
-        work: "Trilogi Zikir · Set 3",
-    },
-    {
-        quote: "Pesan lewat WhatsApp mudah sekali, dibantu memilih ukuran yang pas untuk dinding mushola rumah.",
-        name: "Hj. Nurul Aini",
-        city: "Surabaya",
-        work: "Alhamdulillah · Kayu Natural",
-    },
 ];
