@@ -33,7 +33,7 @@ export default function Filosofi() {
                     <Reveal className="lg:col-span-5">
                         <div className="overflow-hidden bg-[#FAF8F5] border border-[#E5DDCF] p-2.5">
                             <img
-                                src="/images/hampers_ruang.jpeg"
+                                src="/images/hampers-ruang.jpeg"
                                 alt="Hampers Dinding Zikir di ruang tamu"
                                 className="w-full aspect-[3/4] object-cover hover:scale-[1.03] transition-transform duration-1000"
                             />
