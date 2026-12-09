@@ -100,29 +100,34 @@ export const PRODUCTS = [
 
 export const GALLERY = [
   {
-    title: "Ruang Kerja",
-    note: "MAHABBAH di meja kerja",
-    texture: "/images/mockup-mahabbah-ruangkerja.jpeg",
+    index: 0,
+    img: "/images/mockup-mahabbah-ruangkerja.jpeg",
+    caption: "MAHABBAH di meja kerja",
+    wide: true,
   },
   {
-    title: "Kamar Tidur",
-    note: "MAHABBAH di kamar pink",
-    texture: "/images/mockup-mahabbah-ruangtidurpink.jpeg",
+    index: 1,
+    img: "/images/mockup-mahabbah-ruangtidurpink.jpeg",
+    caption: "MAHABBAH di kamar pink",
+    wide: false,
   },
   {
-    title: "Sudut Tenang",
-    note: "TADHIYAH di tempat tidur",
-    texture: "/images/mockup-tadhiyah-tempattidur.jpeg",
+    index: 2,
+    img: "/images/mockup-tadhiyah-tempattidur.jpeg",
+    caption: "TADHIYAH di tempat tidur",
+    wide: false,
   },
   {
-    title: "Tepi Pantai",
-    note: "WAFA di tepi pantai",
-    texture: "/images/mockup-wafa-tepipantai.jpeg",
+    index: 3,
+    img: "/images/mockup-wafa-tepipantai.jpeg",
+    caption: "WAFA di tepi pantai",
+    wide: true,
   },
   {
-    title: "Ruang Makan",
-    note: "SIDQ di ruang makan private",
-    texture: "/images/mockup-sidq-ruangmakan.jpeg",
+    index: 4,
+    img: "/images/mockup-sidq-ruangmakan.jpeg",
+    caption: "SIDQ di ruang makan",
+    wide: false,
   },
 ];
 export const TESTIMONI = [
