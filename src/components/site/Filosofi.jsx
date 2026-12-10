@@ -3,16 +3,21 @@ import { Reveal } from "./Reveal";
 const POINTS = [
   {
     n: "01",
+    t: "MAHABBAH / Cinta",
+    d: "Hadiah yang lahir dari cinta. Karena setiap pemberian yang tulus, selalu berawal dari hati yang mencinta.",
+  },
+  {
+    n: "02",
     t: "SIDQ / Kejujuran",
     d: "Hadiah yang jujur, dari tangan yang jujur. Tidak ada yang disembunyikan, semua lahir dari ketulusan.",
   },
   {
-    n: "02",
+    n: "03",
     t: "TADHIYAH / Pengorbanan",
     d: "Setiap goresan adalah pengorbanan waktu, tenaga, dan hati. Karena hadiah terbaik selalu butuh pengorbanan.",
   },
   {
-    n: "03",
+    n: "04",
     t: "WAFA / Kesetiaan",
     d: "Hadiah yang setia menemani. Digantung di dinding, diingat di hati, tidak luntur walau waktu berjalan.",
   },
