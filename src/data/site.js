@@ -103,108 +103,126 @@ export const GALLERY = [
     index: 0,
     img: "/images/sm-mockupruangmeeting10fr.jpeg",
     caption: "SELF MASTERY - Koleksi Lengkap 10 Karya",
+    category: "self-mastery", //
     wide: true,
   },
   {
     index: 1,
     img: "/images/sm-mockupruangsantai3fr.jpeg",
     caption: "SELF MASTERY - Set 3 Karya",
+    category: "self-mastery", //
     wide: true,
   },
   {
     index: 2,
     img: "/images/sm-mockupruangceo.jpeg",
     caption: "NAJAH - Success - Ruang CEO",
+    category: "self-mastery", //
     wide: false, 
   },
   {
     index: 3,
     img: "/images/sm-himmah1fr.jpeg",
     caption: "HIMMAH - High Spirit",
+    category: "slef-mastery", //
     wide: false,
   },
   {
     index: 4,
     img: "/images/sm-azm2fr.jpeg",
     caption: "AZM - Resolve",
+    category: "self-mastery", //
     wide: false,
   },
   {
     index: 5,
     img: "/images/sm-azimah3fr.jpeg",
     caption: "AZIMAH - Determination",
+    category: "self-mastery", //
     wide: false,
   },
   {
     index: 6,
     img: "/images/sm-mahir4fr.jpeg",
     caption: "MAHIR - Mastery",
+    category: "self-mastery", //
     wide: false,
   },
   {
     index: 7,
     img: "/images/sm-itqan5fr.jpeg",
     caption: "ITQAN - Excellence",
+    category: "self-mastery", //
     wide: false,
   },
   {
     index: 8,
     img: "/images/sm-quwwah6fr.jpeg",
     caption: "QUWWAH - Strength",
+    category: "self-mastery", //
     wide: false,
   },
   {
     index: 9,
     img: "/images/sm-israr7fr.jpeg",
     caption: "ISRAR - Persistence",
+    category: "self-mastery", //
     wide: false,
   },
   {
     index: 10,
     img: "/images/sm-injaz8fr.jpeg",
     caption: "INJAZ - Achievement",
+    category: "self-mastery", //
     wide: false,
   },
   {
     index: 11,
     img: "/images/sm-inthaliq9fr.jpeg",
     caption: "INTHALIQ - Make a Move",
+    category: "self-mastery", //
     wide: false,
   },
   {
     index: 12,
     img: "/images/sm-najah10fr.jpeg",
     caption: "NAJAH - Success",
+    category:'self-mastery", //
     wide: false,
   },   
     {    
     index: 13,
     img: "/images/mockup-mahabbah-ruangkerja.jpeg",
     caption: "MAHABBAH di meja kerja",
+    category: "sacred-alchemy",
     wide: true,
   },
   {
     index: 14,
     img: "/images/mockup-mahabbah-ruangtidurpink.jpeg",
     caption: "MAHABBAH di kamar pink",
+    category: "sacred-alchemy",
     wide: false,
   },
   {
     index: 15,
     img: "/images/mockup-tadhiyah-tempattidur.jpeg",
     caption: "TADHIYAH di tempat tidur",
+    category: "sacred-alchemy",
     wide: false,
   },
   {
     index: 16,
     img: "/images/mockup-wafa-tepipantai.jpeg",
     caption: "WAFA di tepi pantai",
+    category: "sacred-alchemy",
     wide: true,
   },
   {
     index: 17,
     img: "/images/mockup-sidq-ruangmakan.jpeg",
     caption: "SIDQ di ruang makan",
+    category: "sacred-alchemy",
     wide: false,
   },
 ];
