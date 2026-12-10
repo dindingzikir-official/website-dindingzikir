@@ -44,7 +44,7 @@ export default function Filosofi() {
                             />
                         </div>
                         <p className="font-mono-meta text-[11px] tracking-[0.2em] uppercase text-[#8C847A] pt-4">
-                            fig. 01 — hampers SIDQ, TADHIYAH, WAFA
+                            fig. 01 — HAMPERS MAHABBAH, SIDQ, TADHIYAH, WAFA
                         </p>
                     </Reveal>
 
@@ -55,7 +55,7 @@ export default function Filosofi() {
                             </h2>
                             <p className="text-sm sm:text-base text-[#5C5650] leading-relaxed max-w-xl pt-6">
                               Bukan sekadar hadiah. Setiap paket Hampers Dinding Zikir dibuat dengan tangan, 
-                              ditulis dengan hati, dan diberi makna. SIDQ untuk kejujuran, TADHIYAH untuk pengorbanan, 
+                              ditulis dengan hati, dan diberi makna.MAHABBAH untuk cinta, SIDQ untuk kejujuran, TADHIYAH untuk pengorbanan, 
                               WAFA untuk kesetiaan. Hadiah yang tidak hanya dilihat, tapi juga dirasakan.
                             </p>
                         </Reveal>
