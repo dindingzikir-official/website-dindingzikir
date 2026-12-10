@@ -115,7 +115,7 @@ export const GALLERY = [
     index: 2,
     img: "/images/sm-mockupruangceo.jpeg",
     caption: "NAJAH - Success - Ruang CEO",
-    wide: false,
+    wide: false, 
   },
   {
     index: 3,
