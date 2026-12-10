@@ -124,7 +124,7 @@ export const GALLERY = [
     index: 3,
     img: "/images/sm-himmah1fr.jpeg",
     caption: "HIMMAH - High Spirit",
-    category: "slef-mastery", //
+    category: "self-mastery", //
     wide: false,
   },
   {
