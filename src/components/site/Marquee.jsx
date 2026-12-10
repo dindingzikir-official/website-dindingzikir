@@ -1,7 +1,7 @@
 function Row() {
     return (
         <div className="flex items-center shrink-0">
-            {["Dilukis Tangan", "Bisa Custom Nama", "Siap Kirim", "Kartu Doa Tulisan Tangan", "Tasbih Kayu", "Mulai Rp 295.000"].map((t) => (
+            {["Dilukis Tangan", "Bisa Custom Nama", "Siap Kirim", "Kartu Doa Tulisan Tangan", "Tasbih Kayu, "Lihat Katalog Lengkap"].map((t) => (
   <span key={t} className="flex items-center shrink-0">
     <span className="font-mono-meta text-[11px] tracking-[0.3em] uppercase text-[#8C847A] whitespace-nowrap px-8">
       {t}
