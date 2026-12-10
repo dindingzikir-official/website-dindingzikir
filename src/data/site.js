@@ -177,6 +177,7 @@ export const GALLERY = [
     caption: "NAJAH - Success",
     wide: false,
   },   
+    {    
     index: 13,
     img: "/images/mockup-mahabbah-ruangkerja.jpeg",
     caption: "MAHABBAH di meja kerja",
