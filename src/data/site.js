@@ -132,7 +132,7 @@ export const GALLERY = [
 ];
 export const TESTIMONI = [
   {
-    name: "Hamba Allah", 
+    name: "Hamba Allah",
     role: "Pembeli Hampers",
     text: "MasyaAllah, lukisannya cantik banget. Box Kayu Jatinya juga kepake lagi buat perhiasan. Kado yang paling berkesan.",
     product: "Hampers 1 Lukisan",
