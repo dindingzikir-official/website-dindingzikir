@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { X } from "lucide-react";
-import { SIZES, FRAMES, formatRupiah, waLink } from "@/data/site";
+import { SIZES, HAMPERS_SIZES, FRAMES, formatRupiah, waLink } from "@/data/site";
 import { WaIcon } from "./EnsoMark";
 import { EASE } from "./Reveal";
 
@@ -35,7 +35,9 @@ export default function OrderDialog({ product, onClose }) {
         };
     }, [product, onClose]);
 
-    const s = SIZES.find((x) => x.id === size);
+    const isHampers = product?.category === "Hampers";
+const availableSizes = isHampers ? HAMPERS_SIZES : SIZES;
+const s = availableSizes.find((x) => x.id === size) || availableSizes[0];
     const est = product && s.mult ? product.base * s.mult : null;
 
     const submit = () => {
@@ -96,7 +98,7 @@ export default function OrderDialog({ product, onClose }) {
                                 Ukuran
                             </p>
                             <div className="grid grid-cols-2 gap-2 pt-3">
-                                {SIZES.map((opt) => (
+                                {availableSizes.map((opt) => (
                                     <button
                                         key={opt.id}
                                         data-testid={`order-size-${opt.id}`}
