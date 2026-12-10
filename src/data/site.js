@@ -187,7 +187,7 @@ export const GALLERY = [
     index: 12,
     img: "/images/sm-najah10fr.jpeg",
     caption: "NAJAH - Success",
-    category:'self-mastery", //
+    category: "self-mastery", //
     wide: false,
   },   
     {    
