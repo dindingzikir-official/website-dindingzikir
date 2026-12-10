@@ -22,7 +22,9 @@ export const SIZES = [
     { id: "60x90", label: "60 × 90 cm", mult: 2.2 },
     { id: "custom", label: "Custom", mult: null },
 ];
-
+export const HAMPERS_SIZES = [
+  { id: "20x20", label: "20 x 20 cm", mult: 1 },
+];
 export const FRAMES = [
     { id: "hitam", label: "Bingkai Hitam Slim" },
     { id: "kayu", label: "Kayu Natural" },
