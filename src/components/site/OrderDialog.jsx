@@ -35,7 +35,7 @@ export default function OrderDialog({ product, onClose }) {
         };
     }, [product, onClose]);
 
-    const isHampers = product?.category === "Hampers";
+    const isHampers = product?.series === "Hampers";
 const availableSizes = isHampers ? HAMPERS_SIZES : SIZES;
 const s = availableSizes.find((x) => x.id === size) || availableSizes[0];
     const est = product && s.mult ? product.base * s.mult : null;
