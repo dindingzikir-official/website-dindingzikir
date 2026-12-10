@@ -53,7 +53,8 @@ export default function Hero() {
                         transition={{ duration: 0.9, delay: 0.7, ease: EASE }}
                         className="text-sm sm:text-base text-[#5C5650] leading-relaxed max-w-md pt-7"
                     >
-                        Kaligrafi kontemporer bergaya shodo Jepang, berkonsep Wabi Sabi. Satu lukisan mini yang dilukis tangan, dalam keheningan dan zikir. Bukan sekadar hampers, tapi sebentuk doa yang dihadiahkan. Untuk Ramadan, Idul Fitri, pernikahan, dan kelahiran..
+                        Kaligrafi kontemporer bergaya shodo Jepang, berkonsep Wabi Sabi. Satu lukisan yang dilukis tangan, dalam keheningan dan zikir. Bukan sekadar hampers, tapi sebentuk doa yang dihadiahkan. Untuk seseorang yang spesial dimoment yang tak terlupakan.  
+                        Ramadan, pernikahan,ulang tahun,relasi bisnis dan teman.
                     </motion.p>
 
                     <motion.div
