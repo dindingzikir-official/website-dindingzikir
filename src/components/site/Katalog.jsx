@@ -61,9 +61,11 @@ export default function Katalog() {
             const name = isEn && p.name_en ? p.name_en : p.name;
             const medium = isEn && p.medium_en ? p.medium_en : p.medium;
             const desc = isEn && p.desc_en ? p.desc_en : p.desc;
-            const waText = isEn
-              ? Assalamu'alaikum dindingzikir, I am interested in the artwork "${name}". May I ask for more details?
-              : Assalamu'alaikum dindingzikir, saya tertarik dengan karya "${name}". Boleh minta info detailnya?;
+
+            let waText = "Assalamu'alaikum dindingzikir, saya tertarik dengan karya " + name;
+            if (isEn) {
+              waText = "Assalamu'alaikum dindingzikir, I am interested in " + name;
+            }
 
             return (
               <Reveal key={p.id}>
@@ -112,7 +114,7 @@ export default function Katalog() {
                         href={waLink(waText)}
                         target="_blank"
                         rel="noopener noreferrer"
-                        aria-label={isEn ? Ask about ${name} via WhatsApp : Tanya ${name} via WhatsApp}
+                        aria-label={isEn ? "Ask via WhatsApp" : "Tanya via WhatsApp"}
                         className="w-12 h-12 flex items-center justify-center border border-[#E5DDCF] text-[#1F1D1B] hover:border-[#5C3D2E] transition-colors"
                       >
                         <WaIcon className="w-5 h-5" />
