@@ -47,7 +47,7 @@ export default function Nav() {
                     href={WA_GENERAL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2.5 bg-[#1F1D1B] text-[#F8F6F0] px-4 sm:px-5 py-2.5 text-[13px] tracking-wide hover:bg-[#9D5438] transition-colors duration-500"
+                    className="inline-flex items-center gap-2.5 bg-[#5C3D2E] text-[#F8F6F0] px-4 sm:px-5 py-2.5 text-[13px] tracking-wide hover:bg-[#47223] transition-colors duration-500"
                 >
                     <span className="hidden sm:inline">Pesan via WhatsApp</span>
                     <span className="sm:hidden">Pesan</span>
