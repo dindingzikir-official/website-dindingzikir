@@ -71,7 +71,7 @@ export default function Katalog() {
                                         <button
                                             data-testid={`product-order-${p.id}`}
                                             onClick={() => setOrderFor(p)}
-                                            className="bg-[#1F1D1B] text-[#F8F6F0] px-6 py-3.5 text-sm tracking-wide hover:bg-[#9D5438] transition-colors duration-500"
+                                            className="bg-[#5C3D2E] text-[#F8F6F0] px-6 py-3.5 text-sm tracking-wide hover:bg-[#472F23] transition-colors duration-500"
                                         >
                                             Pesan Karya Ini
                                         </button>
