@@ -47,9 +47,7 @@ export default function Footer() {
             rel="noopener noreferrer"
             className="group inline-flex items-center gap-3 bg-[#9D5438] text-[#F8F6F0] px-8 py-4 text-sm tracking-wide hover:bg-[#82432B] transition-colors"
           >
-            {isEn
-              ? Chat WhatsApp — ${WA_DISPLAY}
-              : Chat WhatsApp — ${WA_DISPLAY}}
+           Chat WhatsApp — {WA_DISPLAY}
             <WaIcon className="w-4 h-4 transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
           </a>
         </Reveal>
