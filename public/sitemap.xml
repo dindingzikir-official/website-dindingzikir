@@ -1,9 +1,90 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://sitemaps.org"
+        xmlns:image="http://google.com">
   <url>
-    <loc>https://dindingzikir.biz.id/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://dindingzikir.biz.id</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+
+    <!-- Gambar Utama & Filosofi -->
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>dindingzikir — Seni Kaligrafi Kontemporer Shodo dan Wabi-Sabi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Filosofi Kaligrafi Kontemporer Wabi-Sabi di Ruang Tamu</image:title>
+    </image:image>
+
+    <!-- Seri Sufistik: The Sacred Alchemy Of Love -->
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Kaligrafi Kontemporer Mahabbah — Seri The Sacred Alchemy of Love</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Kaligrafi Kontemporer Sidq — Seri The Sacred Alchemy of Love</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Kaligrafi Kontemporer Tadhiyah — Seri The Sacred Alchemy of Love</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Kaligrafi Kontemporer Wafa — Seri The Sacred Alchemy of Love</image:title>
+    </image:image>
+
+    <!-- Hampers Box Kayu Jati Eksklusif -->
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Hampers Pernikahan Eksklusif Kaligrafi Box Kayu Jati — dindingzikir</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Kaligrafi Kontemporer Floating Frame dan Box Kayu Jati</image:title>
+    </image:image>
+
+    <!-- Seri Motivasi: Self Mastery -->
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Kaligrafi Kontemporer Himmah — Seri Self Mastery</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Kaligrafi Kontemporer Azm — Seri Self Mastery</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Kaligrafi Kontemporer Azimah — Seri Self Mastery</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Kaligrafi Kontemporer Mahir — Seri Self Mastery</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Kaligrafi Kontemporer Itqan — Seri Self Mastery</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Kaligrafi Kontemporer Quwwah — Seri Self Mastery</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Kaligrafi Kontemporer Israr — Seri Self Mastery</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Kaligrafi Kontemporer Injaz — Seri Self Mastery</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Kaligrafi Kontemporer Inthaliq — Seri Self Mastery</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id</image:loc>
+      <image:title>Kaligrafi Kontemporer Najah — Seri Self Mastery</image:title>
+    </image:image>
   </url>
 </urlset>
