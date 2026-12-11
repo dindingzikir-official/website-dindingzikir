@@ -10,7 +10,7 @@ import Katalog from "@/components/site/Katalog";
 import Galeri from "@/components/site/Galeri";
 import Testimoni from "@/components/site/Testimoni";
 import Footer from "@/components/site/Footer";
-
+import { LanguageProvider } from "@/context/LanguageContext";
 class ErrorBoundary extends Component {
     constructor(props) {
         super(props);
@@ -63,9 +63,11 @@ function Site() {
 }
 
 export default function App() {
-    return (
-        <ErrorBoundary>
-            <Site />
-        </ErrorBoundary>
-    );
+  return (
+    <ErrorBoundary>
+      <LanguageProvider>
+        <Site />
+      </LanguageProvider>
+    </ErrorBoundary>
+  );
 }
