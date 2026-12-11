@@ -68,7 +68,7 @@ export default function Hero() {
                             href={WA_GENERAL}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="group inline-flex items-center gap-3 bg-[#1F1D1B] text-[#F8F6F0] px-7 py-4 text-sm tracking-wide hover:bg-[#9D5438] transition-colors duration-500"
+                            className="group inline-flex items-center gap-3 bg-[#5C3D2E] text-[#F8F6F0] px-7 py-4 text-sm tracking-wide hover:bg-[#472F23] transition-colors duration-500"
                         >
                             Pesan Hampers
                             <WaIcon className="w-4 h-4 transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
