@@ -87,7 +87,7 @@ export default function Katalog() {
                       <span className="text-[#9D5438]">{tag}</span>
                     </div>
                     <p dir="rtl" className="font-arabic text-2xl sm:text-3xl text-[#1F1D1B] pt-5 text-left">
-                      {p.arabic}
+                      {isEn && p.arabic === "KHUSUS" ? "EXCLUSIVE" : p.arabic}
                     </p>
                     <h3 className="font-display text-3xl sm:text-4xl lg:text-5xl pt-2 leading-tight">
                       {name}
