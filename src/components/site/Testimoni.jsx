@@ -52,7 +52,7 @@ export default function Testimoni() {
                 </p>
                 <div className="mt-auto pt-8">
                   <p
-                    data-testid={testimonial-name-${i}}
+                    data-testid={"testimonial-name-" + i}
                     className="font-mono-meta text-xs tracking-[0.2em] uppercase"
                   >
                     {t.name} · {roleText}
