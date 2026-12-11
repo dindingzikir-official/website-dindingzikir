@@ -67,17 +67,20 @@ export default function Katalog() {
               waText = "Assalamu'alaikum dindingzikir, I am interested in " + name;
             }
 
+            const imgColClass = i % 2 ? "lg:col-span-7 group lg:order-2" : "lg:col-span-7 group";
+            const textColClass = i % 2 ? "lg:col-span-5 lg:order-1" : "lg:col-span-5";
+
             return (
               <Reveal key={p.id}>
                 <article
-                  data-testid={product-card-${p.id}}
+                  data-testid={"product-card-" + p.id}
                   className="grid lg:grid-cols-12 gap-8 lg:gap-14 items-center"
                 >
-                  <div className={lg:col-span-7 group ${i % 2 ? "lg:order-2" : ""}}>
+                  <div className={imgColClass}>
                     <ProductArt p={p} />
                   </div>
 
-                  <div className={lg:col-span-5 ${i % 2 ? "lg:order-1" : ""}}>
+                  <div className={textColClass}>
                     <div className="flex items-center gap-3 font-mono-meta text-[11px] tracking-[0.25em] uppercase text-[#8C847A]">
                       <span>{series}</span>
                       <span className="h-px w-8 bg-[#DDD3C1]" aria-hidden="true" />
@@ -94,7 +97,7 @@ export default function Katalog() {
                       {desc}
                     </p>
                     <p
-                      data-testid={product-price-${p.id}}
+                      data-testid={"product-price-" + p.id}
                       className="font-mono-meta text-sm tracking-wide text-[#6B4A2F] pt-5"
                     >
                       {isEn ? "From " : "Mulai "}
@@ -103,14 +106,14 @@ export default function Katalog() {
                     </p>
                     <div className="flex flex-wrap items-center gap-4 pt-7">
                       <button
-                        data-testid={product-order-${p.id}}
+                        data-testid={"product-order-" + p.id}
                         onClick={() => setOrderFor(p)}
                         className="bg-[#5C3D2E] text-[#F8F6F0] px-6 py-3.5 text-sm tracking-wide hover:bg-[#462D21] transition-colors"
                       >
                         {isEn ? "Order This Artwork" : "Pesan Karya Ini"}
                       </button>
                       <a
-                        data-testid={product-ask-${p.id}}
+                        data-testid={"product-ask-" + p.id}
                         href={waLink(waText)}
                         target="_blank"
                         rel="noopener noreferrer"
