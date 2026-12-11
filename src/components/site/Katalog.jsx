@@ -1,4 +1,4 @@
-import { useState } from "react";
+mport { useState } from "react";
 import { Reveal } from "./Reveal";
 import ProductArt from "./ProductArt";
 import OrderDialog from "./OrderDialog";
@@ -61,6 +61,9 @@ export default function Katalog() {
             const name = isEn && p.name_en ? p.name_en : p.name;
             const medium = isEn && p.medium_en ? p.medium_en : p.medium;
             const desc = isEn && p.desc_en ? p.desc_en : p.desc;
+            const waText = isEn
+              ? Assalamu'alaikum dindingzikir, I am interested in the artwork "${name}". May I ask for more details?
+              : Assalamu'alaikum dindingzikir, saya tertarik dengan karya "${name}". Boleh minta info detailnya?;
 
             return (
               <Reveal key={p.id}>
@@ -106,11 +109,7 @@ export default function Katalog() {
                       </button>
                       <a
                         data-testid={product-ask-${p.id}}
-                        href={waLink(
-                          isEn
-                            ? Assalamu'alaikum dindingzikir, I am interested in the artwork "${name}". May I ask for more details?
-                            : Assalamu'alaikum dindingzikir, saya tertarik dengan karya "${name}". Boleh minta info detailnya?
-                        )}
+                        href={waLink(waText)}
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={isEn ? Ask about ${name} via WhatsApp : Tanya ${name} via WhatsApp}
