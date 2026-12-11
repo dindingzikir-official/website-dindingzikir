@@ -62,26 +62,23 @@ export default function OrderDialog({ product, onClose }) {
         ? selectedFrame.label_en
         : selectedFrame?.label;
 
-    const msg = isEn
+    const lines = isEn
       ? [
           "Assalamu'alaikum dindingzikir, I would like to place an order:",
-          • Artwork: "${productName}" (${productSeries}),
-          • Size: ${sizeText},
-          • Frame: ${frameText},
-          note ? • Notes: ${note} : "",
+          "• Artwork: " + productName + " (" + productSeries + ")",
+          "• Size: " + sizeText,
+          "• Frame: " + frameText,
+          note ? "• Notes: " + note : "",
         ]
-          .filter(Boolean)
-          .join("\n")
       : [
           "Assalamu'alaikum dindingzikir, saya ingin memesan:",
-          • Karya: "${productName}" (${productSeries}),
-          • Ukuran: ${sizeText},
-          • Bingkai: ${frameText},
-          note ? • Catatan: ${note} : "",
-        ]
-          .filter(Boolean)
-          .join("\n");
+          "• Karya: " + productName + " (" + productSeries + ")",
+          "• Ukuran: " + sizeText,
+          "• Bingkai: " + frameText,
+          note ? "• Catatan: " + note : "",
+        ];
 
+    const msg = lines.filter(Boolean).join("\n");
     window.open(waLink(msg), "_blank");
     onClose();
   };
@@ -139,40 +136,44 @@ export default function OrderDialog({ product, onClose }) {
                 {isEn ? "Size" : "Ukuran"}
               </p>
               <div className="grid grid-cols-2 gap-2 pt-3">
-                {availableSizes.map((opt) => (
-                  <button
-                    key={opt.id}
-                    data-testid={order-size-${opt.id}}
-                    onClick={() => setSize(opt.id)}
-                    className={`px-4 py-3 text-sm border transition-colors duration-300 ${
-                      size === opt.id
-                        ? "bg-[#1F1D1B] text-[#F8F6F0] border-[#1F1D1B]"
-                        : "border-[#E5DDCF] text-[#5C5650] hover:border-[#1F1D1B]"
-                    }`}
-                  >
-                    {isEn && opt.label_en ? opt.label_en : opt.label}
-                  </button>
-                ))}
+                {availableSizes.map((opt) => {
+                  const btnClass =
+                    size === opt.id
+                      ? "px-4 py-3 text-sm border transition-colors duration-300 bg-[#1F1D1B] text-[#F8F6F0] border-[#1F1D1B]"
+                      : "px-4 py-3 text-sm border transition-colors duration-300 border-[#E5DDCF] text-[#5C5650] hover:border-[#1F1D1B]";
+                  return (
+                    <button
+                      key={opt.id}
+                      data-testid={"order-size-" + opt.id}
+                      onClick={() => setSize(opt.id)}
+                      className={btnClass}
+                    >
+                      {isEn && opt.label_en ? opt.label_en : opt.label}
+                    </button>
+                  );
+                })}
               </div>
 
               <p className="font-mono-meta text-[11px] tracking-[0.25em] uppercase text-[#8C847A] pt-6">
                 {isEn ? "Frame" : "Bingkai"}
               </p>
               <div className="grid gap-2 pt-3">
-                {FRAMES.map((opt) => (
-                  <button
-                    key={opt.id}
-                    data-testid={order-frame-${opt.id}}
-                    onClick={() => setFrame(opt.id)}
-                    className={`px-4 py-3 text-sm border text-left transition-colors duration-300 ${
-                      frame === opt.id
-                        ? "bg-[#1F1D1B] text-[#F8F6F0] border-[#1F1D1B]"
-                        : "border-[#E5DDCF] text-[#5C5650] hover:border-[#1F1D1B]"
-                    }`}
-                  >
-                    {isEn && opt.label_en ? opt.label_en : opt.label}
-                  </button>
-                ))}
+                {FRAMES.map((opt) => {
+                  const frameBtnClass =
+                    frame === opt.id
+                      ? "px-4 py-3 text-sm border text-left transition-colors duration-300 bg-[#1F1D1B] text-[#F8F6F0] border-[#1F1D1B]"
+                      : "px-4 py-3 text-sm border text-left transition-colors duration-300 border-[#E5DDCF] text-[#5C5650] hover:border-[#1F1D1B]";
+                  return (
+                    <button
+                      key={opt.id}
+                      data-testid={"order-frame-" + opt.id}
+                      onClick={() => setFrame(opt.id)}
+                      className={frameBtnClass}
+                    >
+                      {isEn && opt.label_en ? opt.label_en : opt.label}
+                    </button>
+                  );
+                })}
               </div>
 
               <textarea
