@@ -25,10 +25,21 @@ export default function Nav() {
 
   return (
     <header className="fixed top-0 inset-x-0 z-50 bg-[#F8F6F0]/85 backdrop-blur-md border-b border-[#E5DDCF]">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8 h-16 lg:h-[72px] flex items-center justify-between gap-4 sm:gap-6">
-        <a href="#" onClick={goTop} data-testid="nav-brand" className="flex items-center gap-3">
-          <img src="/images/logo-dz.png" alt="Dinding Zikir" className="h-10 w-auto" />
-          <span className="font-display text-xl sm:text-2xl tracking-wide">dindingzikir</span>
+      <div className="mx-auto max-w-7xl px-3.5 sm:px-8 h-16 lg:h-[72px] flex items-center justify-between gap-2 sm:gap-6">
+        <a
+          href="#"
+          onClick={goTop}
+          data-testid="nav-brand"
+          className="flex items-center gap-2 sm:gap-3 shrink-0 min-w-0"
+        >
+          <img
+            src="/images/logo-dz.png"
+            alt="Dinding Zikir"
+            className="h-8 sm:h-10 w-auto shrink-0"
+          />
+          <span className="font-display text-lg sm:text-2xl tracking-wide whitespace-nowrap">
+            dindingzikir
+          </span>
           <span dir="rtl" className="font-arabic text-lg text-[#9D5438] hidden sm:inline pt-1">
             ديني
           </span>
@@ -47,16 +58,16 @@ export default function Nav() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2.5 sm:gap-3">
+        <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
           <div
             role="group"
             aria-label="Language switcher"
-            className="inline-flex items-center border border-[#E5DDCF] bg-[#F8F6F0] px-2 py-1.5 text-xs tracking-wider"
+            className="inline-flex items-center border border-[#E5DDCF] bg-[#F8F6F0] px-1.5 sm:px-2 py-1 sm:py-1.5 text-[11px] sm:text-xs tracking-wider"
           >
             <button
               type="button"
               onClick={() => setLang("id")}
-              className={`px-1.5 transition-colors ${
+              className={`px-1 sm:px-1.5 transition-colors ${
                 lang === "id" ? "font-semibold text-[#1F1D1B]" : "text-[#8C847B] hover:text-[#1F1D1B]"
               }`}
             >
@@ -66,7 +77,7 @@ export default function Nav() {
             <button
               type="button"
               onClick={() => setLang("en")}
-              className={`px-1.5 transition-colors ${
+              className={`px-1 sm:px-1.5 transition-colors ${
                 lang === "en" ? "font-semibold text-[#1F1D1B]" : "text-[#8C847B] hover:text-[#1F1D1B]"
               }`}
             >
@@ -79,9 +90,9 @@ export default function Nav() {
             href={WA_GENERAL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2.5 bg-[#5C3D2E] text-[#F8F6F0] px-4 sm:px-5 py-2.5 text-[13px] tracking-wide hover:bg-[#472F23] transition-colors duration-300"
+            className="inline-flex items-center gap-1.5 sm:gap-2.5 bg-[#5C3D2E] text-[#F8F6F0] px-2.5 sm:px-5 py-1.5 sm:py-2.5 text-xs sm:text-[13px] tracking-wide hover:bg-[#472F23] transition-colors duration-300 whitespace-nowrap"
           >
-            <WaIcon className="w-4 h-4" />
+            <WaIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
             <span className="hidden sm:inline">
               {lang === "en" ? "Order via WhatsApp" : "Pesan via WhatsApp"}
             </span>
