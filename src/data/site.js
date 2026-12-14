@@ -40,6 +40,7 @@ export const ZIKR = [
 ];
 
 export const TRIPTYCH = ["سُبْحَانَ ٱللَّٰهِ", "ٱلْحَمْدُ لِلَّٰهِ", "ٱللَّٰهُ أَكْبَرُ"];
+
 export const PRODUCTS = [
   {
     id: "custom-boss",
@@ -127,6 +128,10 @@ export const GALLERY = [
     caption_en: "SELF MASTERY - Complete 10-Piece Collection",
     category: "self-mastery",
     wide: true,
+    story:
+      "Sepuluh pilar perjalanan menaklukkan diri—mulai dari menyalakan tekad (Himmah) hingga meraih kemenangan sejati (Najah). Dirancang khusus untuk ruang kerja, ruang rapat, dan ruang refleksi pemimpin yang mengutamakan integritas.",
+    story_en:
+      "Ten pillars of self-mastery—from igniting high aspiration (Himmah) to attaining true success (Najah). Curated for executive offices, boardrooms, and contemplative spaces.",
   },
   {
     index: 1,
@@ -135,6 +140,10 @@ export const GALLERY = [
     caption_en: "SELF MASTERY - Set of 3 Artworks",
     category: "self-mastery",
     wide: true,
+    story:
+      "Komposisi tiga karya pilihan dari seri Self Mastery yang menghadirkan keseimbangan antara ketenangan batin dan keteguhan langkah di ruang keluarga maupun ruang kerja pribadi.",
+    story_en:
+      "A curated trio from the Self Mastery series bringing harmony between inner stillness and purposeful action to your living or study space.",
   },
   {
     index: 2,
@@ -143,6 +152,10 @@ export const GALLERY = [
     caption_en: "NAJAH - Success - CEO Office",
     category: "self-mastery",
     wide: false,
+    story:
+      "Najah bukan sekadar pencapaian materi, melainkan keberhasilan menjaga amanah dan nilai diri di puncak tanggung jawab. Sapuan kuas Shodo yang tegas menjadi pengingat tenang di setiap pengambilan keputusan.",
+    story_en:
+      "Najah goes beyond material gain—it signifies fulfilling trust and purpose at the height of responsibility. Bold Shodo brushwork serves as a quiet anchor for every leadership decision.",
   },
   {
     index: 3,
@@ -151,6 +164,10 @@ export const GALLERY = [
     caption_en: "HIMMAH - High Spirit",
     category: "self-mastery",
     wide: false,
+    story:
+      "Himmah adalah api aspirasi tertinggi yang membedakan jiwa besar dari sekadar rutinitas. Goresan tinta hitamnya melambangkan arah hidup yang jernih dan berani melampaui batas biasa.",
+    story_en:
+      "Himmah is the fire of high aspiration that separates a noble spirit from mere routine. Its ink strokes symbolize clear direction and the courage to rise above mediocrity.",
   },
   {
     index: 4,
@@ -159,6 +176,10 @@ export const GALLERY = [
     caption_en: "AZM - Resolve",
     category: "self-mastery",
     wide: false,
+    story:
+      "Azm adalah keputusan bulat hati setelah pertimbangan matang—titik saat keraguan ditinggalkan dan langkah pertama dikunci dengan keyakinan penuh kepada Allah.",
+    story_en:
+      "Azm is the decisive resolve of the heart after deep contemplation—the moment doubt is left behind and action begins with full reliance on God.",
   },
   {
     index: 5,
@@ -167,6 +188,10 @@ export const GALLERY = [
     caption_en: "AZIMAH - Determination",
     category: "self-mastery",
     wide: false,
+    story:
+      "Azimah adalah keteguhan prinsip yang tidak goyah oleh angin perubahan. Dalam estetika Wabi-Sabi, kekuatan sejati tampak pada kesederhanaan yang kokoh.",
+    story_en:
+      "Azimah represents unwavering principle unshaken by shifting winds. In Wabi-Sabi aesthetics, true strength resides in grounded simplicity.",
   },
   {
     index: 6,
@@ -175,6 +200,10 @@ export const GALLERY = [
     caption_en: "MAHIR - Mastery",
     category: "self-mastery",
     wide: false,
+    story:
+      "Mahir lahir dari kesabaran mengasah keahlian secara berulang hingga gerak tangan menyatu dengan kesadaran batin—sebagaimana seorang kaligrafer menyatu dengan kuasnya.",
+    story_en:
+      "Mahir is born from patient repetition until skill merges seamlessly with inner awareness—much like a calligrapher becoming one with the brush.",
   },
   {
     index: 7,
@@ -183,6 +212,10 @@ export const GALLERY = [
     caption_en: "ITQAN - Excellence",
     category: "self-mastery",
     wide: false,
+    story:
+      "Itqan adalah etos kerja spiritual: melakukan setiap karya dengan presisi dan kesungguhan terbaik karena meyakini bahwa Allah mencintai hamba yang menyempurnakan amalnya.",
+    story_en:
+      "Itqan is spiritual craftsmanship: performing every task with utmost precision and devotion, knowing that excellence itself is an act of worship.",
   },
   {
     index: 8,
@@ -191,107 +224,12 @@ export const GALLERY = [
     caption_en: "QUWWAH - Strength",
     category: "self-mastery",
     wide: false,
+    story:
+      "Quwwah memadukan ketangguhan mental dan kelembutan hati. Sapuan kuas yang dinamis merepresentasikan daya tahan menghadapi ujian tanpa kehilangan keluhuran akhlak.",
+    story_en:
+      "Quwwah unites mental resilience with gentleness of heart. Dynamic brushwork embodies endurance through trials without losing grace.",
   },
   {
     index: 9,
     img: "/images/sm-israr7fr.jpeg",
     caption: "ISRAR - Persistence",
-    caption_en: "ISRAR - Persistence",
-    category: "self-mastery",
-    wide: false,
-  },
-  {
-    index: 10,
-    img: "/images/sm-injaz8fr.jpeg",
-    caption: "INJAZ - Achievement",
-    caption_en: "INJAZ - Achievement",
-    category: "self-mastery",
-    wide: false,
-  },
-  {
-    index: 11,
-    img: "/images/sm-inthaliq9fr.jpeg",
-    caption: "INTHALIQ - Make a Move",
-    caption_en: "INTHALIQ - Make a Move",
-    category: "self-mastery",
-    wide: false,
-  },
-  {
-    index: 12,
-    img: "/images/sm-najah10fr.jpeg",
-    caption: "NAJAH - Success",
-    caption_en: "NAJAH - Success",
-    category: "self-mastery",
-    wide: false,
-  },
-  {
-    index: 13,
-    img: "/images/mockup-mahabbah-ruangkerja.jpeg",
-    caption: "MAHABBAH di meja kerja",
-    caption_en: "MAHABBAH on the work desk",
-    category: "sacred-alchemy",
-    wide: true,
-  },
-  {
-    index: 14,
-    img: "/images/mockup-mahabbah-ruangtidurpink.jpeg",
-    caption: "MAHABBAH di kamar pink",
-    caption_en: "MAHABBAH in the pink bedroom",
-    category: "sacred-alchemy",
-    wide: false,
-  },
-  {
-    index: 15,
-    img: "/images/mockup-tadhiyah-tempattidur.jpeg",
-    caption: "TADHIYAH di tempat tidur",
-    caption_en: "TADHIYAH in the bedroom",
-    category: "sacred-alchemy",
-    wide: false,
-  },
-  {
-    index: 16,
-    img: "/images/mockup-wafa-tepipantai.jpeg",
-    caption: "WAFA di tepi pantai",
-    caption_en: "WAFA by the beach",
-    category: "sacred-alchemy",
-    wide: true,
-  },
-  {
-    index: 17,
-    img: "/images/mockup-sidq-ruangmakan.jpeg",
-    caption: "SIDQ di ruang makan",
-    caption_en: "SIDQ in the dining room",
-    category: "sacred-alchemy",
-    wide: false,
-  },
-];
-
-export const TESTIMONI = [
-  {
-    name: "Hamba Allah",
-    role: "Pembeli Hampers",
-    role_en: "Hamper Buyer",
-    text: "MasyaAllah, lukisannya cantik banget. Box Kayu Jatinya juga kepake banget buat nyimpen perhiasan.",
-    text_en: "MasyaAllah, the painting is so beautiful. The Teak Wood Box is also super useful for storing jewelry.",
-    product: "Hampers 1 Lukisan",
-    product_en: "1 Painting Hamper",
-  },
-  {
-    name: "Karyawan Corporate",
-    role: "Hadiah Untuk Boss",
-    role_en: "Gift for Boss",
-    text: "Kita pesen custom nama Boss + kalimat Motivasi. Bossnya sampe terharu dan langsung dipajang di meja kerjanya.",
-    text_en: "We ordered a custom Boss name + motivational quote. Our boss was deeply touched and immediately displayed it on their desk.",
-    product: "Hadiah Untuk Boss",
-    product_en: "Gift for Boss",
-  },
-  {
-    name: "Pasangan Pengantin",
-    role: "Kado Nikahan",
-    role_en: "Wedding Gift",
-    text: "Dikasih Hampers 4 lukisan lengkap. Ada sertifikat aslinya, ada box kayu jatinya. Berkesan banget buat rumah baru kita.",
-    text_en: "Received the complete 4-painting Hamper. Comes with an authenticity certificate and teak wood boxes. Very memorable for our new home.",
-    product: "Hampers Lengkap 4 Lukisan",
-    product_en: "Complete 4 Paintings Hamper",
-  },
-]; 
