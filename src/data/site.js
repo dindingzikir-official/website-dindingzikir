@@ -2,41 +2,41 @@ export const WA_NUMBER = "6281315701979";
 export const WA_DISPLAY = "+62 813-1570-1979";
 
 export const waLink = (text) =>
-    `https://wa.me{WA_NUMBER}?text=${encodeURIComponent(text)}`;
+  `https://wa.me{WA_NUMBER}?text=${encodeURIComponent(text)}`;
 
 export const WA_GENERAL = waLink(
-    "Assalamu'alaikum dindingzikir, saya ingin bertanya tentang karya dinding zikir."
+  "Assalamu'alaikum dindingzikir, saya ingin bertanya tentang karya dinding zikir."
 );
 
 export const scrollToId = (id) => {
-    const lenis = window.__lenis;
-    if (lenis) lenis.scrollTo(id, { offset: -76, duration: 1.4 });
-    else document.querySelector(id)?.scrollIntoView({ behavior: "smooth" });
+  const lenis = window.__lenis;
+  if (lenis) lenis.scrollTo(id, { offset: -76, duration: 1.4 });
+  else document.querySelector(id)?.scrollIntoView({ behavior: "smooth" });
 };
 
 export const formatRupiah = (n) => "Rp " + Math.round(n).toLocaleString("id-ID");
 
 export const SIZES = [
-    { id: "30x40", label: "30 × 40 cm", mult: 1 },
-    { id: "50x70", label: "50 × 70 cm", mult: 1.55 },
-    { id: "60x90", label: "60 × 90 cm", mult: 2.2 },
-    { id: "custom", label: "Custom", mult: null },
+  { id: "30x40", label: "30 × 40 cm", mult: 1 },
+  { id: "50x70", label: "50 × 70 cm", mult: 1.55 },
+  { id: "60x90", label: "60 × 90 cm", mult: 2.2 },
+  { id: "custom", label: "Custom", mult: null },
 ];
 export const HAMPERS_SIZES = [
   { id: "20x20", label: "20 x 20 cm", mult: 1 },
 ];
 export const FRAMES = [
-    { id: "hitam", label: "Bingkai Hitam Slim" },
-    { id: "kayu", label: "Kayu Natural" },
-    { id: "tanpa", label: "Tanpa Bingkai" },
+  { id: "hitam", label: "Bingkai Hitam Slim" },
+  { id: "kayu", label: "Kayu Natural" },
+  { id: "tanpa", label: "Tanpa Bingkai" },
 ];
 
 export const ZIKR = [
-    { ar: "سُبْحَانَ ٱللَّٰهِ", latin: "Subhanallah", meaning: "Mahasuci Allah" },
-    { ar: "ٱلْحَمْدُ لِلَّٰهِ", latin: "Alhamdulillah", meaning: "Segala puji bagi Allah" },
-    { ar: "لَا إِلَٰهَ إِلَّا ٱللَّٰهُ", latin: "La Ilaha Illallah", meaning: "Tiada tuhan selain Allah" },
-    { ar: "ٱللَّٰهُ أَكْبَرُ", latin: "Allahu Akbar", meaning: "Allah Maha Besar" },
-    { ar: "أَسْتَغْفِرُ ٱللَّٰهَ", latin: "Astaghfirullah", meaning: "Aku memohon ampun" },
+  { ar: "سُبْحَانَ ٱللَّٰهِ", latin: "Subhanallah", meaning: "Mahasuci Allah" },
+  { ar: "ٱلْحَمْدُ لِلَّٰهِ", latin: "Alhamdulillah", meaning: "Segala puji bagi Allah" },
+  { ar: "لَا إِلَٰهَ إِلَّا ٱللَّٰهُ", latin: "La Ilaha Illallah", meaning: "Tiada tuhan selain Allah" },
+  { ar: "ٱللَّٰهُ أَكْبَرُ", latin: "Allahu Akbar", meaning: "Allah Maha Besar" },
+  { ar: "أَسْتَغْفِرُ ٱللَّٰهَ", latin: "Astaghfirullah", meaning: "Aku memohon ampun" },
 ];
 
 export const TRIPTYCH = ["سُبْحَانَ ٱللَّٰهِ", "ٱلْحَمْدُ لِلَّٰهِ", "ٱللَّٰهُ أَكْبَرُ"];
@@ -128,10 +128,8 @@ export const GALLERY = [
     caption_en: "SELF MASTERY - Complete 10-Piece Collection",
     category: "self-mastery",
     wide: true,
-    story:
-      "Sepuluh pilar perjalanan menaklukkan diri—mulai dari menyalakan tekad (Himmah) hingga meraih kemenangan sejati (Najah). Dirancang khusus untuk ruang kerja, ruang rapat, dan ruang refleksi pemimpin yang mengutamakan integritas.",
-    story_en:
-      "Ten pillars of self-mastery—from igniting high aspiration (Himmah) to attaining true success (Najah). Curated for executive offices, boardrooms, and contemplative spaces.",
+    story: "Sepuluh pilar perjalanan menaklukkan diri—mulai dari menyalakan tekad (Himmah) hingga meraih kemenangan sejati (Najah). Dirancang khusus untuk ruang kerja, ruang rapat, dan ruang refleksi pemimpin yang mengutamakan integritas.",
+    story_en: "Ten pillars of self-mastery—from igniting high aspiration (Himmah) to attaining true success (Najah). Curated for executive offices, boardrooms, and contemplative spaces.",
   },
   {
     index: 1,
@@ -140,10 +138,8 @@ export const GALLERY = [
     caption_en: "SELF MASTERY - Set of 3 Artworks",
     category: "self-mastery",
     wide: true,
-    story:
-      "Komposisi tiga karya pilihan dari seri Self Mastery yang menghadirkan keseimbangan antara ketenangan batin dan keteguhan langkah di ruang keluarga maupun ruang kerja pribadi.",
-    story_en:
-      "A curated trio from the Self Mastery series bringing harmony between inner stillness and purposeful action to your living or study space.",
+    story: "Komposisi tiga karya pilihan dari seri Self Mastery yang menghadirkan keseimbangan antara ketenangan batin dan keteguhan langkah di ruang keluarga maupun ruang kerja pribadi.",
+    story_en: "A curated trio from the Self Mastery series bringing harmony between inner stillness and purposeful action to your living or study space.",
   },
   {
     index: 2,
@@ -152,10 +148,8 @@ export const GALLERY = [
     caption_en: "NAJAH - Success - CEO Office",
     category: "self-mastery",
     wide: false,
-    story:
-      "Najah bukan sekadar pencapaian materi, melainkan keberhasilan menjaga amanah dan nilai diri di puncak tanggung jawab. Sapuan kuas Shodo yang tegas menjadi pengingat tenang di setiap pengambilan keputusan.",
-    story_en:
-      "Najah goes beyond material gain—it signifies fulfilling trust and purpose at the height of responsibility. Bold Shodo brushwork serves as a quiet anchor for every leadership decision.",
+    story: "Najah bukan sekadar pencapaian materi, melainkan keberhasilan menjaga amanah dan nilai diri di puncak tanggung jawab. Sapuan kuas Shodo yang tegas menjadi pengingat tenang di setiap pengambilan keputusan.",
+    story_en: "Najah goes beyond material gain—it signifies fulfilling trust and purpose at the height of responsibility. Bold Shodo brushwork serves as a quiet anchor for every leadership decision.",
   },
   {
     index: 3,
@@ -164,10 +158,8 @@ export const GALLERY = [
     caption_en: "HIMMAH - High Spirit",
     category: "self-mastery",
     wide: false,
-    story:
-      "Himmah adalah api aspirasi tertinggi yang membedakan jiwa besar dari sekadar rutinitas. Goresan tinta hitamnya melambangkan arah hidup yang jernih dan berani melampaui batas biasa.",
-    story_en:
-      "Himmah is the fire of high aspiration that separates a noble spirit from mere routine. Its ink strokes symbolize clear direction and the courage to rise above mediocrity.",
+    story: "Himmah adalah api aspirasi tertinggi yang membedakan jiwa besar dari sekadar rutinitas. Goresan tinta hitamnya melambangkan arah hidup yang jernih dan berani melampaui batas biasa.",
+    story_en: "Himmah is the fire of high aspiration that separates a noble spirit from mere routine. Its ink strokes symbolize clear direction and the courage to rise above mediocrity.",
   },
   {
     index: 4,
@@ -176,10 +168,8 @@ export const GALLERY = [
     caption_en: "AZM - Resolve",
     category: "self-mastery",
     wide: false,
-    story:
-      "Azm adalah keputusan bulat hati setelah pertimbangan matang—titik saat keraguan ditinggalkan dan langkah pertama dikunci dengan keyakinan penuh kepada Allah.",
-    story_en:
-      "Azm is the decisive resolve of the heart after deep contemplation—the moment doubt is left behind and action begins with full reliance on God.",
+    story: "Azm adalah keputusan bulat hati setelah pertimbangan matang—titik saat keraguan ditinggalkan dan langkah pertama dikunci dengan keyakinan penuh kepada Allah.",
+    story_en: "Azm is the decisive resolve of the heart after deep contemplation—the moment doubt is left behind and action begins with full reliance on God.",
   },
   {
     index: 5,
@@ -188,10 +178,8 @@ export const GALLERY = [
     caption_en: "AZIMAH - Determination",
     category: "self-mastery",
     wide: false,
-    story:
-      "Azimah adalah keteguhan prinsip yang tidak goyah oleh angin perubahan. Dalam estetika Wabi-Sabi, kekuatan sejati tampak pada kesederhanaan yang kokoh.",
-    story_en:
-      "Azimah represents unwavering principle unshaken by shifting winds. In Wabi-Sabi aesthetics, true strength resides in grounded simplicity.",
+    story: "Azimah adalah keteguhan prinsip yang tidak goyah oleh angin perubahan. Dalam estetika Wabi-Sabi, kekuatan sejati tampak pada kesederhanaan yang kokoh.",
+    story_en: "Azimah represents unwavering principle unshaken by shifting winds. In Wabi-Sabi aesthetics, true strength resides in grounded simplicity.",
   },
   {
     index: 6,
@@ -200,10 +188,8 @@ export const GALLERY = [
     caption_en: "MAHIR - Mastery",
     category: "self-mastery",
     wide: false,
-    story:
-      "Mahir lahir dari kesabaran mengasah keahlian secara berulang hingga gerak tangan menyatu dengan kesadaran batin—sebagaimana seorang kaligrafer menyatu dengan kuasnya.",
-    story_en:
-      "Mahir is born from patient repetition until skill merges seamlessly with inner awareness—much like a calligrapher becoming one with the brush.",
+    story: "Mahir lahir dari kesabaran mengasah keahlian secara berulang hingga gerak tangan menyatu dengan kesadaran batin—sebagaimana seorang kaligrafer menyatu dengan kuasnya.",
+    story_en: "Mahir is born from patient repetition until skill merges seamlessly with inner awareness—much like a calligrapher becoming one with the brush.",
   },
   {
     index: 7,
@@ -212,10 +198,8 @@ export const GALLERY = [
     caption_en: "ITQAN - Excellence",
     category: "self-mastery",
     wide: false,
-    story:
-      "Itqan adalah etos kerja spiritual: melakukan setiap karya dengan presisi dan kesungguhan terbaik karena meyakini bahwa Allah mencintai hamba yang menyempurnakan amalnya.",
-    story_en:
-      "Itqan is spiritual craftsmanship: performing every task with utmost precision and devotion, knowing that excellence itself is an act of worship.",
+    story: "Itqan adalah etos kerja spiritual: melakukan setiap karya dengan presisi dan kesungguhan terbaik karena meyakini bahwa Allah mencintai hamba yang menyempurnakan amalnya.",
+    story_en: "Itqan is spiritual craftsmanship: performing every task with utmost precision and devotion, knowing that excellence itself is an act of worship.",
   },
   {
     index: 8,
@@ -224,13 +208,13 @@ export const GALLERY = [
     caption_en: "QUWWAH - Strength",
     category: "self-mastery",
     wide: false,
-    story:
-      "Quwwah memadukan ketangguhan mental dan kelembutan hati. Sapuan kuas yang dinamis merepresentasikan daya tahan menghadapi ujian tanpa kehilangan keluhuran akhlak.",
-    story_en:
-      "Quwwah unites mental resilience with gentleness of heart. Dynamic brushwork embodies endurance through trials without losing grace.",
+    story: "Quwwah memadukan ketangguhan mental dan kelembutan hati. Sapuan kuas yang dinamis merepresentasikan daya tahan menghadapi ujian tanpa kehilangan keluhuran akhlak.",
+    story_en: "Quwwah unites mental resilience with gentleness of heart. Dynamic brushwork embodies endurance through trials without losing grace.",
   },
   {
     index: 9,
     img: "/images/sm-israr7fr.jpeg",
     caption: "ISRAR - Persistence",
     caption_en: "ISRAR - Persistence",
+    category: "self-mastery",
+    wide: false,
