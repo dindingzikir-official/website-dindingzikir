@@ -2,7 +2,7 @@ export const WA_NUMBER = "6281315701979";
 export const WA_DISPLAY = "+62 813-1570-1979";
 
 export const waLink = (text) =>
-  "https://wa.me" + WA_NUMBER + "?text=" + encondeURIComponent(text);
+  "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
 
 export const WA_GENERAL = waLink(
   "Assalamu'alaikum dindingzikir, saya ingin bertanya tentang karya dinding zikir."
