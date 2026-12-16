@@ -397,3 +397,121 @@ export const GALLERY = [
     story_en: "Ya Robb is the most honest cry of a servant when all human strength and effort reach their limit. Its brushstrokes flow with humility and sincere prayer, reminding us that total surrender to the Master of Life is not a sign of weakness, but the pinnacle of peace and inner strength.",
   },
 ];
+export const TESTIMONI = [
+  {
+    name: "Hamba Allah",
+    role: "Pembeli Hampers",
+    role_en: "Hamper Buyer",
+    text: "MasyaAllah, lukisannya cantik banget. Box Kayu Jatinya juga kepake banget buat nyimpen perhiasan.",
+    text_en: "MasyaAllah, the painting is so beautiful. The Teak Wood Box is also super useful for storing jewelry.",
+    product: "Hampers 1 Lukisan",
+    product_en: "1 Painting Hamper",
+  },
+  {
+    name: "Karyawan Corporate",
+    role: "Hadiah Untuk Boss",
+    role_en: "Gift for Boss",
+    text: "Kita pesen custom nama Boss + kalimat Motivasi. Bossnya sampe terharu dan langsung dipajang di meja kerjanya.",
+    text_en: "We ordered a custom Boss name + motivational quote. Our boss was deeply touched and immediately displayed it on their desk.",
+    product: "Hadiah Untuk Boss",
+    product_en: "Gift for Boss",
+  },
+  {
+    name: "Pasangan Pengantin",
+    role: "Kado Nikahan",
+    role_en: "Wedding Gift",
+    text: "Dikasih Hampers 4 lukisan lengkap. Ada sertifikat aslinya, ada box kayu jatinya. Berkesan banget buat rumah baru kita.",
+    text_en: "Received the complete 4-painting Hamper. Comes with an authenticity certificate and teak wood boxes. Very memorable for our new home.",
+    product: "Hampers Lengkap 4 Lukisan",
+    product_en: "Complete 4 Paintings Hamper",
+  },
+];
+export const TESTIMONI = [
+  {
+    name: "Hamba Allah",
+    role: "Pembeli Hampers",
+    role_en: "Hamper Buyer",
+    text: "MasyaAllah, lukisannya cantik banget. Box Kayu Jatinya juga kepake banget buat nyimpen perhiasan.",
+    text_en: "MasyaAllah, the painting is so beautiful. The Teak Wood Box is also super useful for storing jewelry.",
+    product: "Hampers 1 Lukisan",
+    product_en: "1 Painting Hamper",
+  },
+  {
+    name: "Karyawan Corporate",
+    role: "Hadiah Untuk Boss",
+    role_en: "Gift for Boss",
+    text: "Kita pesen custom nama Boss + kalimat Motivasi. Bossnya sampe terharu dan langsung dipajang di meja kerjanya.",
+    text_en: "We ordered a custom Boss name + motivational quote. Our boss was deeply touched and immediately displayed it on their desk.",
+    product: "Hadiah Untuk Boss",
+    product_en: "Gift for Boss",
+  },
+  {
+    name: "Pasangan Pengantin",
+    role: "Kado Nikahan",
+    role_en: "Wedding Gift",
+    text: "Dikasih Hampers 4 lukisan lengkap. Ada sertifikat aslinya, ada box kayu jatinya. Berkesan banget buat rumah baru kita.",
+    text_en: "Received the complete 4-painting Hamper. Comes with an authenticity certificate and teak wood boxes. Very memorable for our new home.",
+    product: "Hampers Lengkap 4 Lukisan",
+    product_en: "Complete 4 Paintings Hamper",
+  },
+];
+export const TESTIMONI = [
+  {
+    name: "Hamba Allah",
+    role: "Pembeli Hampers",
+    role_en: "Hamper Buyer",
+    text: "MasyaAllah, lukisannya cantik banget. Box Kayu Jatinya juga kepake banget buat nyimpen perhiasan.",
+    text_en: "MasyaAllah, the painting is so beautiful. The Teak Wood Box is also super useful for storing jewelry.",
+    product: "Hampers 1 Lukisan",
+    product_en: "1 Painting Hamper",
+  },
+  {
+    name: "Karyawan Corporate",
+    role: "Hadiah Untuk Boss",
+    role_en: "Gift for Boss",
+    text: "Kita pesen custom nama Boss + kalimat Motivasi. Bossnya sampe terharu dan langsung dipajang di meja kerjanya.",
+    text_en: "We ordered a custom Boss name + motivational quote. Our boss was deeply touched and immediately displayed it on their desk.",
+    product: "Hadiah Untuk Boss",
+    product_en: "Gift for Boss",
+  },
+  {
+    name: "Pasangan Pengantin",
+    role: "Kado Nikahan",
+    role_en: "Wedding Gift",
+    text: "Dikasih Hampers 4 lukisan lengkap. Ada sertifikat aslinya, ada box kayu jatinya. Berkesan banget buat rumah baru kita.",
+    text_en: "Received the complete 4-painting Hamper. Comes with an authenticity certificate and teak wood boxes. Very memorable for our new home.",
+    product: "Hampers Lengkap 4 Lukisan",
+    product_en: "Complete 4 Paintings Hamper",
+  },
+];=
+
+export const TESTIMONI = [
+  {
+    name: "Hamba Allah",
+    role: "Pembeli Hampers",
+    role_en: "Hamper Buyer",
+    text: "MasyaAllah, lukisannya cantik banget. Box Kayu Jatinya juga kepake banget buat nyimpen perhiasan.",
+    text_en: "MasyaAllah, the painting is so beautiful. The Teak Wood Box is also super useful for storing jewelry.",
+    product: "Hampers 1 Lukisan",
+    product_en: "1 Painting Hamper",
+  },
+  {
+    name: "Karyawan Corporate",
+    role: "Hadiah Untuk Boss",
+    role_en: "Gift for Boss",
+    text: "Kita pesen custom nama Boss + kalimat Motivasi. Bossnya sampe terharu dan langsung dipajang di meja kerjanya.",
+    text_en: "We ordered a custom Boss name + motivational quote. Our boss was deeply touched and immediately displayed it on their desk.",
+    product: "Hadiah Untuk Boss",
+    product_en: "Gift for Boss",
+  },
+  {
+    name: "Pasangan Pengantin",
+    role: "Kado Nikahan",
+    role_en: "Wedding Gift",
+    text: "Dikasih Hampers 4 lukisan lengkap. Ada sertifikat aslinya, ada box kayu jatinya. Berkesan banget buat rumah baru kita.",
+    text_en: "Received the complete 4-painting Hamper. Comes with an authenticity certificate and teak wood boxes. Very memorable for our new home.",
+    product: "Hampers Lengkap 4 Lukisan",
+    product_en: "Complete 4 Paintings Hamper",
+  },
+];
+
