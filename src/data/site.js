@@ -1,3 +1,32 @@
+export const PROMO_ACTIVE = {
+  active: true,
+  code: "TAHUNBARU2027",
+  badge: "Spesial Akhir Tahun & Tahun Baru 2027",
+  badge_en: "Year-End & New Year 2027 Special",
+  title: "Diskon Spesial Tahun Baru + Gratis Ukir Nama & Kartu Ucapan",
+  title_en: "New Year Special Discount + Free Name Engraving & Greeting Card",
+  subtitle:
+    "Sambut lembaran baru 2027 dengan hadiah penuh doa untuk atasan, klien penting, sahabat, maupun ruang kerja Anda sendiri.",
+  subtitle_en:
+    "Welcome 2027 with a prayer-imbued gift for executives, valued clients, loved ones, or your own workspace.",
+  perks: [
+    "Diskon Khusus Momen Tahun Baru untuk seluruh paket Hampers & Lukisan",
+    "Gratis Ukir Nama & Doa pada Box Kayu Jati Eksklusif",
+    "Gratis Kartu Ucapan Tahun Baru & Sertifikat Keaslian Karya Tangan",
+  ],
+  perks_en: [
+    "Special New Year Discount across all Hamper & Wall Art packages",
+    "Complimentary Custom Name & Prayer Engraving on Teak Wood Box",
+    "Complimentary New Year Greeting Card & Handcrafted Certificate of Authenticity",
+  ],
+  validUntil: "Berlaku hingga 5 Januari 2027",
+  validUntil_en: "Valid through January 5, 2027",
+  waText:
+    "Assalamu'alaikum dindingzikir, saya ingin klaim PROMO TAHUN BARU 2027 (Diskon Spesial + Gratis Ukir Nama & Kartu Ucapan). Boleh info detail paketnya?",
+  waText_en:
+    "Assalamu'alaikum dindingzikir, I would like to claim the NEW YEAR 2027 PROMO (Special Discount + Free Name Engraving & Greeting Card). Could you share the package details?",
+};
+
 export const WA_NUMBER = "6281315701979";
 export const WA_DISPLAY = "+62 813-1570-1979";
 
