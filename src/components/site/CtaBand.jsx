@@ -11,11 +11,11 @@ export default function CtaBand() {
     <section className="relative overflow-hidden bg-[#141312]">
       <div className="absolute inset-0">
         <img
-          src="/images/sufistik/sufistik-mockup-haqq-meditation.jpg"
-          alt="Dinding Zikir Handcrafted Collection"
-          className="w-full h-full object-cover opacity-45"
+          src="/images/sufistik/sufistik-closeup-misteriba.jpeg"
+          alt="Misteri Ba' — Dinding Zikir Handcrafted Collection"
+          className="w-full h-full object-cover object-right opacity-55"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#141312]/95 via-[#141312]/80 to-[#141312]/60" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#141312]/95 via-[#141312]/75 to-[#141312]/40" />
       </div>
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8 py-24 lg:py-32 text-[#F8F6F0]">
         <Reveal>
