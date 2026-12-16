@@ -4,12 +4,10 @@ import { useLanguage } from "@/context/LanguageContext";
 
 const CATEGORIES = [
   { id: "all", label: "Semua", label_en: "All" },
-  { id: "sacred-alchemy", label: "The Sacred Alchemy of Love" },
-  { id: "self-mastery", label: "SM. Self Mastery" },
-  { id: "muhasabah", label: "MUHASABAH" },
-  { id: "sufistik", label: "SUFISTIK" },
   { id: "motivasi", label: "MOTIVASI", label_en: "MOTIVATION" },
-  { id: "dzikir", label: "DZIKIR" },
+  { id: "sufistik", label: "SUFISTIK", label_en: "SUFISTIC" },
+  { id: "muhasabah", label: "MUHASABAH", label_en: "MUHASABAH" },
+  { id: "dzikir", label: "DZIKIR", label_en: "DHIKR" },
 ];
 
 export default function Galeri() {
@@ -20,10 +18,16 @@ export default function Galeri() {
   const { lang } = useLanguage();
   const isEn = lang === "en";
 
-  const filtered =
-    activeCat === "all"
-      ? GALLERY
-      : GALLERY.filter((g) => g.category === activeCat);
+  const filtered = GALLERY.filter((g) => {
+    if (activeCat === "all") return true;
+    if (activeCat === "motivasi") {
+      return g.category === "motivasi" || g.category === "self-mastery";
+    }
+    if (activeCat === "sufistik") {
+      return g.category === "sufistik" || g.category === "sacred-alchemy";
+    }
+    return g.category === activeCat;
+  });
 
   const openCuratorial = (item, currentMode) => {
     setSelectedArt(item);
@@ -121,7 +125,7 @@ export default function Galeri() {
         })}
       </div>
 
-      {/* LIGHTBOX & KURATORIAL SUFISTIK */}
+      {/* LIGHTBOX & KURATORIAL */}
       {selectedArt && (
         <div
           onClick={() => setSelectedArt(null)}
@@ -183,9 +187,9 @@ export default function Galeri() {
                 <span className="inline-block rounded-full border border-[#8B5E3C]/40 px-3 py-1 text-[11px] uppercase tracking-wider text-[#8B5E3C]">
                   {selectedArt.series ||
                     (selectedArt.category === "sacred-alchemy"
-                      ? "The Sacred Alchemy of Love"
+                      ? "Sufistik — The Sacred Alchemy of Love"
                       : selectedArt.category === "self-mastery"
-                      ? "Self Mastery Series"
+                      ? "Motivasi — Self Mastery Series"
                       : "dindingzikir Curated")}
                 </span>
 
