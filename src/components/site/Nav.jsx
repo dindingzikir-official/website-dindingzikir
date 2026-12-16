@@ -1,5 +1,5 @@
-import { EnsoMark, WaIcon } from "./EnsoMark";
-import { scrollToId, WA_GENERAL } from "@/data/site";
+import { WaIcon } from "./EnsoMark";
+import { scrollToId, WA_GENERAL, PROMO_ACTIVE } from "@/data/site";
 import { useLang } from "@/context/LanguageContext";
 
 const LINKS = [
@@ -20,32 +20,32 @@ const go = (e, href) => {
   scrollToId(href);
 };
 
-export default function Nav() {
+export default function Nav({ onOpenPromo }) {
   const { lang, setLang } = useLang();
 
   return (
     <header className="fixed top-0 inset-x-0 z-50 bg-[#F8F6F0]/85 backdrop-blur-md border-b border-[#E5DDCF]">
-      <div className="mx-auto max-w-7xl px-3.5 sm:px-8 h-16 lg:h-[72px] flex items-center justify-between gap-2 sm:gap-6">
+      <div className="mx-auto max-w-7xl px-3 sm:px-8 h-16 lg:h-[72px] flex items-center justify-between gap-1.5 sm:gap-6">
         <a
           href="#"
           onClick={goTop}
           data-testid="nav-brand"
-          className="flex items-center gap-2 sm:gap-3 shrink-0 min-w-0"
+          className="flex items-center gap-1.5 sm:gap-3 shrink-0 min-w-0"
         >
           <img
             src="/images/logo-dz.png"
             alt="Dinding Zikir"
-            className="h-8 sm:h-10 w-auto shrink-0"
+            className="h-7 sm:h-10 w-auto shrink-0"
           />
-          <span className="font-display text-lg sm:text-2xl tracking-wide whitespace-nowrap">
+          <span className="font-display text-base sm:text-2xl tracking-wide whitespace-nowrap">
             dindingzikir
           </span>
-          <span dir="rtl" className="font-arabic text-lg text-[#9D5438] hidden sm:inline pt-1">
+          <span dir="rtl" className="font-arabic text-lg text-[#9D5438] hidden lg:inline pt-1">
             ديني
           </span>
         </a>
 
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden md:flex items-center gap-7">
           {LINKS.map((l) => (
             <a
               key={l.href}
@@ -58,11 +58,23 @@ export default function Nav() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
+        <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+          {PROMO_ACTIVE?.active && (
+            <button
+              type="button"
+              onClick={onOpenPromo}
+              data-testid="nav-promo-btn"
+              className="inline-flex items-center gap-1.5 border border-[#9D5438]/40 bg-[#9D5438]/10 text-[#9D5438] px-2 sm:px-3 py-1 sm:py-1.5 text-[11px] sm:text-xs font-semibold tracking-wider uppercase hover:bg-[#9D5438] hover:text-[#F8F6F0] transition-colors whitespace-nowrap"
+            >
+              <span className="h-1.5 w-1.5 rounded-full bg-[#9D5438] animate-pulse" />
+              <span>PROMO</span>
+            </button>
+          )}
+
           <div
             role="group"
             aria-label="Language switcher"
-            className="inline-flex items-center border border-[#E5DDCF] bg-[#F8F6F0] px-1.5 sm:px-2 py-1 sm:py-1.5 text-[11px] sm:text-xs tracking-wider"
+            className="inline-flex items-center border border-[#E5DDCF] bg-[#F8F6F0] px-1 sm:px-2 py-1 sm:py-1.5 text-[11px] sm:text-xs tracking-wider"
           >
             <button
               type="button"
