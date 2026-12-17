@@ -426,18 +426,29 @@ export const GALLERY = [
     story_en: "Ya Robb is the most honest cry of a servant when all human strength and effort reach their limit. Its brushstrokes flow with humility and sincere prayer, reminding us that total surrender to the Master of Life is not a sign of weakness, but the pinnacle of peace and inner strength.",
   },
   {
-index: 26,
+    index: 26,
     img: "/images/hampers-asli-terbuka.jpg",
-    mockup: "/images/hampers-asli-tertutup1.jpg",
     series: "Hampers Eksklusif — The Sacred Alchemy of Love",
-    caption: "HAMPERS EKSKLUSIF — Box Kayu Jati & Hardbox Custom Ukir Nama",
-    caption_en: "EXCLUSIVE HAMPER — Custom Engraved Teak Wood Box & Hardbox",
+    caption: "HAMPERS EKSKLUSIF — Box Kayu Jati Custom Ukir Nama",
+    caption_en: "EXCLUSIVE HAMPER — Custom Engraved Teak Wood Box",
     category: "sufistik",
-    wide: true,
-    story: "Wujud asli kemasan Hampers Eksklusif dindingzikir: hardbox luar berlapis foil emas dengan kain satin mewah, menyimpan Box Kayu Jati yang diukir khusus dengan nama penerima. Hadiah pernikahan, hari jadi, maupun bingkisan korporat yang abadi dan penuh doa.",
-    story_en: "The authentic packaging of dindingzikir's Exclusive Hamper: a gold-foiled rigid hardbox lined with satin, housing a custom name-engraved Teak Wood Box. An enduring, prayer-imbued gift for weddings, anniversaries, and executive milestones.",
+    wide: false,
+    story: "Wujud asli kemasan dalam Hampers Eksklusif dindingzikir: kain satin mewah dengan Box Kayu Jati yang diukir khusus dengan nama penerima. Hadiah pernikahan maupun bingkisan korporat yang abadi dan penuh doa.",
+    story_en: "The authentic interior of dindingzikir's Exclusive Hamper: luxurious satin lining housing a custom name-engraved Teak Wood Box. An enduring, prayer-imbued gift for weddings and executive milestones.",
+  },
+  {
+    index: 27,
+    img: "/images/hampers-asli-tertutup1.jpg",
+    series: "Hampers Eksklusif — The Sacred Alchemy of Love",
+    caption: "HAMPERS EKSKLUSIF — Rigid Hardbox Gold Foil",
+    caption_en: "EXCLUSIVE HAMPER — Gold-Foiled Rigid Hardbox",
+    category: "sufistik",
+    wide: false,
+    story: "Tampak luar rigid hardbox warna burgundy berlapis foil emas eksklusif dengan ukiran nama pengantin atau penerima—siap menjadi bingkisan berkelas tanpa perlu dibungkus ulang.",
+    story_en: "Exterior view of the burgundy rigid hardbox finished with exclusive gold foil and personalized recipient lettering—ready to present as a prestigious gift.",
   },
     ];
+
 export const TESTIMONI = [
   {
     name: "Hamba Allah",
