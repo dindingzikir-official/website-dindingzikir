@@ -142,7 +142,7 @@ export const PRODUCTS = [
     desc: "Lengkap! 4 Lukisan SIDQ, TADHIYAH, WAFA, MAHABBAH + 4 Box Kayu Jati ukir nama & sertifikat keaslian.",
     desc_en: "Complete set! 4 Paintings (SIDQ, TADHIYAH, WAFA, MAHABBAH) + 4 custom-engraved Teak Wood Boxes & certificates of authenticity.",
     base: 2950000,
-    texture: "/images/hampers-wafa-mockup.jpeg",
+    texture: "/images/hampers-asli-terbuka.jpg",
     frame: "border-[12px] border-[#8B5E3C]",
     art: "text-[#1F1D1B]",
     seal: "WAFA",
@@ -425,7 +425,19 @@ export const GALLERY = [
     story: "Ya Robb adalah seruan paling jujur dari seorang hamba ketika segala daya dan upaya telah mencapai batasnya. Sapuan kuasnya mengalir dengan kerendahan hati dan ketulusan doa, mengingatkan bahwa berserah penuh kepada Sang Pemilik Hidup bukanlah tanda kelemahan, melainkan puncak ketenangan dan kekuatan jiwa.",
     story_en: "Ya Robb is the most honest cry of a servant when all human strength and effort reach their limit. Its brushstrokes flow with humility and sincere prayer, reminding us that total surrender to the Master of Life is not a sign of weakness, but the pinnacle of peace and inner strength.",
   },
-];
+  {
+index: 26,
+    img: "/images/hampers-asli-terbuka.jpg",
+    mockup: "/images/hampers-asli-tertutup1.jpg",
+    series: "Hampers Eksklusif — The Sacred Alchemy of Love",
+    caption: "HAMPERS EKSKLUSIF — Box Kayu Jati & Hardbox Custom Ukir Nama",
+    caption_en: "EXCLUSIVE HAMPER — Custom Engraved Teak Wood Box & Hardbox",
+    category: "sufistik",
+    wide: true,
+    story: "Wujud asli kemasan Hampers Eksklusif dindingzikir: hardbox luar berlapis foil emas dengan kain satin mewah, menyimpan Box Kayu Jati yang diukir khusus dengan nama penerima. Hadiah pernikahan, hari jadi, maupun bingkisan korporat yang abadi dan penuh doa.",
+    story_en: "The authentic packaging of dindingzikir's Exclusive Hamper: a gold-foiled rigid hardbox lined with satin, housing a custom name-engraved Teak Wood Box. An enduring, prayer-imbued gift for weddings, anniversaries, and executive milestones.",
+  },
+    ];
 export const TESTIMONI = [
   {
     name: "Hamba Allah",
