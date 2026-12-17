@@ -2,12 +2,11 @@
 <urlset xmlns="http://sitemaps.org"
         xmlns:image="http://google.com">
   <url>
-    <loc>https://dindingzikir.biz.id</loc>
+    <loc>https://dindingzikir.biz.id/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
 
-    <!-- Koleksi MASTERPIECE (Custom Kanvas Tebal) -->
     <image:image>
       <image:loc>https://dindingzikir.biz.id</image:loc>
       <image:title>Kaligrafi Kontemporer ALLAH — Masterpiece Custom Kanvas Tebal dindingzikir</image:title>
@@ -30,15 +29,6 @@
     </image:image>
     <image:image>
       <image:loc>https://dindingzikir.biz.id</image:loc>
-      <image:title>Kaligrafi Kontemporer Misteri Ba di Ruangan — dindingzikir</image:title>
-    </image:image>
-    <!-- Seri Dzikir -->
-    <image:image>
-      <image:loc>https://dindingzikir.biz.id</image:loc>
-      <image:title>Kaligrafi Kontemporer Astaghfirullah — Seri Dzikir dindingzikir</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://dindingzikir.biz.id</image:loc>
       <image:title>Kaligrafi Kontemporer Subhanallah — Seri Dzikir dindingzikir</image:title>
     </image:image>
     <image:image>
@@ -53,8 +43,6 @@
       <image:loc>https://dindingzikir.biz.id</image:loc>
       <image:title>Kaligrafi Kontemporer La Ilaha Illallah — Seri Dzikir dindingzikir</image:title>
     </image:image>
-
-    <!-- Hampers Eksklusif Box Kayu Jati -->
     <image:image>
       <image:loc>https://dindingzikir.biz.id</image:loc>
       <image:title>Hampers Pernikahan Eksklusif Box Kayu Jati Custom Ukir Nama — dindingzikir</image:title>
