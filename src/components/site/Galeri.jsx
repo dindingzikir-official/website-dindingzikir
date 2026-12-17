@@ -83,7 +83,6 @@ export default function Galeri() {
         })}
       </div>
 
-      {/* VIDEO REFLEKSI DZIKIR OTOMATIS SAAT TAB DZIKIR DIKLIK */}
       {activeCat === "dzikir" && (
         <div className="mx-auto mt-8 max-w-4xl overflow-hidden rounded-3xl bg-[#161514] shadow-xl">
           <div className="relative aspect-video w-full bg-black">
@@ -191,7 +190,6 @@ export default function Galeri() {
         })}
       </div>
 
-      {/* LIGHTBOX & KURATORIAL */}
       {selectedArt && (
         <div
           onClick={() => setSelectedArt(null)}
@@ -209,7 +207,6 @@ export default function Galeri() {
               ✕
             </button>
 
-            {/* GAMBAR UTUH TANPA TERPOTONG */}
             <div className="flex flex-1 flex-col items-center justify-center bg-[#EFECE4] p-4 md:w-3/5">
               <img
                 src={
@@ -247,7 +244,6 @@ export default function Galeri() {
               )}
             </div>
 
-            {/* NARASI KURATORIAL & TOMBOL PESAN */}
             <div className="flex flex-col justify-between overflow-y-auto p-6 md:w-2/5">
               <div>
                 <span className="inline-block rounded-full border border-[#8B5E3C]/40 px-3 py-1 text-[11px] uppercase tracking-wider text-[#8B5E3C]">
@@ -258,4 +254,10 @@ export default function Galeri() {
                       ? "Motivasi — Self Mastery Series"
                       : "dindingzikir Curated")}
                 </span>
+
+                <h3 className="mt-3 text-xl font-bold leading-snug md:text-2xl">
+                  {isEn && selectedArt.caption_en
+                    ? selectedArt.caption_en
+                    : selectedArt.caption}
+                </h3>
 
