@@ -4,6 +4,7 @@ import { useLanguage } from "@/context/LanguageContext";
 
 const CATEGORIES = [
   { id: "all", label: "Semua", label_en: "All" },
+  { id: "masterpiece", label: "MASTERPIECE", label_en: "MASTERPIECE" },
   { id: "motivasi", label: "MOTIVASI", label_en: "MOTIVATION" },
   { id: "sufistik", label: "SUFISTIK", label_en: "SUFISTIC" },
   { id: "muhasabah", label: "MUHASABAH", label_en: "MUHASABAH" },
