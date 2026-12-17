@@ -1,4 +1,4 @@
-import { useState, useRef } from "react";
+import { useState } from "react";
 import { GALLERY, waLink } from "@/data/site";
 import { useLanguage } from "@/context/LanguageContext";
 
@@ -15,8 +15,6 @@ export default function Galeri() {
   const [viewMode, setViewMode] = useState({});
   const [selectedArt, setSelectedArt] = useState(null);
   const [modalMode, setModalMode] = useState("lukisan");
-  const [isMuted, setIsMuted] = useState(true);
-  const videoRef = useRef(null);
   const { lang } = useLanguage();
   const isEn = lang === "en";
 
@@ -36,23 +34,6 @@ export default function Galeri() {
     setModalMode(currentMode);
   };
 
-  const handleCategoryChange = (catId) => {
-    setActiveCat(catId);
-    if (catId === "dzikir") {
-      setIsMuted(true);
-    }
-  };
-
-  const toggleSound = () => {
-    if (!videoRef.current) return;
-    const nextMuted = !isMuted;
-    videoRef.current.muted = nextMuted;
-    setIsMuted(nextMuted);
-    if (!nextMuted && videoRef.current.paused) {
-      videoRef.current.play();
-    }
-  };
-
   return (
     <section id="galeri" className="mx-auto max-w-6xl px-5 py-16">
       <h2 className="text-center text-3xl font-bold">
@@ -70,7 +51,7 @@ export default function Galeri() {
           return (
             <button
               key={c.id}
-              onClick={() => handleCategoryChange(c.id)}
+              onClick={() => setActiveCat(c.id)}
               className={`rounded-full px-4 py-2 text-sm border transition ${
                 activeCat === c.id
                   ? "bg-black text-white border-black"
@@ -82,48 +63,6 @@ export default function Galeri() {
           );
         })}
       </div>
-
-      {activeCat === "dzikir" && (
-        <div className="mx-auto mt-8 max-w-4xl overflow-hidden rounded-3xl bg-[#161514] shadow-xl">
-          <div className="relative aspect-video w-full bg-black">
-            <video
-              ref={videoRef}
-              src="/video/dzikir/video-dzikir.mp4"
-              autoPlay
-              loop
-              muted={isMuted}
-              playsInline
-              className="h-full w-full object-cover"
-            />
-
-            <button
-              onClick={toggleSound}
-              className="absolute bottom-3 right-3 z-10 flex items-center gap-1.5 rounded-full bg-black/75 px-4 py-2 text-xs font-medium text-white backdrop-blur-md transition hover:bg-black"
-            >
-              {isMuted ? (
-                <span>
-                  {isEn ? "🔊 Unmute Dhikr Audio" : "🔊 Aktifkan Suara Zikir"}
-                </span>
-              ) : (
-                <span>
-                  {isEn ? "🔇 Mute Audio" : "🔇 Bisukan Suara"}
-                </span>
-              )}
-            </button>
-          </div>
-
-          <div className="px-5 py-4 text-center text-[#F8F6F0]">
-            <div className="text-xs tracking-widest uppercase text-[#C9A97E]">
-              Astaghfirullah • Subhanallah • Alhamdulillah • Allahu Akbar • La ilaha illallah
-            </div>
-            <div className="mt-1 text-xs opacity-75">
-              {isEn
-                ? "Let the eyes behold, let the heart remember Allah."
-                : "Mata memandang, hati berdzikir dalam hening."}
-            </div>
-          </div>
-        </div>
-      )}
 
       <div className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-4">
         {filtered.map((g) => {
@@ -254,6 +193,43 @@ export default function Galeri() {
                       : "dindingzikir Curated")}
                 </span>
 
-                <div className="mt-3 text-xl font-bold leading-snug md:text-2xl">
+                <h3 className="mt-3 text-xl font-bold leading-snug md:text-2xl">
                   {isEn && selectedArt.caption_en
                     ? selectedArt.caption_en
+                    : selectedArt.caption}
+                </h3>
+
+                <p className="mt-4 text-sm leading-relaxed text-[#1F1D1B]/85">
+                  {isEn
+                    ? selectedArt.story_en ||
+                      "Handcrafted contemporary Arabic calligraphy blending authentic letterforms with expressive Shodo brushwork and Wabi-Sabi serenity—bringing mindful remembrance into your living or working space."
+                    : selectedArt.story ||
+                      "Karya kaligrafi Arab kontemporer buatan tangan yang memadukan kemurnian anatomi huruf dengan ekspresi sapuan kuas Shodo dan ketenangan Wabi-Sabi. Hadir sebagai pengingat spiritual sekaligus penguat karakter ruang Anda."}
+                </p>
+              </div>
+
+              <div className="mt-6 border-t border-black/10 pt-4">
+                <a
+                  href={waLink(
+                    isEn
+                      ? `Assalamu'alaikum dindingzikir, I am interested in the artwork "${
+                          selectedArt.caption_en || selectedArt.caption
+                        }". Could you share its availability and details?`
+                      : `Assalamu'alaikum dindingzikir, saya tertarik dengan karya "${selectedArt.caption}". Boleh info detail ukuran, harga, dan ketersediaannya?`
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block w-full rounded-full bg-[#1F1D1B] py-3 text-center text-sm font-medium text-white transition hover:bg-black"
+                >
+                  {isEn
+                    ? "Inquire / Order via WhatsApp"
+                    : "Pesan / Tanya Karya Ini (WhatsApp)"}
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+    </section>
+  );
+}
