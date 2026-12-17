@@ -504,7 +504,6 @@ export const GALLERY = [
     story_en: "The declaration of Tawhid, La ilaha illallah, rendered in meditative Wabi-Sabi brushwork—anchoring the entire journey of remembrance to one truth: Allah alone is our refuge and return.",
   },
     {
-      {
     index: 33,
     img: "/images/masterpiece/masterpiece-closeup-allah.jpg",
     mockup: "/images/masterpiece/masterpiece-allah.jpg",
