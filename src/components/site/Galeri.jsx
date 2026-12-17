@@ -101,30 +101,26 @@ export default function Galeri() {
               className="absolute bottom-3 right-3 z-10 flex items-center gap-1.5 rounded-full bg-black/75 px-4 py-2 text-xs font-medium text-white backdrop-blur-md transition hover:bg-black"
             >
               {isMuted ? (
-                <>
-                  <span>🔊</span>
-                  <span>
-                    {isEn ? "Unmute Dhikr Audio" : "Aktifkan Suara Zikir"}
-                  </span>
-                </>
+                <span>
+                  {isEn ? "🔊 Unmute Dhikr Audio" : "🔊 Aktifkan Suara Zikir"}
+                </span>
               ) : (
-                <>
-                  <span>🔇</span>
-                  <span>{isEn ? "Mute Audio" : "Bisukan Suara"}</span>
-                </>
+                <span>
+                  {isEn ? "🔇 Mute Audio" : "🔇 Bisukan Suara"}
+                </span>
               )}
             </button>
           </div>
 
           <div className="px-5 py-4 text-center text-[#F8F6F0]">
-            <p className="text-xs tracking-widest uppercase text-[#C9A97E]">
+            <div className="text-xs tracking-widest uppercase text-[#C9A97E]">
               Astaghfirullah • Subhanallah • Alhamdulillah • Allahu Akbar • La ilaha illallah
-            </p>
-            <p className="mt-1 text-xs opacity-75">
+            </div>
+            <div className="mt-1 text-xs opacity-75">
               {isEn
                 ? "Let the eyes behold, let the heart remember Allah."
                 : "Mata memandang, hati berdzikir dalam hening."}
-            </p>
+            </div>
           </div>
         </div>
       )}
@@ -190,6 +186,7 @@ export default function Galeri() {
         })}
       </div>
 
+      {/* LIGHTBOX & KURATORIAL */}
       {selectedArt && (
         <div
           onClick={() => setSelectedArt(null)}
@@ -207,6 +204,7 @@ export default function Galeri() {
               ✕
             </button>
 
+            {/* GAMBAR UTUH TANPA TERPOTONG */}
             <div className="flex flex-1 flex-col items-center justify-center bg-[#EFECE4] p-4 md:w-3/5">
               <img
                 src={
@@ -244,6 +242,7 @@ export default function Galeri() {
               )}
             </div>
 
+            {/* NARASI KURATORIAL & TOMBOL PESAN */}
             <div className="flex flex-col justify-between overflow-y-auto p-6 md:w-2/5">
               <div>
                 <span className="inline-block rounded-full border border-[#8B5E3C]/40 px-3 py-1 text-[11px] uppercase tracking-wider text-[#8B5E3C]">
@@ -255,9 +254,6 @@ export default function Galeri() {
                       : "dindingzikir Curated")}
                 </span>
 
-                <h3 className="mt-3 text-xl font-bold leading-snug md:text-2xl">
+                <div className="mt-3 text-xl font-bold leading-snug md:text-2xl">
                   {isEn && selectedArt.caption_en
                     ? selectedArt.caption_en
-                    : selectedArt.caption}
-                </h3>
-
