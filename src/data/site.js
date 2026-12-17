@@ -143,6 +143,7 @@ export const PRODUCTS = [
     desc_en: "Complete set! 4 Paintings (SIDQ, TADHIYAH, WAFA, MAHABBAH) + 4 custom-engraved Teak Wood Boxes & certificates of authenticity.",
     base: 2950000,
     texture: "/images/hampers-asli-terbuka.jpg",
+    texture2: "/images/hampers-asli-tertutup1.jpg",
     frame: "border-[12px] border-[#8B5E3C]",
     art: "text-[#1F1D1B]",
     seal: "WAFA",
