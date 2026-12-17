@@ -17,7 +17,6 @@ export default function Galeri() {
   const [modalMode, setModalMode] = useState("lukisan");
   const [isMuted, setIsMuted] = useState(true);
   const videoRef = useRef(null);
-
   const { lang } = useLanguage();
   const isEn = lang === "en";
 
@@ -39,14 +38,14 @@ export default function Galeri() {
 
   return (
     <section id="galeri" className="mx-auto max-w-6xl px-5 py-16">
-      <h2 className="text-center text-3xl font-bold">
+      <div className="text-center text-3xl font-bold">
         {isEn ? "Gallery" : "Galeri"}
-      </h2>
-      <p className="mt-2 text-center text-sm opacity-70">
+      </div>
+      <div className="mt-2 text-center text-sm opacity-70">
         {isEn
           ? "Tap any artwork to view full size & read its curatorial story"
           : "Ketuk karya untuk melihat gambar utuh & membaca narasi kuratorialnya"}
-      </p>
+      </div>
 
       <div className="mt-6 flex flex-wrap justify-center gap-2">
         {CATEGORIES.map((c) => {
@@ -56,7 +55,18 @@ export default function Galeri() {
               key={c.id}
               onClick={() => setActiveCat(c.id)}
               className={`rounded-full px-4 py-2 text-sm border transition ${
-                      {activeCat === "dzikir" && (
+                activeCat === c.id
+                  ? "bg-black text-white border-black"
+                  : "bg-white text-black border-gray-300"
+              }`}
+            >
+              {catLabel}
+            </button>
+          );
+        })}
+      </div>
+
+      {activeCat === "dzikir" && (
         <div className="mx-auto mt-8 max-w-4xl overflow-hidden rounded-3xl bg-[#161514] shadow-xl">
           <div className="relative aspect-video w-full bg-black">
             <video
@@ -95,18 +105,6 @@ export default function Galeri() {
           </div>
         </div>
       )}
-
-                activeCat === c.id
-                  ? "bg-black text-white border-black"
-                  : "bg-white text-black border-gray-300"
-              }`}
-            >
-              {catLabel}
-            </button>
-          );
-        })}
-      </div>
-
       <div className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-4">
         {filtered.map((g) => {
           const mode = viewMode[g.index] || "lukisan";
@@ -168,7 +166,6 @@ export default function Galeri() {
         })}
       </div>
 
-      {/* LIGHTBOX & KURATORIAL */}
       {selectedArt && (
         <div
           onClick={() => setSelectedArt(null)}
@@ -186,7 +183,6 @@ export default function Galeri() {
               ✕
             </button>
 
-            {/* GAMBAR UTUH TANPA TERPOTONG */}
             <div className="flex flex-1 flex-col items-center justify-center bg-[#EFECE4] p-4 md:w-3/5">
               <img
                 src={
@@ -224,7 +220,6 @@ export default function Galeri() {
               )}
             </div>
 
-            {/* NARASI KURATORIAL & TOMBOL PESAN */}
             <div className="flex flex-col justify-between overflow-y-auto p-6 md:w-2/5">
               <div>
                 <span className="inline-block rounded-full border border-[#8B5E3C]/40 px-3 py-1 text-[11px] uppercase tracking-wider text-[#8B5E3C]">
@@ -236,19 +231,19 @@ export default function Galeri() {
                       : "dindingzikir Curated")}
                 </span>
 
-                <h3 className="mt-3 text-xl font-bold leading-snug md:text-2xl">
+                <div className="mt-3 text-xl font-bold leading-snug md:text-2xl">
                   {isEn && selectedArt.caption_en
                     ? selectedArt.caption_en
                     : selectedArt.caption}
-                </h3>
+                </div>
 
-                <p className="mt-4 text-sm leading-relaxed text-[#1F1D1B]/85">
+                <div className="mt-4 text-sm leading-relaxed text-[#1F1D1B]/85">
                   {isEn
                     ? selectedArt.story_en ||
                       "Handcrafted contemporary Arabic calligraphy blending authentic letterforms with expressive Shodo brushwork and Wabi-Sabi serenity—bringing mindful remembrance into your living or working space."
                     : selectedArt.story ||
                       "Karya kaligrafi Arab kontemporer buatan tangan yang memadukan kemurnian anatomi huruf dengan ekspresi sapuan kuas Shodo dan ketenangan Wabi-Sabi. Hadir sebagai pengingat spiritual sekaligus penguat karakter ruang Anda."}
-                </p>
+                </div>
               </div>
 
               <div className="mt-6 border-t border-black/10 pt-4">
@@ -276,4 +271,3 @@ export default function Galeri() {
     </section>
   );
 }
- 
