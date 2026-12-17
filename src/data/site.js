@@ -504,14 +504,14 @@ export const GALLERY = [
     story_en: "The declaration of Tawhid, La ilaha illallah, rendered in meditative Wabi-Sabi brushwork—anchoring the entire journey of remembrance to one truth: Allah alone is our refuge and return.",
   },
     {
+      {
     index: 33,
-    img: "/images/masterpiece/masterpiece-allah.jpg",
+    img: "/images/masterpiece/masterpiece-closeup-allah.jpg",
     mockup: "/images/masterpiece/masterpiece-allah.jpg",
     series: "MASTERPIECE — Maqam Tertinggi (Custom Canvas)",
     caption: "ALLAH — Al-Ism Al-A'zham (Custom Kanvas Tebal)",
     caption_en: "ALLAH — The Supreme Name (Custom Thick Canvas)",
     category: "masterpiece",
-    wide: true,
     story: "Karya puncak dindingzikir berlafaz Agung ALLAH—manifestasi ketenangan mutlak dan pusat seluruh kesadaran jiwa. Dapat dipesan secara Custom Hand-Painted di atas Kanvas Tebal (Gallery Wrap) dengan ukuran bebas sesuai dimensi dinding ruang utama Anda, lengkap dengan Sertifikat Keaslian bertanda tangan seniman.",
     story_en: "dindingzikir's pinnacle work bearing the Supreme Name ALLAH—manifesting absolute serenity and the center of all spiritual consciousness. Available as a Custom Hand-Painted piece on thick gallery-wrap canvas in bespoke dimensions, complete with a signed Certificate of Authenticity.",
   },
@@ -523,7 +523,6 @@ export const GALLERY = [
     caption: "HU (هُوَ) — Pusaran Tauhid & Keheningan (Custom Kanvas Tebal)",
     caption_en: "HU (هُوَ) — Vortex of Tawhid & Stillness (Custom Thick Canvas)",
     category: "masterpiece",
-    wide: true,
     story: "Sapuan kuas Shodo monumental berlafaz HU (Dia Yang Maha Tunggal)—menggambarkan gerak melingkar menuju satu pusat Ilahi dengan aksen merah yang menyala dalam hening Wabi-Sabi. Tersedia pesanan Custom Hand-Painted di atas Kanvas Tebal ukuran bebas untuk kolektor.",
     story_en: "Monumental Shodo brushwork of HU (He, the One)—depicting a meditative orbit toward the Divine center with a vivid red accent in Wabi-Sabi stillness. Available for bespoke thick-canvas custom commissions.",
   },
@@ -535,24 +534,10 @@ export const GALLERY = [
     caption: "MISTERI BA' (ب) — Rahasia di Balik Titik (Custom Kanvas Tebal)",
     caption_en: "THE MYSTERY OF BA' (ب) — Secret of the Dot (Custom Thick Canvas)",
     category: "masterpiece",
-    wide: true,
     story: "Eksplorasi filosofis huruf Ba' dan titik merah di bawahnya—simbol awal mula segala huruf, ilmu, dan semesta penciptaan. Dilukis manual dengan sapuan penuh energi di atas Kanvas Tebal ukuran custom sesuai permintaan kolektor.",
     story_en: "A philosophical exploration of the letter Ba' and the crimson dot beneath it—symbolizing the origin of all letters, knowledge, and creation. Hand-painted with raw expressive energy on bespoke thick canvas.",
   },
-  {
-    index: 36,
-    img: "/images/masterpiece/materpiece-closeup-lailahailallah.jpeg",
-    mockup: "/images/dzikir/mockup-dzikir-lhailahailallah.jpeg",
-    series: "MASTERPIECE — Maqam Tertinggi (Custom Canvas)",
-    caption: "LA ILAHA ILLALLAH — Puncak Kesaksian Tauhid (Custom Kanvas Tebal)",
-    caption_en: "LA ILAHA ILLALLAH — Pinnacle of Tawhid (Custom Thick Canvas)",
-    category: "masterpiece",
-    wide: true,
-    story: "Kalimat tauhid agung yang ditarik dalam satu tarikan napas kuas Shodo yang mengalir dan menggetarkan hati—menghadirkan wibawa spiritual di ruang tamu, lobi, maupun ruang kontemplasi pribadi. Tersedia Custom Kanvas Tebal ukuran bebas.",
-    story_en: "The supreme declaration of Tawhid drawn in a flowing, soul-stirring Shodo brushstroke—bringing commanding spiritual presence to living spaces, lobbies, or private sanctuaries. Available in bespoke thick-canvas dimensions.",
-  },
-    ];
-
+];
 export const TESTIMONI = [
   {
     name: "Hamba Allah",
