@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useRef } from "react";
 import { GALLERY, waLink } from "@/data/site";
 import { useLanguage } from "@/context/LanguageContext";
 
@@ -15,6 +15,9 @@ export default function Galeri() {
   const [viewMode, setViewMode] = useState({});
   const [selectedArt, setSelectedArt] = useState(null);
   const [modalMode, setModalMode] = useState("lukisan");
+  const [isMuted, setIsMuted] = useState(true);
+  const videoRef = useRef(null);
+
   const { lang } = useLanguage();
   const isEn = lang === "en";
 
@@ -53,6 +56,46 @@ export default function Galeri() {
               key={c.id}
               onClick={() => setActiveCat(c.id)}
               className={`rounded-full px-4 py-2 text-sm border transition ${
+                      {activeCat === "dzikir" && (
+        <div className="mx-auto mt-8 max-w-4xl overflow-hidden rounded-3xl bg-[#161514] shadow-xl">
+          <div className="relative aspect-video w-full bg-black">
+            <video
+              ref={videoRef}
+              src="/video/dzikir/video-dzikir.mp4"
+              autoPlay
+              loop
+              muted={isMuted}
+              playsInline
+              className="h-full w-full object-cover"
+            />
+            <button
+              onClick={() => {
+                if (!videoRef.current) return;
+                const next = !isMuted;
+                videoRef.current.muted = next;
+                setIsMuted(next);
+                if (!next && videoRef.current.paused) videoRef.current.play();
+              }}
+              className="absolute bottom-3 right-3 z-10 rounded-full bg-black/75 px-4 py-2 text-xs font-medium text-white backdrop-blur-md"
+            >
+              {isMuted
+                ? isEn ? "🔊 Unmute Dhikr Audio" : "🔊 Aktifkan Suara Zikir"
+                : isEn ? "🔇 Mute Audio" : "🔇 Bisukan Suara"}
+            </button>
+          </div>
+          <div className="px-5 py-4 text-center text-[#F8F6F0]">
+            <div className="text-xs tracking-widest uppercase text-[#C9A97E]">
+              Astaghfirullah • Subhanallah • Alhamdulillah • Allahu Akbar • La ilaha illallah
+            </div>
+            <div className="mt-1 text-xs opacity-75">
+              {isEn
+                ? "Let the eyes behold, let the heart remember Allah."
+                : "Mata memandang, hati berdzikir dalam hening."}
+            </div>
+          </div>
+        </div>
+      )}
+
                 activeCat === c.id
                   ? "bg-black text-white border-black"
                   : "bg-white text-black border-gray-300"
