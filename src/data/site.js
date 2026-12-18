@@ -549,8 +549,8 @@ export const GALLERY = [
   },
   {
     index: 37,
-    img: "/images/muhasabah/muhasabah-muraqabah-or.jpeg",
-    mockup: "/images/muhasabah/muhasabah-muraqabah-or.jpeg",
+    img: "/images/muhasabah/muhasabah-muraqabah-ori.jpeg",
+    mockup: "/images/muhasabah/muhasabah-muraqabah-ori.jpeg",
     series: "Seri Muhasabah — Perjalanan Pulang Jiwa",
     caption: "MURAQABAH (مُرَاقَبَة) — Mawas Diri",
     caption_en: "MURAQABAH (مُرَاقَبَة) — Watchful Presence",
