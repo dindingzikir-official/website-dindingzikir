@@ -503,10 +503,10 @@ export const GALLERY = [
     story: "Kalimat tauhid La ilaha illallah dalam tarikan kuas Wabi-Sabi yang hening dan mendalam—mengunci seluruh perjalanan zikir kembali pada satu titik: hanya Allah tempat bergantung dan pulang.",
     story_en: "The declaration of Tawhid, La ilaha illallah, rendered in meditative Wabi-Sabi brushwork—anchoring the entire journey of remembrance to one truth: Allah alone is our refuge and return.",
   },
-    {
+      {
     index: 33,
-    img: "/images/masterpiece/masterpiece-closeup-allah.jpg",
-    mockup: "/images/masterpiece/masterpiece-allah.jpg",
+    img: "/images/masterpiece/masterpiece-allah.jpg",
+    mockup: "/images/masterpiece/masterpiece-closeup-allah.jpg",
     series: "MASTERPIECE — Maqam Tertinggi (Custom Canvas)",
     caption: "ALLAH — Al-Ism Al-A'zham (Custom Kanvas Tebal)",
     caption_en: "ALLAH — The Supreme Name (Custom Thick Canvas)",
@@ -516,8 +516,8 @@ export const GALLERY = [
   },
   {
     index: 34,
-    img: "/images/masterpiece/masterpiece-closeup-hu.jpeg",
-    mockup: "/images/masterpiece/masterpiece-hu.jpeg",
+    img: "/images/masterpiece/masterpiece-hu.jpeg",
+    mockup: "/images/masterpiece/masterpiece-closeup-hu.jpeg",
     series: "MASTERPIECE — Maqam Tertinggi (Custom Canvas)",
     caption: "HU (هُوَ) — Pusaran Tauhid & Keheningan (Custom Kanvas Tebal)",
     caption_en: "HU (هُوَ) — Vortex of Tawhid & Stillness (Custom Thick Canvas)",
@@ -527,8 +527,8 @@ export const GALLERY = [
   },
   {
     index: 35,
-    img: "/images/masterpiece/masterpiece-closeup-misteriba.jpg",
-    mockup: "/images/masterpiece/masterpiece-misteriba.jpg",
+    img: "/images/masterpiece/masterpiece-misteriba.jpg",
+    mockup: "/images/masterpiece/masterpiece-closeup-misteriba.jpg",
     series: "MASTERPIECE — Maqam Tertinggi (Custom Canvas)",
     caption: "MISTERI BA' (ب) — Rahasia di Balik Titik (Custom Kanvas Tebal)",
     caption_en: "THE MYSTERY OF BA' (ب) — Secret of the Dot (Custom Thick Canvas)",
@@ -537,6 +537,7 @@ export const GALLERY = [
     story_en: "A philosophical exploration of the letter Ba' and the crimson dot beneath it—symbolizing the origin of all letters, knowledge, and creation. Hand-painted with raw expressive energy on bespoke thick canvas.",
   },
 ];
+
 export const TESTIMONI = [
   {
     name: "Hamba Allah",
