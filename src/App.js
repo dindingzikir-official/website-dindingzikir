@@ -9,6 +9,7 @@ import CtaBand from "@/components/site/CtaBand";
 import Katalog from "@/components/site/Katalog";
 import Galeri from "@/components/site/Galeri";
 import Testimoni from "@/components/site/Testimoni";
+import Jurnal from "@/components/site/Jurnal";
 import Footer from "@/components/site/Footer";
 import PromoModal from "@/components/site/PromoModal";
 import { LanguageProvider } from "@/context/LanguageContext";
@@ -59,7 +60,9 @@ function Site() {
         <CtaBand />
         <Katalog />
         <Galeri />
-        <Testimoni />
+      <Jurnal />
+      <Testimoni />
+
       </main>
       <Footer />
       <PromoModal open={promoOpen} onClose={() => setPromoOpen(false)} />
