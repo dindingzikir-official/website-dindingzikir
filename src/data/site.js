@@ -461,7 +461,7 @@ export const GALLERY = [
   },
   {
     index: 29,
-    img: "/images/dzikir/mockup-dzikir-subhanallah.jpeg",
+    img: "/images/dzikir/mockup-dzikir-subhanallah.jpg",
     mockup: "/images/dzikir/mockup-dzikir-subhanallah.jpeg",
     series: "Seri Dzikir — Mata Memandang, Hati Berdzikir",
     caption: "SUBHANALLAH — Takjub dalam Kesucian-Nya",
