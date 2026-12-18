@@ -167,6 +167,171 @@ export default function Galeri() {
           );
         })}
       </div>
+      {/* KATALOG HARGA DIGITAL FILE & ART PRINT */}
+      <div
+        id="pricelist-print"
+        className="mt-16 rounded-3xl border border-black/10 bg-[#F8F6F0] p-6 shadow-sm md:p-10"
+      >
+        <div className="text-center">
+          <span className="inline-block rounded-full border border-[#8B5E3C]/40 px-3 py-1 text-[11px] uppercase tracking-widest text-[#8B5E3C]">
+            {isEn ? "Edition & Print Price List" : "Katalog Harga Digital File & Art Print"}
+          </span>
+          <h3 className="mt-3 text-2xl font-bold md:text-3xl">
+            {isEn
+              ? "Digital Self-Print Files & Fine Art Prints"
+              : "Daftar Harga File Cetak Mandiri & Cetak Studio"}
+          </h3>
+          <p className="mx-auto mt-2 max-w-2xl text-sm opacity-75">
+            {isEn
+              ? "Available for Seri Dzikir, Muhasabah, Sufistik & Motivasi. Looking for a bespoke size outside the list below? Feel free to consult via WhatsApp."
+              : "Tersedia untuk Seri Dzikir, Muhasabah, Sufistik & Motivasi. Butuh ukuran custom di luar daftar harga di bawah? Silakan konsultasi langsung via WhatsApp."}
+          </p>
+        </div>
+
+        <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2">
+          {/* KARTU 1: DIGITAL FILE */}
+          <div className="flex flex-col justify-between rounded-2xl border border-black/10 bg-white p-6">
+            <div>
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#8B5E3C]">
+                  {isEn ? "Option 01 • Instant Delivery" : "Opsi 01 • Kirim Cepat Tanpa Ongkir"}
+                </span>
+                <span className="rounded-full bg-[#F8F6F0] px-3 py-1 text-[11px] font-medium">
+                  300 DPI High-Res
+                </span>
+              </div>
+              <h4 className="mt-2 text-xl font-bold">
+                {isEn ? "Digital File (Self-Print)" : "Digital File (Cetak Mandiri)"}
+              </h4>
+              <p className="mt-1 text-xs opacity-70">
+                {isEn
+                  ? "Includes print-ready files (A4/A3/A2 ratios), curatorial story PDF & paper guide (Personal Use Only)."
+                  : "Termasuk file siap cetak resolusi tinggi (rasio A4/A3/A2), PDF makna kuratorial & panduan jenis kertas (Lisensi Pribadi)."}
+              </p>
+
+              <div className="mt-5 divide-y divide-black/10 border-y border-black/10 text-sm">
+                <div className="flex items-center justify-between py-3">
+                  <div>
+                    <div className="font-semibold">
+                      {isEn ? "Single Artwork (1 Piece)" : "Satuan (1 Karya Pilihan)"}
+                    </div>
+                    <div className="text-xs opacity-65">
+                      {isEn ? "Ready to print up to A2 size" : "Siap cetak hingga ukuran A2"}
+                    </div>
+                  </div>
+                  <div className="text-base font-bold">Rp 85.000</div>
+                </div>
+
+                <div className="flex items-center justify-between py-3">
+                  <div>
+                    <div className="font-semibold">
+                      {isEn ? "Complete Series Bundle (4–5 Pieces)" : "Paket Seri Lengkap (4–5 Karya)"}
+                    </div>
+                    <div className="text-xs opacity-65">
+                      {isEn
+                        ? "Full Seri Muhasabah / Dzikir / Sufistik"
+                        : "Full Seri Muhasabah / Dzikir / Sufistik"}
+                    </div>
+                  </div>
+                  <div className="text-base font-bold text-[#8B5E3C]">Rp 275.000</div>
+                </div>
+              </div>
+            </div>
+
+            <a
+              href={waLink(
+                isEn
+                  ? "Assalamu'alaikum dindingzikir, I would like to order the DIGITAL FILE (Self-Print). Please share the payment details."
+                  : "Assalamu'alaikum dindingzikir, saya ingin memesan DIGITAL FILE (Cetak Mandiri). Mohon info karya yang saya pilih dan detail pembayarannya."
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 block w-full rounded-full border border-[#1F1D1B] bg-white py-3 text-center text-sm font-semibold text-[#1F1D1B] transition hover:bg-[#1F1D1B] hover:text-white"
+            >
+              {isEn ? "Order Digital File via WhatsApp" : "Pesan Digital File (WhatsApp)"}
+            </a>
+          </div>
+
+          {/* KARTU 2: ART PRINT FISIK */}
+          <div className="flex flex-col justify-between rounded-2xl border border-black/10 bg-white p-6">
+            <div>
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#8B5E3C]">
+                  {isEn ? "Option 02 • Studio Printed" : "Opsi 02 • Cetak Fine Art Studio"}
+                </span>
+                <span className="rounded-full bg-[#F8F6F0] px-3 py-1 text-[11px] font-medium">
+                  Matte / Cotton Paper
+                </span>
+              </div>
+              <h4 className="mt-2 text-xl font-bold">
+                {isEn ? "Physical Art Print (Ready to Display)" : "Cetak Digital Art Print (Fisik)"}
+              </h4>
+              <p className="mt-1 text-xs opacity-70">
+                {isEn
+                  ? "Printed with pigment ink on thick textured matte paper + Digital Certificate of Print."
+                  : "Dicetak tinta pigmen di atas kertas matte bertekstur tebal + Sertifikat Cetak resmi dindingzikir."}
+              </p>
+
+              <div className="mt-5 overflow-x-auto">
+                <table className="w-full text-left text-sm">
+                  <thead>
+                    <tr className="border-b border-black/15 text-xs uppercase opacity-70">
+                      <th className="pb-2">{isEn ? "Size" : "Ukuran"}</th>
+                      <th className="pb-2">{isEn ? "Print Only" : "Tanpa Bingkai"}</th>
+                      <th className="pb-2 text-right">{isEn ? "With Frame" : "+ Bingkai"}</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-black/10">
+                    <tr>
+                      <td className="py-2.5 font-medium">A4 (21 × 29,7 cm)</td>
+                      <td className="py-2.5">Rp 125.000</td>
+                      <td className="py-2.5 text-right font-bold">Rp 225.000</td>
+                    </tr>
+                    <tr>
+                      <td className="py-2.5 font-medium">A3 (29,7 × 42 cm)</td>
+                      <td className="py-2.5">Rp 185.000</td>
+                      <td className="py-2.5 text-right font-bold">Rp 325.000</td>
+                    </tr>
+                    <tr>
+                      <td className="py-2.5 font-medium">A2 (42 × 59,4 cm)</td>
+                      <td className="py-2.5">Rp 275.000</td>
+                      <td className="py-2.5 text-right font-bold">Rp 475.000</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div className="mt-6 flex flex-col gap-2 sm:flex-row">
+              <a
+                href={waLink(
+                  isEn
+                    ? "Assalamu'alaikum dindingzikir, I would like to order a PHYSICAL ART PRINT (A4 / A3 / A2). Could you assist with my selection?"
+                    : "Assalamu'alaikum dindingzikir, saya ingin memesan CETAK DIGITAL ART PRINT (ukuran A4 / A3 / A2). Boleh dibantu prosesnya?"
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex-1 rounded-full bg-[#1F1D1B] py-3 text-center text-sm font-medium text-white transition hover:bg-black"
+              >
+                {isEn ? "Order Art Print" : "Pesan Cetak Art Print"}
+              </a>
+              <a
+                href={waLink(
+                  isEn
+                    ? "Assalamu'alaikum dindingzikir, I would like to inquire about a CUSTOM PRINT SIZE outside the listed dimensions."
+                    : "Assalamu'alaikum dindingzikir, saya ingin tanya harga CUSTOM UKURAN CETAK di luar daftar harga A4/A3/A2."
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-full border border-[#8B5E3C] px-4 py-3 text-center text-xs font-semibold text-[#8B5E3C] transition hover:bg-[#8B5E3C] hover:text-white"
+              >
+                {isEn ? "Custom Size?" : "Tanya Custom Ukuran"}
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
       {selectedArt && (
         <div
           onClick={() => setSelectedArt(null)}
