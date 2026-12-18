@@ -582,8 +582,8 @@ export const GALLERY = [
   },
     {
     index: 40,
-    img: "/images/muhasabah/mockup-muhasabah-series-all.jpeg",
-    mockup: "/images/muhasabah/mockup-muhasabah-series-all.jpeg",
+    img: "/images/muhasabah/mockup-muhasabah-series-all.jpg",
+    mockup: "/images/muhasabah/mockup-muhasabah-series-all.jpg",
     series: "Seri Muhasabah — Perjalanan Pulang Jiwa (Full Set 4 Panel)",
     caption: "SERI MUHASABAH LENGKAP — Waqfah • Muraqabah • Muhasabah • Taubah",
     caption_en: "COMPLETE MUHASABAH SERIES — Waqfah • Muraqabah • Muhasabah • Taubah",
