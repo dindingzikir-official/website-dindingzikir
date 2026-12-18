@@ -2,54 +2,71 @@
 <urlset xmlns="http://sitemaps.org"
         xmlns:image="http://google.com">
   <url>
-    <loc>DOMAIN_KAMU/</loc>
+    <loc>https://dindingzikir.biz.id/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
 
     <image:image>
-      <image:loc>DOMAIN_KAMU/images/masterpiece/masterpiece-closeup-allah.jpg</image:loc>
+      <image:loc>https://dindingzikir.biz.id/images/masterpiece/masterpiece-closeup-allah.jpg</image:loc>
       <image:title>Kaligrafi Kontemporer ALLAH — Masterpiece Custom Kanvas Tebal dindingzikir</image:title>
     </image:image>
     <image:image>
-      <image:loc>DOMAIN_KAMU/images/masterpiece/masterpiece-allah.jpg</image:loc>
+      <image:loc>https://dindingzikir.biz.id/images/masterpiece/masterpiece-allah.jpg</image:loc>
       <image:title>Kaligrafi Kontemporer ALLAH di Ruang Tamu Wabi-Sabi — dindingzikir</image:title>
     </image:image>
     <image:image>
-      <image:loc>DOMAIN_KAMU/images/masterpiece/masterpiece-closeup-hu.jpeg</image:loc>
+      <image:loc>https://dindingzikir.biz.id/images/masterpiece/masterpiece-closeup-hu.jpeg</image:loc>
       <image:title>Kaligrafi Kontemporer HU — Masterpiece Shodo Wabi-Sabi dindingzikir</image:title>
     </image:image>
     <image:image>
-      <image:loc>DOMAIN_KAMU/images/masterpiece/masterpiece-hu.jpeg</image:loc>
+      <image:loc>https://dindingzikir.biz.id/images/masterpiece/masterpiece-hu.jpeg</image:loc>
       <image:title>Kaligrafi Kontemporer HU di Ruangan — Masterpiece dindingzikir</image:title>
     </image:image>
     <image:image>
-      <image:loc>DOMAIN_KAMU/images/masterpiece/masterpiece-closeup-misteriba.jpg</image:loc>
+      <image:loc>https://dindingzikir.biz.id/images/masterpiece/masterpiece-closeup-misteriba.jpg</image:loc>
       <image:title>Kaligrafi Kontemporer Misteri Ba — Masterpiece Shodo dindingzikir</image:title>
     </image:image>
     <image:image>
-      <image:loc>DOMAIN_KAMU/images/dzikir/mockup-dzikir-subhanallah.jpeg</image:loc>
+      <image:loc>https://dindingzikir.biz.id/images/dzikir/mockup-dzikir-subhanallah.jpeg</image:loc>
       <image:title>Kaligrafi Kontemporer Subhanallah — Seri Dzikir dindingzikir</image:title>
     </image:image>
     <image:image>
-      <image:loc>DOMAIN_KAMU/images/dzikir/mockup-dzikir-alhamdulillah.jpg</image:loc>
+      <image:loc>https://dindingzikir.biz.id/images/dzikir/mockup-dzikir-alhamdulillah.jpg</image:loc>
       <image:title>Kaligrafi Kontemporer Alhamdulillah — Seri Dzikir dindingzikir</image:title>
     </image:image>
     <image:image>
-      <image:loc>DOMAIN_KAMU/images/dzikir/mockup-dzikir-allahuakbar.jpeg</image:loc>
+      <image:loc>https://dindingzikir.biz.id/images/dzikir/mockup-dzikir-allahuakbar.jpeg</image:loc>
       <image:title>Kaligrafi Kontemporer Allahu Akbar — Seri Dzikir dindingzikir</image:title>
     </image:image>
     <image:image>
-      <image:loc>DOMAIN_KAMU/images/dzikir/mockup-dzikir-lhailahailallah.jpeg</image:loc>
+      <image:loc>https://dindingzikir.biz.id/images/dzikir/mockup-dzikir-lhailahailallah.jpeg</image:loc>
       <image:title>Kaligrafi Kontemporer La Ilaha Illallah — Seri Dzikir dindingzikir</image:title>
     </image:image>
     <image:image>
-      <image:loc>DOMAIN_KAMU/images/hampers-asli-terbuka.jpg</image:loc>
+      <image:loc>https://dindingzikir.biz.id/images/hampers-asli-terbuka.jpg</image:loc>
       <image:title>Hampers Pernikahan Eksklusif Box Kayu Jati Custom Ukir Nama — dindingzikir</image:title>
     </image:image>
     <image:image>
-      <image:loc>DOMAIN_KAMU/images/hampers-asli-tertutup1.jpg</image:loc>
+      <image:loc>https://dindingzikir.biz.id/images/hampers-asli-tertutup1.jpg</image:loc>
       <image:title>Hampers Eksklusif Rigid Hardbox Gold Foil — dindingzikir</image:title>
     </image:image>
+              <image:image>
+      <image:loc>https://dindingzikir.biz.id/images/muhasabah/mockup-muhasabah-waqfah.jpeg</image:loc>
+      <image:title>Kaligrafi Kontemporer Waqfah — Seri Muhasabah dindingzikir</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id/images/muhasabah/mockup-muhasabah-muraqabah.jpeg</image:loc>
+      <image:title>Kaligrafi Kontemporer Muraqabah — Seri Muhasabah dindingzikir</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id/images/muhasabah/mockup-muhasabah-muhasabah.jpeg</image:loc>
+      <image:title>Kaligrafi Kontemporer Muhasabah — Seri Muhasabah dindingzikir</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dindingzikir.biz.id/images/muhasabah/mockup-muhasabah-taubah.jpeg</image:loc>
+      <image:title>Kaligrafi Kontemporer Taubah — Seri Muhasabah dindingzikir</image:title>
+    </image:image>
+
   </url>
 </urlset>
