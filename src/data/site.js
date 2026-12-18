@@ -462,7 +462,7 @@ export const GALLERY = [
   {
     index: 29,
     img: "/images/dzikir/mockup-dzikir-subhanallah.jpg",
-    mockup: "/images/dzikir/mockup-dzikir-subhanallah.jpeg",
+    mockup: "/images/dzikir/mockup-dzikir-subhanallah.jpg",
     series: "Seri Dzikir — Mata Memandang, Hati Berdzikir",
     caption: "SUBHANALLAH — Takjub dalam Kesucian-Nya",
     caption_en: "SUBHANALLAH — Awe in His Perfection",
