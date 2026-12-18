@@ -580,6 +580,18 @@ export const GALLERY = [
     story: "Penutup perjalanan batin Seri Muhasabah, dilukis manual dengan spons bekas elektronik di atas kertas berserat alami. TAUBAH adalah titik balik kepulangan seorang hamba—membersihkan noda masa lalu dan meluruskan arah hidup kembali menuju ridha-Nya.",
     story_en: "The culmination of the Muhasabah Series, hand-painted with repurposed electronic foam on natural textured paper. TAUBAH marks the servant's turning point homeward—cleansing past stains and realigning life toward His grace.",
   },
+    {
+    index: 40,
+    img: "/images/muhasabah/mockup-muhasabah-series-all.jpeg",
+    mockup: "/images/muhasabah/mockup-muhasabah-series-all.jpeg",
+    series: "Seri Muhasabah — Perjalanan Pulang Jiwa (Full Set 4 Panel)",
+    caption: "SERI MUHASABAH LENGKAP — Waqfah • Muraqabah • Muhasabah • Taubah",
+    caption_en: "COMPLETE MUHASABAH SERIES — Waqfah • Muraqabah • Muhasabah • Taubah",
+    category: "muhasabah",
+    wide: true,
+    story: "Keempat tahapan perjalanan batin seorang hamba—Waqfah (berhenti sejenak), Muraqabah (mawas diri), Muhasabah (menimbang diri), dan Taubah (kembali kepada-Nya)—terangkai utuh dalam satu ruang kontemplasi Wabi-Sabi. Tersedia sebagai koleksi lengkap 4 panel untuk ruang meditasi, musholla pribadi, maupun galeri.",
+    story_en: "All four inward stages of the servant's journey—Waqfah (Sacred Pause), Muraqabah (Watchful Presence), Muhasabah (Reckoning of the Soul), and Taubah (Returning to Him)—united in a single Wabi-Sabi sanctuary. Available as a complete 4-panel collector's suite.",
+  },
 ];
 
 export const TESTIMONI = [
