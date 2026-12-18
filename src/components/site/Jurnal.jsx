@@ -35,7 +35,7 @@ const ARTICLES = [
     date: "18 Des 2026",
     readTime: "3 mnt baca",
     readTime_en: "3 min read",
-    cover: "/images/muhasabah/mockup-muhasabah-series-all.jpeg",
+    cover: "/images/muhasabah/mockup-muhasabah-series-all.jpg",
     title: "Spons Bekas & Kertas Pembungkus: Kisah Kesederhanaan di Balik Seri Muhasabah",
     title_en: "Repurposed Foam & Wrapping Paper: The Story of Humility Behind the Muhasabah Series",
     excerpt:
