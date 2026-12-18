@@ -221,48 +221,39 @@ export default function Galeri() {
               )}
             </div>
 
-            <div className="flex flex-col justify-between overflow-y-auto p-6 md:w-2/5">
-              <div>
-                <span className="inline-block rounded-full border border-[#8B5E3C]/40 px-3 py-1 text-[11px] uppercase tracking-wider text-[#8B5E3C]">
-                  {selectedArt.series ||
-                    (selectedArt.category === "sacred-alchemy"
-                      ? "Sufistik — The Sacred Alchemy of Love"
-                      : selectedArt.category === "self-mastery"
-                      ? "Motivasi — Self Mastery Series"
-                      : "dindingzikir Curated")}
-                </span>
-
-                <div className="mt-3 text-xl font-bold leading-snug md:text-2xl">
-                  {isEn && selectedArt.caption_en
-                    ? selectedArt.caption_en
-                    : selectedArt.caption}
-                </div>
-
-                <div className="mt-4 text-sm leading-relaxed text-[#1F1D1B]/85">
-                  {isEn
-                    ? selectedArt.story_en ||
-                      "Handcrafted contemporary Arabic calligraphy blending authentic letterforms with expressive Shodo brushwork and Wabi-Sabi serenity—bringing mindful remembrance into your living or working space."
-                    : selectedArt.story ||
-                      "Karya kaligrafi Arab kontemporer buatan tangan yang memadukan kemurnian anatomi huruf dengan ekspresi sapuan kuas Shodo dan ketenangan Wabi-Sabi. Hadir sebagai pengingat spiritual sekaligus penguat karakter ruang Anda."}
-                </div>
-              </div>
-
-              <div className="mt-6 border-t border-black/10 pt-4">
+             <div className="mt-6 space-y-2.5 border-t border-black/10 pt-4">
                 <a
                   href={waLink(
                     isEn
-                      ? `Assalamu'alaikum dindingzikir, I am interested in the artwork "${
+                      ? `Assalamu'alaikum dindingzikir, I am interested in the ORIGINAL / CUSTOM artwork "${
                           selectedArt.caption_en || selectedArt.caption
                         }". Could you share its availability and details?`
-                      : `Assalamu'alaikum dindingzikir, saya tertarik dengan karya "${selectedArt.caption}". Boleh info detail ukuran, harga, dan ketersediaannya?`
+                      : `Assalamu'alaikum dindingzikir, saya tertarik dengan KARYA ASLI / CUSTOM "${selectedArt.caption}". Boleh info detail ukuran, harga, dan ketersediaannya?`
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block w-full rounded-full bg-[#1F1D1B] py-3 text-center text-sm font-medium text-white transition hover:bg-black"
                 >
                   {isEn
-                    ? "Inquire / Order via WhatsApp"
-                    : "Pesan / Tanya Karya Ini (WhatsApp)"}
+                    ? "Order Original / Custom Artwork"
+                    : "Pesan Karya Asli / Custom"}
+                </a>
+
+                <a
+                  href={waLink(
+                    isEn
+                      ? `Assalamu'alaikum dindingzikir, I am interested in the DIGITAL PRINT / HIGH-RES FILE version of "${
+                          selectedArt.caption_en || selectedArt.caption
+                        }" (physical art print or self-print file). Could you share the options and pricing?`
+                      : `Assalamu'alaikum dindingzikir, saya tertarik memesan versi DIGITAL PRINT / FILE CETAK MANDIRI untuk karya "${selectedArt.caption}" (cetak matte/art paper atau file resolusi tinggi). Boleh info detail dan harganya?`
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block w-full rounded-full border border-[#8B5E3C] bg-white py-2.5 text-center text-xs font-semibold text-[#8B5E3C] transition hover:bg-[#8B5E3C] hover:text-white"
+                >
+                  {isEn
+                    ? "🖨️ Digital Print / High-Res File (Self-Print)"
+                    : "🖨️ Pesan Digital Print / File Cetak Mandiri"}
                 </a>
               </div>
             </div>
