@@ -1,3 +1,5 @@
+import TentangKami from './components/site/TentangKami';
+import FaqKebijakan from './components/site/FaqKebijakan';
 import { useEffect, useState, Component } from "react";
 import Lenis from "lenis";
 import "@/App.css";
