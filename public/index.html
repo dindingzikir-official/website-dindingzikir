@@ -56,54 +56,125 @@
       })();
     </script>
 
-    <script type="application/ld+json">
+        <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Store",
-        "name": "dindingzikir",
-        "url": "https://dindingzikir.biz.id",
-        "logo": "https://dindingzikir.biz.id",
-        "image": "https://dindingzikir.biz.id",
-        "description": "Seni dinding kaligrafi Arab kontemporer, zikir, sufistik, dan motivasi buatan tangan dengan gaya kuas Shodo dan filosofi Wabi-Sabi.",
-        "keywords": "kaligrafi, kaligrafi kontemporer, wabi sabi, shodo, seni dinding zikir, hampers pernikahan kaligrafi",
-        "currenciesAccepted": "IDR",
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Koleksi Karya Kaligrafi Kontemporer dindingzikir",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "VisualArtwork",
-                "name": "Seri Sufistik: The Sacred Alchemy Of Love (Mahabah, Sidq, Tadhiyah, Wafa)",
-                "image": "https://dindingzikir.biz.id",
-                "artMedium": "Tinta & Kuas Shodo di atas Kertas Seni",
-                "artform": "Kaligrafi Arab Kontemporer"
-              }
+        "@graph": [
+          {
+            "@type": ["Store", "ArtGallery"],
+            "@id": "https://dindingzikir.biz.id",
+            "name": "dindingzikir",
+            "alternateName": "DindingZikir Contemporary Calligraphy Studio",
+            "url": "https://dindingzikir.biz.id",
+            "logo": "https://dindingzikir.biz.id",
+            "image": "https://dindingzikir.biz.id",
+            "description": "Seni dinding kaligrafi Arab kontemporer, zikir, sufistik, dan motivasi buatan tangan dengan gaya kuas Shodo Jepang dan filosofi Wabi-Sabi.",
+            "telephone": "+6281315701979",
+            "priceRange": "Rp250.000 - Rp1.500.000",
+            "currenciesAccepted": "IDR",
+            "founder": {
+              "@type": "Person",
+              "name": "M. Samsudin",
+              "jobTitle": "Contemporary Calligraphy Artist",
+              "sameAs": [
+                "https://saatchiart.com",
+                "https://behance.net",
+                "https://gumroad.com"
+              ]
             },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "VisualArtwork",
-                "name": "Seri Motivasi: Self Mastery (Himmah, Azm, Azimah, Mahir, Itqan, Quwwah, Israr, Injaz, Inthaliq, Najah)",
-                "image": "https://dindingzikir.biz.id",
-                "artMedium": "Tinta & Kuas Shodo di atas Kertas Seni",
-                "artform": "Kaligrafi Arab Kontemporer"
-              }
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Gunung Putri",
+              "addressRegion": "Bogor, Jawa Barat",
+              "addressCountry": "ID"
             },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "Hampers Pernikahan Eksklusif Kaligrafi Box Kayu Jati",
-                "image": "https://dindingzikir.biz.id",
-                "description": "Paket hampers pernikahan berisi karya kaligrafi kontemporer dengan floating frame, box kayu jati custom, dan sertifikat keaslian."
-              }
+            "sameAs": [
+              "https://instagram.com",
+              "https://gumroad.com",
+              "https://behance.net"
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Koleksi Karya Kaligrafi Kontemporer dindingzikir",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "priceCurrency": "IDR",
+                  "price": "250000",
+                  "availability": "https://schema.org",
+                  "itemOffered": {
+                    "@type": "VisualArtwork",
+                    "name": "Seri Sufistik: The Sacred Alchemy Of Love (Mahabah, Sidq, Tadhiyah, Wafa)",
+                    "artMedium": "Tinta & Kuas Shodo di atas Kertas Seni",
+                    "artform": "Kaligrafi Arab Kontemporer"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "priceCurrency": "IDR",
+                  "price": "250000",
+                  "availability": "https://schema.org",
+                  "itemOffered": {
+                    "@type": "VisualArtwork",
+                    "name": "Seri Motivasi: Self Mastery (Himmah, Azm, Azimah, Mahir, Itqan, Quwwah, Israr, Injaz, Inthilaq, Najah)",
+                    "artMedium": "Tinta & Kuas Shodo di atas Kertas Seni",
+                    "artform": "Kaligrafi Arab Kontemporer"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "priceCurrency": "IDR",
+                  "price": "450000",
+                  "availability": "https://schema.org",
+                  "itemOffered": {
+                    "@type": "Product",
+                    "name": "Hampers Pernikahan Eksklusif Kaligrafi Box Kayu Jati",
+                    "image": "https://dindingzikir.biz.id",
+                    "description": "Paket hampers pernikahan berisi karya kaligrafi kontemporer dengan floating frame, box kayu jati custom, dan sertifikat keaslian.",
+                    "offers": {
+                      "@type": "Offer",
+                      "priceCurrency": "IDR",
+                      "price": "450000",
+                      "availability": "https://schema.org"
+                    }
+                  }
+                }
+              ]
             }
-          ]
-        }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Apa itu dindingzikir?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "dindingzikir adalah studio seni kaligrafi kontemporer yang didirikan oleh M. Samsudin di Gunung Putri, Bogor, memadukan huruf Arab dengan sapuan kuas Shodo Jepang dan filosofi Wabi-Sabi. Setiap karya dilukis tangan satu per satu."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Berapa lama waktu pengerjaan karya custom dan hampers dindingzikir?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Estimasi waktu pengerjaan adalah 5-10 hari kerja karena setiap karya dilukis tangan dan dipersiapkan khusus sesuai pesanan, termasuk pengukiran nama pada box kayu jati hampers."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Apakah pengiriman ke seluruh Indonesia aman dan bergaransi?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ya, kami melayani pengiriman ke seluruh Indonesia dengan packing pelindung berlapis dan garansi penggantian karya baru tanpa biaya tambahan jika rusak saat pengiriman (laporan maksimal 2x24 jam disertai foto/video unboxing)."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
+
   </head>
   <body>
     <noscript>
