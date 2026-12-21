@@ -111,7 +111,6 @@ export default function TentangKami({ lang = 'id' }) {
       className="py-20 px-4 sm:px-6 lg:px-8 bg-[#FAF8F5] text-stone-800 border-t border-stone-200/70"
     >
       <div className="max-w-5xl mx-auto">
-        {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-14">
           <p className="text-xs tracking-[0.25em] uppercase text-stone-500 mb-3">
             {content.badge}
@@ -124,11 +123,10 @@ export default function TentangKami({ lang = 'id' }) {
           </p>
         </div>
 
-        {/* 3 Foto Behind The Scene */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-14">
           <div className="aspect-[4/3] bg-stone-200/70 rounded-lg overflow-hidden border border-stone-200 relative group">
             <img
-              src="/images/studio/seniman-melukis.jpg"
+              src="/images/studio/seniman-melukis.jpeg"
               alt="M. Samsudin melukis kaligrafi Shodo di studio dindingzikir"
               loading="lazy"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -140,7 +138,7 @@ export default function TentangKami({ lang = 'id' }) {
 
           <div className="aspect-[4/3] bg-stone-200/70 rounded-lg overflow-hidden border border-stone-200 relative group">
             <img
-              src="/images/studio/suasana-studio.jpg"
+              src="/images/studio/suasana -studio.jpeg"
               alt="Studio seni kaligrafi dindingzikir di Gunung Putri Bogor"
               loading="lazy"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -152,7 +150,7 @@ export default function TentangKami({ lang = 'id' }) {
 
           <div className="aspect-[4/3] bg-stone-200/70 rounded-lg overflow-hidden border border-stone-200 relative group">
             <img
-              src="/images/studio/detail-goresan.jpg"
+              src="/images/studio/detail-goresan.jpeg"
               alt="Detail tekstur sapuan kuas dan serat kertas karya dindingzikir"
               loading="lazy"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -163,7 +161,6 @@ export default function TentangKami({ lang = 'id' }) {
           </div>
         </div>
 
-        {/* 3 Pilar Visual */}
         <div className="mb-14">
           <p className="text-stone-700 leading-relaxed mb-6 text-center max-w-3xl mx-auto">
             {content.intro}
@@ -185,10 +182,11 @@ export default function TentangKami({ lang = 'id' }) {
           </div>
         </div>
 
-        {/* Cerita Proses & Untuk Siapa */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start mb-14">
           <div className="space-y-4">
             <h3 className="text-2xl font-serif text-stone-900">
               {content.storyTitle}
             </h3>
-
+            <p className="text-stone-600 leading-relaxed text-sm sm:text-base">
+              {content.storyP1}
+            </p>
