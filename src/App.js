@@ -66,7 +66,7 @@ function Site() {
         <FaqKebijakan />
         <Jurnal />
         <Testimoni />
-
+      </main>
       <Footer />
       <PromoModal open={promoOpen} onClose={() => setPromoOpen(false)} />
     </div>
