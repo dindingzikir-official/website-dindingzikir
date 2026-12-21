@@ -62,10 +62,11 @@ function Site() {
         <CtaBand />
         <Katalog />
         <Galeri />
-      <Jurnal />
-      <Testimoni />
+        <TentangKami />
+        <FaqKebijakan />
+        <Jurnal />
+        <Testimoni />
 
-      </main>
       <Footer />
       <PromoModal open={promoOpen} onClose={() => setPromoOpen(false)} />
     </div>
