@@ -1,5 +1,15 @@
 import React from 'react';
 
+const LINKS = {
+  saatchi: 'https://' + 'https://saatchiart.com',
+  behanceSeries: 'https://' + 'www.behance.net/gallery/256186997/The-Sacred-Alchemy-of-Love',
+  behanceHampers: 'https://' + 'www.behance.net/gallery/260312145/The-Sacred-Alchemy-of-Love-Exclusive-Teakwood-Hampers',
+  behanceProfile: 'https://' + 'www.behance.net/msamsudin',
+  gumroadSet: 'https://' + 'https://gumroad.com',
+  whatsapp: 'https://' + 'wa.me/6281315701979',
+  instagram: 'https://' + 'https://instagram.com',
+};
+
 export default function TentangKami({ lang = 'id' }) {
   const isEn = lang === 'en';
 
@@ -81,25 +91,25 @@ export default function TentangKami({ lang = 'id' }) {
             Karya pilihan M. Samsudin juga telah dikurasi dan dipublikasikan di galeri seni rupa internasional:
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-4">
-            <a href="https://saatchiart.com" target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
+            <a href={LINKS.saatchi} target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
               <p className="font-semibold text-stone-900 text-sm">Saatchi Art ↗</p>
               <p className="text-xs text-stone-500">Galeri Karya Fisik Original</p>
             </a>
-            <a href="https://behance.net" target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
+            <a href={LINKS.behanceSeries} target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
               <p className="font-semibold text-stone-900 text-sm">Behance (Seri Karya) ↗</p>
               <p className="text-xs text-stone-500">The Sacred Alchemy of Love</p>
             </a>
-            <a href="https://behance.net" target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
+            <a href={LINKS.behanceHampers} target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
               <p className="font-semibold text-stone-900 text-sm">Behance (Hampers) ↗</p>
               <p className="text-xs text-stone-500">Exclusive Teakwood Hampers</p>
             </a>
-            <a href="https://gumroad.com" target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
+            <a href={LINKS.gumroadSet} target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
               <p className="font-semibold text-stone-900 text-sm">Gumroad (4-Piece Set) ↗</p>
               <p className="text-xs text-stone-500">The Sacred Alchemy of Love</p>
             </a>
           </div>
           <p className="text-center text-xs text-stone-500 pt-3 border-t border-stone-100">
-            Tersedia juga di: Redbubble · Zazzle · Ko-fi · Spoonflower · Teespring · <a href="https://behance.net" target="_blank" rel="noopener noreferrer" className="underline">Behance (@msamsudin)</a>
+            Tersedia juga di: Redbubble · Zazzle · Ko-fi · Spoonflower · Teespring · <a href={LINKS.behanceProfile} target="_blank" rel="noopener noreferrer" className="underline">Behance (@msamsudin)</a>
           </p>
         </div>
 
@@ -111,10 +121,10 @@ export default function TentangKami({ lang = 'id' }) {
             Kami ingin setiap karya yang keluar dari studio Gunung Putri ini bukan sekadar menghiasi dinding — tapi menenangkan hati setiap kali mata memandangnya.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm">
-            <a href="https://wa.me" target="_blank" rel="noopener noreferrer" className="px-5 py-2.5 bg-emerald-700 hover:bg-emerald-600 text-white rounded-md font-medium">
+            <a href={LINKS.whatsapp} target="_blank" rel="noopener noreferrer" className="px-5 py-2.5 bg-emerald-700 hover:bg-emerald-600 text-white rounded-md font-medium">
               WhatsApp Studio (0813-1570-1979)
             </a>
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="px-5 py-2.5 bg-stone-800 hover:bg-stone-700 text-stone-200 border border-stone-700 rounded-md">
+            <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" className="px-5 py-2.5 bg-stone-800 hover:bg-stone-700 text-stone-200 border border-stone-700 rounded-md">
               Instagram @dindingzikir
             </a>
           </div>
