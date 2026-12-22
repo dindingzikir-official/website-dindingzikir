@@ -80,14 +80,18 @@ export default function TentangKami({ lang = 'id' }) {
           <p className="text-center text-sm text-stone-600 mb-6">
             Karya pilihan M. Samsudin juga telah dikurasi dan dipublikasikan di galeri seni rupa internasional:
           </p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-4">
             <a href="https://saatchiart.com" target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
               <p className="font-semibold text-stone-900 text-sm">Saatchi Art ↗</p>
               <p className="text-xs text-stone-500">Galeri Karya Fisik Original — WUSHL</p>
             </a>
             <a href="https://behance.net" target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
-              <p className="font-semibold text-stone-900 text-sm">Behance ↗</p>
-              <p className="text-xs text-stone-500">Kurasi Proyek — The Sacred Alchemy of Love</p>
+              <p className="font-semibold text-stone-900 text-sm">Behance (Seri Karya) ↗</p>
+              <p className="text-xs text-stone-500">The Sacred Alchemy of Love</p>
+            </a>
+            <a href="https://behance.net" target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
+              <p className="font-semibold text-stone-900 text-sm">Behance (Hampers) ↗</p>
+              <p className="text-xs text-stone-500">Exclusive Teakwood Hampers</p>
             </a>
             <a href="https://gumroad.com" target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
               <p className="font-semibold text-stone-900 text-sm">Gumroad ↗</p>
