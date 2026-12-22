@@ -83,7 +83,7 @@ export default function TentangKami({ lang = 'id' }) {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-4">
             <a href="https://saatchiart.com" target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
               <p className="font-semibold text-stone-900 text-sm">Saatchi Art ↗</p>
-              <p className="text-xs text-stone-500">Galeri Karya Fisik Original — WUSHL</p>
+              <p className="text-xs text-stone-500">Galeri Karya Fisik Original</p>
             </a>
             <a href="https://behance.net" target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
               <p className="font-semibold text-stone-900 text-sm">Behance (Seri Karya) ↗</p>
@@ -93,7 +93,7 @@ export default function TentangKami({ lang = 'id' }) {
               <p className="font-semibold text-stone-900 text-sm">Behance (Hampers) ↗</p>
               <p className="text-xs text-stone-500">Exclusive Teakwood Hampers</p>
             </a>
-            <a href="https://gumroad.com" target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
+            <a href="https://dindingzikir.gumroad.com/l/astagfirullah" target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
               <p className="font-semibold text-stone-900 text-sm">Gumroad ↗</p>
               <p className="text-xs text-stone-500">Edisi Cetak Resolusi Tinggi</p>
             </a>
