@@ -93,9 +93,9 @@ export default function TentangKami({ lang = 'id' }) {
               <p className="font-semibold text-stone-900 text-sm">Behance (Hampers) ↗</p>
               <p className="text-xs text-stone-500">Exclusive Teakwood Hampers</p>
             </a>
-            <a href="https://dindingzikir.gumroad.com/l/astagfirullah" target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
-              <p className="font-semibold text-stone-900 text-sm">Gumroad ↗</p>
-              <p className="text-xs text-stone-500">Edisi Cetak Resolusi Tinggi</p>
+            <a href="https://gumroad.com" target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-stone-400">
+              <p className="font-semibold text-stone-900 text-sm">Gumroad (4-Piece Set) ↗</p>
+              <p className="text-xs text-stone-500">The Sacred Alchemy of Love</p>
             </a>
           </div>
           <p className="text-center text-xs text-stone-500 pt-3 border-t border-stone-100">
