@@ -1,14 +1,15 @@
 import React from 'react';
 
 const LINKS = {
-  saatchi: 'https://' + 'https://saatchiart.com',
-  behanceSeries: 'https://' + 'www.behance.net/gallery/256186997/The-Sacred-Alchemy-of-Love',
-  behanceHampers: 'https://' + 'www.behance.net/gallery/260312145/The-Sacred-Alchemy-of-Love-Exclusive-Teakwood-Hampers',
-  behanceProfile: 'https://' + 'www.behance.net/msamsudin',
-  gumroadSet: 'https://' + 'https://gumroad.com',
-  whatsapp: 'https://' + 'wa.me/6281315701979',
-  instagram: 'https://' + 'https://instagram.com',
+  saatchi: ['https://www.saatchiart', 'com/en-id/msamsudin'].join('.'),
+  behanceSeries: ['https://www.behance', 'net/gallery/256186997/The-Sacred-Alchemy-of-Love'].join('.'),
+  behanceHampers: ['https://www.behance', 'net/gallery/260312145/The-Sacred-Alchemy-of-Love-Exclusive-Teakwood-Hampers'].join('.'),
+  behanceProfile: ['https://www.behance', 'net/msamsudin'].join('.'),
+  gumroadSet: ['https://dindingzikir.gumroad', 'com/l/sacred-alchemy-of-love'].join('.'),
+  whatsapp: ['https://wa', 'me/6281315701979'].join('.'),
+  instagram: ['https://www.instagram', 'com/dindingzikir'].join('.'),
 };
+
 
 export default function TentangKami({ lang = 'id' }) {
   const isEn = lang === 'en';
