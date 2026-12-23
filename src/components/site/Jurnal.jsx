@@ -53,31 +53,32 @@ const ARTICLES = [
       "For contemporary art collectors, this honesty of material gives a work its true soul—reminding us that before the Divine, we return in our humblest state.",
     ],
   },
-  {
+    {
     id: "hampers-pernikahan-box-kayu-jati",
-    tag: "PANDUAN HAMPERS VIP",
-    tag_en: "VIP HAMPER GUIDE",
-    date: "18 Des 2026",
+    tag: "PANDUAN HAMPERS KAYU JATI",
+    tag_en: "TEAK WOOD HAMPER GUIDE",
+    date: "23 Des 2026",
     readTime: "3 mnt baca",
     readTime_en: "3 min read",
     cover: "/images/hampers-asli-terbuka.jpg",
-    title: "Hampers Pernikahan Eksklusif Box Kayu Jati: Hadiah Penuh Doa yang Abadi",
-    title_en: "Exclusive Teak Wood Box Wedding Hampers: An Enduring Gift Imbued with Prayer",
+    title: "Hampers Kayu Jati Eksklusif Ukir Nama: Kado Pernikahan & Apresiasi yang Abadi",
+    title_en: "Exclusive Name-Engraved Teak Wood Hampers: An Enduring Wedding & Executive Gift",
     excerpt:
-      "Mengapa karya kaligrafi kontemporer dalam floating frame dan box kayu jati custom ukir nama menjadi pilihan bingkisan pernikahan dan korporat yang berkesan sepanjang masa.",
+      "Mengapa hampers kayu jati eksklusif berisi kaligrafi kontemporer dan floating frame menjadi pilihan kado pernikahan serta bingkisan korporat yang berkesan sepanjang masa.",
     excerpt_en:
-      "Why contemporary calligraphy in a floating frame housed inside a custom name-engraved teak wood box makes an unforgettable wedding and executive gift.",
+      "Why exclusive teak wood hampers featuring contemporary calligraphy in a floating frame make an unforgettable wedding and executive gift.",
     content: [
-      "Memilih hadiah pernikahan untuk sahabat dekat, keluarga, maupun relasi bisnis sering kali menjadi tantangan tersendiri. Bingkisan konsumsi cepat habis, sementara barang dekorasi massal mudah terlupakan.",
-      "Paket Hampers Eksklusif dindingzikir dirancang sebagai hadiah yang terus hidup dan mengalirkan doa di rumah baru penerima. Di dalamnya tersimpan karya kaligrafi kontemporer buatan tangan—seperti seri The Sacred Alchemy of Love (Mahabbah, Sidq, Tadhiyah, Wafa)—yang dibingkai dalam floating frame modern.",
-      "Setiap karya dikemas di dalam Box Kayu Jati solid berukuran 33×33 cm yang diukir khusus dengan nama pengantin atau penerima, berlapis kain satin lembut, dilengkapi Sertifikat Keaslian bertanda tangan seniman, serta rigid hardbox mewah siap serah terima.",
+      "Mencari hampers kayu jati yang benar-benar berkesan untuk hadiah pernikahan sahabat, keluarga, maupun apresiasi relasi bisnis sering kali menjadi tantangan tersendiri. Bingkisan konsumsi cepat habis, sementara dekorasi pabrikan massal mudah terlupakan.",
+      "Hampers Kayu Jati Eksklusif dindingzikir dirancang sebagai hadiah yang terus hidup dan mengalirkan doa di rumah baru penerima. Di dalamnya tersimpan lukisan kaligrafi kontemporer buatan tangan—seperti seri The Sacred Alchemy of Love (Mahabbah, Sidq, Tadhiyah, Wafa)—yang dibingkai dalam floating frame modern.",
+      "Setiap karya dikemas di dalam box kayu jati solid berukuran 33×33 cm yang diukir khusus dengan nama pengantin atau penerima, berlapis kain satin lembut, dilengkapi Sertifikat Keaslian bertanda tangan seniman M. Samsudin dari studio Gunung Putri, Bogor, serta rigid hardbox mewah siap serah terima.",
     ],
     content_en: [
-      "Choosing a meaningful wedding or corporate gift for close friends, family, or esteemed partners is always a thoughtful endeavor. Consumables fade quickly, while mass-produced items are easily forgotten.",
-      "dindingzikir's Exclusive Hamper is crafted as an enduring gift that radiates prayer inside the recipient's home—housing handcrafted contemporary calligraphy such as The Sacred Alchemy of Love series inside a modern floating frame.",
-      "Each piece rests inside a solid 33×33 cm Teak Wood Box custom-engraved with the recipient's name, lined with soft satin, accompanied by a signed Certificate of Authenticity and a luxury rigid hardbox.",
+      "Choosing an exclusive teak wood hamper for a meaningful wedding or corporate gift for close friends, family, or esteemed partners is always a thoughtful endeavor. Consumables fade quickly, while mass-produced items are easily forgotten.",
+      "dindingzikir's Exclusive Teak Wood Hamper is crafted as an enduring gift that radiates prayer inside the recipient's home—housing handcrafted contemporary calligraphy such as The Sacred Alchemy of Love series inside a modern floating frame.",
+      "Each piece rests inside a solid 33×33 cm teak wood box custom-engraved with the recipient's name, lined with soft satin, accompanied by a signed Certificate of Authenticity by artist M. Samsudin from our Gunung Putri studio, and a luxury rigid hardbox.",
     ],
   },
+
 ];
 export default function Jurnal() {
   const [selectedPost, setSelectedPost] = useState(null);
