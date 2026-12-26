@@ -16,43 +16,24 @@ const LINKS = {
   instagram: ['https://www.instagram', 'com/dindingzikir'].join('.'),
 };
 
+const PLATFORMS = [
+  { name: 'Saatchi Art ↗', url: LINKS.saatchi, descId: 'Galeri Karya Original', descEn: 'Original Paintings' },
+  { name: 'Behance (Art) ↗', url: LINKS.behanceSeries, descId: 'Sacred Alchemy Series', descEn: 'Sacred Alchemy Series' },
+  { name: 'Behance (Box) ↗', url: LINKS.behanceHampers, descId: 'Teakwood Hampers', descEn: 'Teakwood Hampers' },
+  { name: 'Gumroad ↗', url: LINKS.gumroadSet, descId: 'Digital Print 300 DPI', descEn: 'Digital Print 300 DPI' },
+  { name: 'Redbubble ↗', url: LINKS.redbubble, descId: 'Art Prints & Decor', descEn: 'Art Prints & Decor' },
+  { name: 'Zazzle ↗', url: LINKS.zazzle, descId: 'Custom Art & Gifts', descEn: 'Custom Art & Gifts' },
+  { name: 'Ko-fi ↗', url: LINKS.kofi, descId: 'Studio & Digital Art', descEn: 'Studio & Digital Art' },
+  { name: 'Spoonflower ↗', url: LINKS.spoonflower, descId: 'Textile & Wallpaper', descEn: 'Textile & Wallpaper' },
+  { name: 'Teespring ↗', url: LINKS.teespring, descId: 'Apparel & Merch', descEn: 'Apparel & Merch' },
+  { name: 'Behance Profile ↗', url: LINKS.behanceProfile, descId: '@msamsudin', descEn: '@msamsudin' },
+];
+
 const FREE_ARTWORKS = [
-  {
-    id: 'subhanallah',
-    arabic: 'سُبْحَانَ ٱللَّٰهِ',
-    title: 'Subhanallah',
-    meaningId: 'Mahasuci Allah — pengingat ketakjuban & kesucian ciptaan-Nya',
-    meaningEn: 'Glory be to Allah — a visual cue of awe in His flawless creation',
-    file: '/images/dzikir/mockup-dzikir-subhanallah.jpg',
-    filename: 'dindingzikir-Subhanallah-Free.jpg',
-  },
-  {
-    id: 'alhamdulillah',
-    arabic: 'ٱلْحَمْدُ لِلَّٰهِ',
-    title: 'Alhamdulillah',
-    meaningId: 'Segala puji bagi Allah — cahaya syukur di setiap ruang rumah',
-    meaningEn: 'All praise belongs to Allah — light of gratitude in every space',
-    file: '/images/dzikir/mockup-dzikir-alhamdulillah.jpg',
-    filename: 'dindingzikir-Alhamdulillah-Free.jpg',
-  },
-  {
-    id: 'astaghfirullah',
-    arabic: 'أَسْتَغْفِرُ ٱللَّٰهَ',
-    title: 'Astaghfirullah',
-    meaningId: 'Aku memohon ampun kepada Allah — hening membersihkan hati',
-    meaningEn: 'I seek forgiveness from Allah — stillness in cleansing the heart',
-    file: '/images/dzikir/mockup-dzikir-astagfirullah-in themorning.jpeg',
-    filename: 'dindingzikir-Astaghfirullah-Free.jpeg',
-  },
-  {
-    id: 'lailahaillallah',
-    arabic: 'لَا إِلَٰهَ إِلَّا ٱللَّٰهُ',
-    title: 'La Ilaha Illallah',
-    meaningId: 'Tiada tuhan selain Allah — muara segala ketenangan jiwa',
-    meaningEn: 'There is no god worthy of worship except Allah — ultimate sanctuary of peace',
-    file: '/images/dzikir/mockup-dzikir-lhailahailallah.jpeg',
-    filename: 'dindingzikir-LaIlahaIllallah-Free.jpeg',
-  },
+  { ar: 'سُبْحَانَ ٱللَّٰهِ', title: 'Subhanallah', id: 'Mahasuci Allah — pengingat kesucian ciptaan-Nya', en: 'Glory be to Allah — awe in His creation', file: '/images/dzikir/mockup-dzikir-subhanallah.jpg', dl: 'dindingzikir-Subhanallah-Free.jpg' },
+  { ar: 'ٱلْحَمْدُ لِلَّٰهِ', title: 'Alhamdulillah', id: 'Segala puji bagi Allah — cahaya syukur di rumah', en: 'All praise to Allah — light of gratitude', file: '/images/dzikir/mockup-dzikir-alhamdulillah.jpg', dl: 'dindingzikir-Alhamdulillah-Free.jpg' },
+  { ar: 'أَسْتَغْفِرُ ٱللَّٰهَ', title: 'Astaghfirullah', id: 'Aku memohon ampun — hening membersihkan hati', en: 'I seek forgiveness — stillness in the heart', file: '/images/dzikir/mockup-dzikir-astagfirullah-in themorning.jpeg', dl: 'dindingzikir-Astaghfirullah-Free.jpeg' },
+  { ar: 'لَا إِلَٰهَ إِلَّا ٱللَّٰهُ', title: 'La Ilaha Illallah', id: 'Tiada tuhan selain Allah — muara ketenangan jiwa', en: 'No god except Allah — ultimate peace', file: '/images/dzikir/mockup-dzikir-lhailahailallah.jpeg', dl: 'dindingzikir-LaIlahaIllallah-Free.jpeg' },
 ];
 
 export default function TentangKami() {
@@ -62,101 +43,60 @@ export default function TentangKami() {
   return (
     <section id="tentang-kami" className="py-20 px-4 sm:px-6 lg:px-8 bg-[#FAF8F5] text-stone-800 border-t border-stone-200/70">
       <div className="max-w-5xl mx-auto">
-        <div className="text-center max-w-2xl mx-auto mb-14">
-          <p className="text-xs tracking-[0.25em] uppercase text-stone-500 mb-3">
-            {isEn ? 'ABOUT THE ARTIST' : 'TENTANGKU • DI BALIK KUAS'}
-          </p>
-          <h2 className="text-3xl sm:text-4xl font-serif text-stone-900 mb-4">
-            {isEn ? 'M. Samsudin — Walls That Calm the Heart' : 'M. Samsudin — Dinding yang Menenangkan Hati'}
-          </h2>
-          <p className="text-base sm:text-lg text-stone-600 italic font-serif">
-            {isEn
-              ? 'dindingzikir was born from one simple question: can a wall invite the heart to remember God?'
-              : 'dindingzikir lahir dari satu pertanyaan sederhana: bisakah sebuah dinding mengajak hatinya berdzikir?'}
-          </p>
+        <div className="text-center max-w-2xl mx-auto mb-12">
+          <p className="text-xs tracking-[0.25em] uppercase text-stone-500 mb-3">{isEn ? 'ABOUT THE ARTIST' : 'TENTANGKU • DI BALIK KUAS'}</p>
+          <h2 className="text-3xl sm:text-4xl font-serif text-stone-900 mb-4">{isEn ? 'M. Samsudin — Walls That Calm the Heart' : 'M. Samsudin — Dinding yang Menenangkan Hati'}</h2>
+          <p className="text-base text-stone-600 italic font-serif">{isEn ? 'dindingzikir was born from one simple question: can a wall invite the heart to remember God?' : 'dindingzikir lahir dari satu pertanyaan sederhana: bisakah sebuah dinding mengajak hatinya berdzikir?'}</p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-14">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12">
           <div className="aspect-[4/3] bg-stone-200/70 rounded-lg overflow-hidden border border-stone-200 relative">
-            <img src="/images/studio/seniman-melukis.jpeg" alt="M. Samsudin melukis di studio dindingzikir" loading="lazy" className="w-full h-full object-cover" />
-            <span className="absolute bottom-2.5 left-2.5 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded">
-              {isEn ? 'Artist M. Samsudin' : 'Seniman M. Samsudin'}
-            </span>
+            <img src="/images/studio/seniman-melukis.jpeg" alt="M. Samsudin" loading="lazy" className="w-full h-full object-cover" />
+            <span className="absolute bottom-2.5 left-2.5 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded">{isEn ? 'Artist M. Samsudin' : 'Seniman M. Samsudin'}</span>
           </div>
           <div className="aspect-[4/3] bg-stone-200/70 rounded-lg overflow-hidden border border-stone-200 relative">
-            <img src="/images/studio/suasana -studio.jpeg" alt="Studio dindingzikir Gunung Putri Bogor" loading="lazy" className="w-full h-full object-cover" />
-            <span className="absolute bottom-2.5 left-2.5 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded">
-              Studio — Gunung Putri, Bogor
-            </span>
+            <img src="/images/studio/suasana -studio.jpeg" alt="Studio Gunung Putri" loading="lazy" className="w-full h-full object-cover" />
+            <span className="absolute bottom-2.5 left-2.5 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded">Studio — Gunung Putri, Bogor</span>
           </div>
           <div className="aspect-[4/3] bg-stone-200/70 rounded-lg overflow-hidden border border-stone-200 relative">
-            <img src="/images/studio/detail-goresan.jpeg" alt="Detail tekstur goresan tangan dindingzikir" loading="lazy" className="w-full h-full object-cover" />
-            <span className="absolute bottom-2.5 left-2.5 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded">
-              {isEn ? 'Hand-Painted Brush Texture' : 'Detail Tekstur Goresan'}
-            </span>
+            <img src="/images/studio/detail-goresan.jpeg" alt="Detail Goresan" loading="lazy" className="w-full h-full object-cover" />
+            <span className="absolute bottom-2.5 left-2.5 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded">{isEn ? 'Hand-Painted Texture' : 'Detail Tekstur Goresan'}</span>
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start mb-14">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-14 text-sm sm:text-base text-stone-600 leading-relaxed">
           <div className="space-y-4">
-            <h3 className="text-2xl font-serif text-stone-900">
-              {isEn ? 'Biography & Artistic Philosophy' : 'Biografi & Filosofi Berkarya'}
-            </h3>
-            <p className="text-stone-600 leading-relaxed text-sm sm:text-base">
-              {isEn
-                ? 'Founded by Indonesian contemporary calligraphy artist M. Samsudin in Gunung Putri, Bogor, dindingzikir blends the sacred anatomy of Arabic script, Japanese Shodo brushwork, and Wabi-Sabi philosophy. Every original piece is hand-painted individually without mass printing.'
-                : 'Didirikan oleh seniman kaligrafi kontemporer M. Samsudin di Gunung Putri, Bogor, dindingzikir memadukan kemurnian anatomi huruf Arab, energi sapuan kuas Shodo Jepang, dan filosofi Wabi-Sabi. Tanpa cetakan massal—setiap lukisan original dilukis tangan satu per satu.'}
-            </p>
-            <p className="text-stone-600 leading-relaxed text-sm sm:text-base bg-stone-100/80 p-4 rounded-lg border-l-2 border-stone-400">
-              {isEn
-                ? 'Our Muhasabah Series is hand-painted using repurposed electronic foam sponges on natural-fiber Padang rice wrapping paper—choosing humble materials as a form of self-reflection.'
-                : 'Seri Muhasabah kami dilukis menggunakan spons bekas elektronik di atas kertas pembungkus nasi Padang berserat alami: sengaja memilih bahan bersahaja, karena kesederhanaan itu sendiri adalah muhasabah.'}
-            </p>
+            <h3 className="text-2xl font-serif text-stone-900">{isEn ? 'Biography & Philosophy' : 'Biografi & Filosofi Berkarya'}</h3>
+            <p>{isEn ? 'Founded by Indonesian artist M. Samsudin in Gunung Putri, Bogor, dindingzikir blends Arabic script, Japanese Shodo brushwork, and Wabi-Sabi philosophy—hand-painted one by one without mass printing.' : 'Didirikan oleh seniman kaligrafi kontemporer M. Samsudin di Gunung Putri, Bogor, dindingzikir memadukan anatomi huruf Arab, sapuan kuas Shodo Jepang, dan filosofi Wabi-Sabi—dilukis tangan satu per satu tanpa cetakan massal.'}</p>
+            <p className="bg-stone-100/80 p-4 rounded-lg border-l-2 border-stone-400">{isEn ? 'Our Muhasabah Series is painted using repurposed electronic foam sponges on natural Padang rice-wrapping paper.' : 'Seri Muhasabah kami dilukis dengan spons bekas elektronik di atas kertas pembungkus nasi Padang berserat alami sebagai laku kesederhanaan.'}</p>
           </div>
-
           <div className="space-y-4">
-            <h3 className="text-2xl font-serif text-stone-900">
-              {isEn ? 'Collections & Studio Services' : 'Koleksi & Layanan Studio'}
-            </h3>
-            <ul className="space-y-3 text-sm sm:text-base text-stone-600">
-              <li>
-                <strong className="text-stone-800">{isEn ? 'Original Wall Art:' : 'Koleksi Dinding Original:'}</strong>{' '}
-                {isEn
-                  ? 'Zikir, Muhasabah, Sufistic (The Sacred Alchemy of Love), Masterpiece, and Self Mastery Series.'
-                  : 'Seri Zikir, Muhasabah, Sufistik (The Sacred Alchemy of Love), Masterpiece, dan Self Mastery.'}
-              </li>
-              <li>
-                <strong className="text-stone-800">{isEn ? 'Exclusive Teakwood Hampers:' : 'Hampers Kayu Jati Eksklusif:'}</strong>{' '}
-                {isEn
-                  ? 'Hand-painted artworks in floating frames housed inside custom name-engraved teak wood boxes.'
-                  : 'Paket lukisan & floating frame dalam box kayu jati solid ukir nama untuk pernikahan & relasi korporat.'}
-              </li>
-              <li>
-                <strong className="text-stone-800">{isEn ? 'Global Art Platforms:' : 'Galeri & Platform Global:'}</strong>{' '}
-                {isEn
-                  ? 'Curated and collected worldwide through international art marketplaces.'
-                  : 'Tersedia untuk kolektor mancanegara melalui galeri dan platform seni internasional.'}
-              </li>
+            <h3 className="text-2xl font-serif text-stone-900">{isEn ? 'Collections & Services' : 'Koleksi & Layanan Studio'}</h3>
+            <ul className="space-y-2.5">
+              <li><strong className="text-stone-800">{isEn ? 'Original Wall Art:' : 'Koleksi Dinding Original:'}</strong> Seri Zikir, Muhasabah, Sufistik (The Sacred Alchemy of Love), Masterpiece &amp; Self Mastery.</li>
+              <li><strong className="text-stone-800">{isEn ? 'Teakwood Hampers:' : 'Hampers Kayu Jati Eksklusif:'}</strong> Box kayu jati solid ukir nama custom + floating frame untuk pernikahan &amp; korporat.</li>
+              <li><strong className="text-stone-800">{isEn ? 'Global Platforms:' : 'Galeri & Platform Global:'}</strong> Dikurasi dan tersedia untuk kolektor mancanegara di 10 platform internasional.</li>
             </ul>
-            <p className="text-xs sm:text-sm text-stone-500 pt-2 border-t border-stone-200">
-              {isEn
-                ? '✓ Every hand-painted work includes a signed Certificate of Authenticity and handwritten prayer card.'
-                : '✓ Setiap karya tangan disertai Sertifikat Keaslian bertanda tangan dan kartu doa tulisan tangan.'}
-            </p>
+            <p className="text-xs text-stone-500 pt-2 border-t border-stone-200">{isEn ? '✓ Signed Certificate of Authenticity & handwritten prayer card included.' : '✓ Disertai Sertifikat Keaslian bertanda tangan dan kartu doa tulisan tangan.'}</p>
           </div>
         </div>
 
-        <div className="mb-16 p-6 sm:p-8 bg-white rounded-xl border border-stone-200 shadow-sm">
-          <p className="text-center text-xs font-semibold tracking-[0.2em] uppercase text-amber-800 mb-2">
-            {isEn ? 'INTERNATIONAL CURATION & GLOBAL PLATFORMS' : 'KURASI INTERNASIONAL & GALERI GLOBAL'}
-          </p>
-          <p className="text-center text-sm text-stone-600 mb-6">
-            {isEn
-              ? 'Selected works by M. Samsudin (dindingzikir) are curated and available across international art galleries & platforms:'
-              : 'Karya-karya M. Samsudin (dindingzikir) telah dikurasi dan dipublikasikan di berbagai galeri seni serta platform internasional:'}
-          </p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5">
-            <a href={LINKS.saatchi} target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-amber-700 transition">
-              <p className="font-semibold text-stone-900 text-sm">Saatchi Art ↗</p>
-              <p className="text-xs text-stone-500 mt-0.5">{isEn ? 'Original Paintings' : 'Galeri Karya Original'}</p>
-            </a>
+        <div className="mb-14 p-6 bg-white rounded-xl border border-stone-200 shadow-sm">
+          <p className="text-center text-xs font-semibold tracking-[0.2em] uppercase text-amber-800 mb-2">{isEn ? 'INTERNATIONAL CURATION & GLOBAL PLATFORMS' : 'KURASI INTERNASIONAL & GALERI GLOBAL'}</p>
+          <p className="text-center text-sm text-stone-600 mb-6">{isEn ? 'Selected works by M. Samsudin are curated across international galleries & platforms:' : 'Karya-karya M. Samsudin (dindingzikir) telah dikurasi dan dipublikasikan di galeri seni internasional:'}</p>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+            {PLATFORMS.map((p) => (
+              <a key={p.name} href={p.url} target="_blank" rel="noopener noreferrer" className="block p-3.5 rounded-lg border border-stone-200 hover:border-amber-700 transition">
+                <p className="font-semibold text-stone-900 text-xs sm:text-sm">{p.name}</p>
+                <p className="text-[11px] text-stone-500 mt-0.5">{isEn ? p.descEn : p.descId}</p>
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <div id="sedekah-karya" className="mb-14 p-6 sm:p-8 bg-stone-100/90 rounded-2xl border border-stone-200">
+          <div className="text-center max-w-2xl mx-auto mb-8">
+            <p className="text-xs font-semibold tracking-[0.2em] uppercase text-emerald-800 mb-2">{isEn ? 'FREE DZIKIR ART • CHARITY EDITION' : 'SEDEKAH KARYA • UNDUH GRATIS'}</p>
+            <h3 className="text-2xl sm:text-3xl font-serif text-stone-900 mb-3">{isEn ? 'Free Calligraphy for Daily Remembrance' : 'Karya Dzikir Gratis untuk Menemani Hati'}</h3>
+            <p className="text-sm text-stone-600">{isEn ? 'Download these selected works for free as phone wallpapers or personal home prints to accompany your daily remembrance.' : 'Sesuai niat awal lahirnya dindingzikir—silakan unduh karya pilihan ini secara gratis untuk wallpaper ponsel maupun cetak pribadi di rumah sebagai pengingat dzikir sehari-hari.'}</p>
+          </div>
