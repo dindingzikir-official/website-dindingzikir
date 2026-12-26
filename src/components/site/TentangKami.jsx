@@ -1,4 +1,5 @@
 import React from 'react';
+import { useLang } from '@/context/LanguageContext';
 
 const LINKS = {
   saatchi: ['https://www.saatchiart', 'com/en-id/msamsudin'].join('.'),
@@ -15,7 +16,47 @@ const LINKS = {
   instagram: ['https://www.instagram', 'com/dindingzikir'].join('.'),
 };
 
-export default function TentangKami({ lang = 'id' }) {
+const FREE_ARTWORKS = [
+  {
+    id: 'subhanallah',
+    arabic: 'سُبْحَانَ ٱللَّٰهِ',
+    title: 'Subhanallah',
+    meaningId: 'Mahasuci Allah — pengingat ketakjuban & kesucian ciptaan-Nya',
+    meaningEn: 'Glory be to Allah — a visual cue of awe in His flawless creation',
+    file: '/images/dzikir/mockup-dzikir-subhanallah.jpg',
+    filename: 'dindingzikir-Subhanallah-Free.jpg',
+  },
+  {
+    id: 'alhamdulillah',
+    arabic: 'ٱلْحَمْدُ لِلَّٰهِ',
+    title: 'Alhamdulillah',
+    meaningId: 'Segala puji bagi Allah — cahaya syukur di setiap ruang rumah',
+    meaningEn: 'All praise belongs to Allah — light of gratitude in every space',
+    file: '/images/dzikir/mockup-dzikir-alhamdulillah.jpg',
+    filename: 'dindingzikir-Alhamdulillah-Free.jpg',
+  },
+  {
+    id: 'astaghfirullah',
+    arabic: 'أَسْتَغْفِرُ ٱللَّٰهَ',
+    title: 'Astaghfirullah',
+    meaningId: 'Aku memohon ampun kepada Allah — hening membersihkan hati',
+    meaningEn: 'I seek forgiveness from Allah — stillness in cleansing the heart',
+    file: '/images/dzikir/mockup-dzikir-astagfirullah-in themorning.jpeg',
+    filename: 'dindingzikir-Astaghfirullah-Free.jpeg',
+  },
+  {
+    id: 'lailahaillallah',
+    arabic: 'لَا إِلَٰهَ إِلَّا ٱللَّٰهُ',
+    title: 'La Ilaha Illallah',
+    meaningId: 'Tiada tuhan selain Allah — muara segala ketenangan jiwa',
+    meaningEn: 'There is no god worthy of worship except Allah — ultimate sanctuary of peace',
+    file: '/images/dzikir/mockup-dzikir-lhailahailallah.jpeg',
+    filename: 'dindingzikir-LaIlahaIllallah-Free.jpeg',
+  },
+];
+
+export default function TentangKami() {
+  const { lang } = useLang();
   const isEn = lang === 'en';
 
   return (
@@ -39,19 +80,19 @@ export default function TentangKami({ lang = 'id' }) {
           <div className="aspect-[4/3] bg-stone-200/70 rounded-lg overflow-hidden border border-stone-200 relative">
             <img src="/images/studio/seniman-melukis.jpeg" alt="M. Samsudin melukis di studio dindingzikir" loading="lazy" className="w-full h-full object-cover" />
             <span className="absolute bottom-2.5 left-2.5 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded">
-              Seniman M. Samsudin
+              {isEn ? 'Artist M. Samsudin' : 'Seniman M. Samsudin'}
             </span>
           </div>
           <div className="aspect-[4/3] bg-stone-200/70 rounded-lg overflow-hidden border border-stone-200 relative">
             <img src="/images/studio/suasana -studio.jpeg" alt="Studio dindingzikir Gunung Putri Bogor" loading="lazy" className="w-full h-full object-cover" />
             <span className="absolute bottom-2.5 left-2.5 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded">
-              Studio — Gunung Putri, Bogor
+              {isEn ? 'Studio — Gunung Putri, Bogor' : 'Studio — Gunung Putri, Bogor'}
             </span>
           </div>
           <div className="aspect-[4/3] bg-stone-200/70 rounded-lg overflow-hidden border border-stone-200 relative">
             <img src="/images/studio/detail-goresan.jpeg" alt="Detail tekstur goresan tangan dindingzikir" loading="lazy" className="w-full h-full object-cover" />
             <span className="absolute bottom-2.5 left-2.5 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded">
-              Detail Tekstur Goresan
+              {isEn ? 'Hand-Painted Brush Texture' : 'Detail Tekstur Goresan'}
             </span>
           </div>
         </div>
@@ -75,57 +116,46 @@ export default function TentangKami({ lang = 'id' }) {
 
           <div className="space-y-4">
             <h3 className="text-2xl font-serif text-stone-900">
-              {isEn ? 'Collections & Commissions' : 'Koleksi & Layanan Studio'}
+              {isEn ? 'Collections & Studio Services' : 'Koleksi & Layanan Studio'}
             </h3>
             <ul className="space-y-3 text-sm sm:text-base text-stone-600">
-              <li><strong className="text-stone-800">Koleksi Dinding Original:</strong> Seri Zikir, Muhasabah, Sufistik (The Sacred Alchemy of Love), Masterpiece, dan Self Mastery.</li>
-              <li><strong className="text-stone-800">Hampers Kayu Jati Eksklusif:</strong> Paket lukisan &amp; floating frame dalam box kayu jati solid ukir nama untuk pernikahan &amp; relasi korporat.</li>
-              <li><strong className="text-stone-800">Edisi Cetak &amp; Merch Global:</strong> Tersedia untuk kolektor mancanegara melalui galeri dan platform seni internasional.</li>
+              <li>
+                <strong className="text-stone-800">{isEn ? 'Original Wall Art:' : 'Koleksi Dinding Original:'}</strong>{' '}
+                {isEn
+                  ? 'Zikir, Muhasabah, Sufistic (The Sacred Alchemy of Love), Masterpiece, and Self Mastery Series.'
+                  : 'Seri Zikir, Muhasabah, Sufistik (The Sacred Alchemy of Love), Masterpiece, dan Self Mastery.'}
+              </li>
+              <li>
+                <strong className="text-stone-800">{isEn ? 'Exclusive Teakwood Hampers:' : 'Hampers Kayu Jati Eksklusif:'}</strong>{' '}
+                {isEn
+                  ? 'Hand-painted artworks in floating frames housed inside custom name-engraved teak wood boxes.'
+                  : 'Paket lukisan & floating frame dalam box kayu jati solid ukir nama untuk pernikahan & relasi korporat.'}
+              </li>
+              <li>
+                <strong className="text-stone-800">{isEn ? 'Global Art Platforms:' : 'Galeri & Platform Global:'}</strong>{' '}
+                {isEn
+                  ? 'Curated and collected worldwide through international art marketplaces.'
+                  : 'Tersedia untuk kolektor mancanegara melalui galeri dan platform seni internasional.'}
+              </li>
             </ul>
             <p className="text-xs sm:text-sm text-stone-500 pt-2 border-t border-stone-200">
-              ✓ Setiap karya tangan disertai Sertifikat Keaslian bertanda tangan dan kartu doa tulisan tangan.
+              {isEn
+                ? '✓ Every hand-painted work includes a signed Certificate of Authenticity and handwritten prayer card.'
+                : '✓ Setiap karya tangan disertai Sertifikat Keaslian bertanda tangan dan kartu doa tulisan tangan.'}
             </p>
           </div>
         </div>
 
-        <div className="mb-14 p-6 sm:p-8 bg-white rounded-xl border border-stone-200 shadow-sm">
+        {/* GALERI INTERNASIONAL */}
+        <div className="mb-16 p-6 sm:p-8 bg-white rounded-xl border border-stone-200 shadow-sm">
           <p className="text-center text-xs font-semibold tracking-[0.2em] uppercase text-amber-800 mb-2">
-            KURASI INTERNASIONAL &amp; GALERI GLOBAL
+            {isEn ? 'INTERNATIONAL CURATION & GLOBAL PLATFORMS' : 'KURASI INTERNASIONAL & GALERI GLOBAL'}
           </p>
           <p className="text-center text-sm text-stone-600 mb-6">
-            Karya-karya M. Samsudin (dindingzikir) telah dikurasi dan dipublikasikan di berbagai galeri seni serta platform internasional:
+            {isEn
+              ? 'Selected works by M. Samsudin (dindingzikir) are curated and available across international art galleries & platforms:'
+              : 'Karya-karya M. Samsudin (dindingzikir) telah dikurasi dan dipublikasikan di berbagai galeri seni serta platform internasional:'}
           </p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5">
             <a href={LINKS.saatchi} target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-amber-700 transition">
               <p className="font-semibold text-stone-900 text-sm">Saatchi Art ↗</p>
-              <p className="text-xs text-stone-500 mt-0.5">Galeri Karya Fisik Original</p>
-            </a>
-            <a href={LINKS.behanceSeries} target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-amber-700 transition">
-              <p className="font-semibold text-stone-900 text-sm">Behance (Seri Karya) ↗</p>
-              <p className="text-xs text-stone-500 mt-0.5">The Sacred Alchemy of Love</p>
-            </a>
-            <a href={LINKS.behanceHampers} target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-amber-700 transition">
-              <p className="font-semibold text-stone-900 text-sm">Behance (Hampers) ↗</p>
-              <p className="text-xs text-stone-500 mt-0.5">Exclusive Teakwood Hampers</p>
-            </a>
-            <a href={LINKS.gumroadSet} target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-amber-700 transition">
-              <p className="font-semibold text-stone-900 text-sm">Gumroad ↗</p>
-              <p className="text-xs text-stone-500 mt-0.5">Digital Print 300 DPI</p>
-            </a>
-            <a href={LINKS.redbubble} target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-amber-700 transition">
-              <p className="font-semibold text-stone-900 text-sm">Redbubble ↗</p>
-              <p className="text-xs text-stone-500 mt-0.5">Art Prints &amp; Home Decor</p>
-            </a>
-            <a href={LINKS.zazzle} target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-amber-700 transition">
-              <p className="font-semibold text-stone-900 text-sm">Zazzle ↗</p>
-              <p className="text-xs text-stone-500 mt-0.5">Custom Art &amp; Gifts</p>
-            </a>
-            <a href={LINKS.kofi} target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-amber-700 transition">
-              <p className="font-semibold text-stone-900 text-sm">Ko-fi ↗</p>
-              <p className="text-xs text-stone-500 mt-0.5">Studio Support &amp; Digital Art</p>
-            </a>
-            <a href={LINKS.spoonflower} target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-amber-700 transition">
-              <p className="font-semibold text-stone-900 text-sm">Spoonflower ↗</p>
-              <p className="text-xs text-stone-500 mt-0.5">Textile &amp; Wallpaper Art</p>
-            </a>
-            <a href={LINKS.teespring} target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-amber-700 transition">
