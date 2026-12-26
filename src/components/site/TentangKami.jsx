@@ -86,7 +86,7 @@ export default function TentangKami() {
           <div className="aspect-[4/3] bg-stone-200/70 rounded-lg overflow-hidden border border-stone-200 relative">
             <img src="/images/studio/suasana -studio.jpeg" alt="Studio dindingzikir Gunung Putri Bogor" loading="lazy" className="w-full h-full object-cover" />
             <span className="absolute bottom-2.5 left-2.5 bg-black/60 text-white text-[11px] px-2.5 py-1 rounded">
-              {isEn ? 'Studio — Gunung Putri, Bogor' : 'Studio — Gunung Putri, Bogor'}
+              Studio — Gunung Putri, Bogor
             </span>
           </div>
           <div className="aspect-[4/3] bg-stone-200/70 rounded-lg overflow-hidden border border-stone-200 relative">
@@ -146,7 +146,6 @@ export default function TentangKami() {
           </div>
         </div>
 
-        {/* GALERI INTERNASIONAL */}
         <div className="mb-16 p-6 sm:p-8 bg-white rounded-xl border border-stone-200 shadow-sm">
           <p className="text-center text-xs font-semibold tracking-[0.2em] uppercase text-amber-800 mb-2">
             {isEn ? 'INTERNATIONAL CURATION & GLOBAL PLATFORMS' : 'KURASI INTERNASIONAL & GALERI GLOBAL'}
@@ -159,3 +158,5 @@ export default function TentangKami() {
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5">
             <a href={LINKS.saatchi} target="_blank" rel="noopener noreferrer" className="block p-4 rounded-lg border border-stone-200 hover:border-amber-700 transition">
               <p className="font-semibold text-stone-900 text-sm">Saatchi Art ↗</p>
+              <p className="text-xs text-stone-500 mt-0.5">{isEn ? 'Original Paintings' : 'Galeri Karya Original'}</p>
+            </a>
