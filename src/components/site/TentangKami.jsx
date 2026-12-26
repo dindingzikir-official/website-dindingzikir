@@ -35,7 +35,6 @@ const FREE_ARTWORKS = [
   { ar: 'أَسْتَغْفِرُ ٱللَّٰهَ', title: 'Astaghfirullah', id: 'Aku memohon ampun — hening membersihkan hati', en: 'I seek forgiveness — stillness in the heart', file: '/images/dzikir/mockup-dzikir-astagfirullah-in themorning.jpeg', dl: 'dindingzikir-Astaghfirullah-Free.jpeg' },
   { ar: 'لَا إِلَٰهَ إِلَّا ٱللَّٰهُ', title: 'La Ilaha Illallah', id: 'Tiada tuhan selain Allah — muara ketenangan jiwa', en: 'No god except Allah — ultimate peace', file: '/images/dzikir/mockup-dzikir-lhailahailallah.jpeg', dl: 'dindingzikir-LaIlahaIllallah-Free.jpeg' },
 ];
-
 export default function TentangKami() {
   const { lang } = useLang();
   const isEn = lang === 'en';
@@ -100,3 +99,39 @@ export default function TentangKami() {
             <h3 className="text-2xl sm:text-3xl font-serif text-stone-900 mb-3">{isEn ? 'Free Calligraphy for Daily Remembrance' : 'Karya Dzikir Gratis untuk Menemani Hati'}</h3>
             <p className="text-sm text-stone-600">{isEn ? 'Download these selected works for free as phone wallpapers or personal home prints to accompany your daily remembrance.' : 'Sesuai niat awal lahirnya dindingzikir—silakan unduh karya pilihan ini secara gratis untuk wallpaper ponsel maupun cetak pribadi di rumah sebagai pengingat dzikir sehari-hari.'}</p>
           </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {FREE_ARTWORKS.map((art) => (
+              <div key={art.title} className="bg-white rounded-xl overflow-hidden border border-stone-200 shadow-sm flex flex-col justify-between">
+                <div>
+                  <div className="aspect-square bg-stone-200 overflow-hidden">
+                    <img src={art.file} alt={art.title} loading="lazy" className="w-full h-full object-cover" />
+                  </div>
+                  <div className="p-4">
+                    <p dir="rtl" className="font-arabic text-xl text-amber-800 mb-1">{art.ar}</p>
+                    <h4 className="font-serif font-bold text-stone-900 text-base">{art.title}</h4>
+                    <p className="text-xs text-stone-600 mt-1 leading-relaxed">{isEn ? art.en : art.id}</p>
+                  </div>
+                </div>
+                <div className="px-4 pb-4">
+                  <a href={art.file} download={art.dl} className="block w-full text-center py-2.5 px-3 bg-emerald-800 hover:bg-emerald-700 text-white text-xs font-semibold rounded-lg transition">
+                    {isEn ? '↓ Download Free' : '↓ Unduh Gratis'}
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+          <p className="text-center text-xs text-stone-500 mt-6">{isEn ? 'Personal & non-commercial use only.' : 'Gratis untuk penggunaan pribadi & pengingat ibadah di rumah (tidak untuk diperjualbelikan kembali).'}</p>
+        </div>
+
+        <div className="text-center bg-stone-900 text-stone-100 rounded-xl p-8">
+          <p className="text-xl sm:text-2xl font-serif italic mb-3 text-amber-100">{isEn ? '"A gift that is prayed over, not merely wrapped."' : '"Hadiah yang didoakan, bukan cuma dibungkus."'}</p>
+          <p className="text-sm text-stone-300 max-w-2xl mx-auto mb-6">{isEn ? 'Every piece leaving our Gunung Putri studio is created to bring stillness to the heart.' : 'Kami ingin setiap karya yang keluar dari studio Gunung Putri ini menenangkan hati setiap kali mata memandangnya.'}</p>
+          <div className="flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm">
+            <a href={LINKS.whatsapp} target="_blank" rel="noopener noreferrer" className="px-5 py-2.5 bg-emerald-700 hover:bg-emerald-600 text-white rounded-md font-medium">{isEn ? 'Studio WhatsApp (+62 813-1570-1979)' : 'WhatsApp Studio (0813-1570-1979)'}</a>
+            <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" className="px-5 py-2.5 bg-stone-800 hover:bg-stone-700 text-stone-200 border border-stone-700 rounded-md">Instagram @dindingzikir</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
