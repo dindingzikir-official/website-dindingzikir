@@ -6,7 +6,8 @@ const LINKS = [
   { id: "Filosofi", en: "Philosophy", href: "#filosofi" },
   { id: "Katalog", en: "Catalog", href: "#katalog" },
   { id: "Galeri", en: "Gallery", href: "#galeri" },
-  { id: "Testimoni", en: "Reviews", href: "#testimoni" },
+  { id: "Tentangku", en: "About", href: "#tentang-kami" },
+  { id: "Sedekah Karya", en: "Free Art", href: "#sedekah-karya" },
 ];
 
 const goTop = (e) => {
@@ -45,13 +46,17 @@ export default function Nav({ onOpenPromo }) {
           </span>
         </a>
 
-        <nav className="hidden md:flex items-center gap-7">
+        <nav className="hidden md:flex items-center gap-6">
           {LINKS.map((l) => (
             <a
               key={l.href}
               href={l.href}
               onClick={(e) => go(e, l.href)}
-              className="link-draw text-sm tracking-wide text-[#5C5650] hover:text-[#1F1D1B] transition-colors duration-300"
+              className={`link-draw text-sm tracking-wide transition-colors duration-300 ${
+                l.href === "#sedekah-karya"
+                  ? "font-semibold text-[#9D5438] hover:text-[#1F1D1B]"
+                  : "text-[#5C5650] hover:text-[#1F1D1B]"
+              }`}
             >
               {lang === "en" ? l.en : l.id}
             </a>
@@ -59,6 +64,14 @@ export default function Nav({ onOpenPromo }) {
         </nav>
 
         <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+          <a
+            href="#sedekah-karya"
+            onClick={(e) => go(e, "#sedekah-karya")}
+            className="md:hidden inline-flex items-center border border-[#8B5E3C]/40 bg-[#8B5E3C]/10 text-[#8B5E3C] px-2 py-1 text-[11px] font-semibold tracking-wider uppercase"
+          >
+            {lang === "en" ? "Free" : "Gratis"}
+          </a>
+
           {PROMO_ACTIVE?.active && (
             <button
               type="button"
