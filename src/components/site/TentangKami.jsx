@@ -51,6 +51,46 @@ export default function TentangKami() {
           <h2 className="text-3xl sm:text-4xl font-serif text-stone-900 mb-4">{isEn ? 'M. Samsudin — Walls That Calm the Heart' : 'M. Samsudin — Dinding yang Menenangkan Hati'}</h2>
           <p className="text-base text-stone-600 italic font-serif">{isEn ? 'dindingzikir was born from one simple question: can a wall invite the heart to remember God?' : 'dindingzikir lahir dari satu pertanyaan sederhana: bisakah sebuah dinding mengajak hatinya berdzikir?'}</p>
         </div>
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center mb-14 p-6 sm:p-8 bg-white rounded-2xl border border-stone-200 shadow-sm">
+          <div className="md:col-span-5">
+            <div className="aspect-[3/4] rounded-xl overflow-hidden border border-stone-200 bg-stone-100 relative">
+              <img
+                src="/images/studio/myprofile.jpeg"
+                alt="M. Samsudin — Contemporary Calligraphy Artist"
+                loading="lazy"
+                className="w-full h-full object-cover object-top"
+              />
+              <span className="absolute bottom-3 left-3 bg-black/65 text-white text-[11px] px-3 py-1 rounded-full">
+                M. Samsudin • Bogor, Indonesia
+              </span>
+            </div>
+          </div>
+
+          <div className="md:col-span-7 space-y-4">
+            <p className="text-xs font-semibold tracking-[0.22em] uppercase text-[#8B5E3C]">
+              {isEn ? 'CURATORIAL BIOGRAPHY' : 'BIOGRAFI KURATORIAL'}
+            </p>
+            <h3 className="text-2xl sm:text-3xl font-serif text-stone-900 leading-snug">
+              {isEn
+                ? 'Tracing the Stillness Between Ink, Breath, and Divine Remembrance'
+                : 'Menyusuri Hening di Antara Tinta, Napas, dan Dzikir Kalbu'}
+            </h3>
+            <p className="text-sm sm:text-base text-stone-600 leading-relaxed">
+              {isEn
+                ? 'Working from his quiet studio in Gunung Putri, Bogor, M. Samsudin approaches Arabic calligraphy not merely as visual ornament, but as a contemplative discipline—a spiritual alchemy where sacred letterforms surrender into the spontaneous breath of Japanese Shodo and Wabi-Sabi stillness.'
+                : 'Berkarya dari studionya yang tenang di Gunung Putri, Bogor, M. Samsudin memaknai kaligrafi Arab bukan sekadar ornamen visual, melainkan laku kontemplasi—sebuah alkimia batin di mana kemurnian huruf hijaiyah melebur ke dalam tarikan napas spontan Shodo Jepang dan keheningan estetika Wabi-Sabi.'}
+            </p>
+            <p className="text-sm sm:text-base text-stone-600 leading-relaxed">
+              {isEn
+                ? 'Rooted in classical Arabic literature yet liberated from rigid convention, each stroke begins in inner silence before ink touches paper or canvas. Whether painting with fine brushes or humble electronic foam in the Muhasabah Series, his works stand as visual sanctuaries—inviting the wandering gaze to rest and the heart to return home in remembrance.'
+                : 'Berakar pada khazanah sastra Arab klasik namun merdeka dari kekakuan bentuk, setiap goresan dimulai dari keheningan batin sebelum tinta menyentuh bidang kertas maupun kanvas. Baik melalui sapuan kuas maupun spons sederhana pada Seri Muhasabah, karya-karyanya hadir sebagai ruang pulang visual—mengajak mata yang letih beristirahat dan hati kembali berdzikir.'}
+            </p>
+            <div className="pt-3 border-t border-stone-200 flex flex-wrap gap-x-6 gap-y-2 text-xs text-stone-500">
+              <span>• {isEn ? 'Medium: Ink, Acrylic, Natural Paper & Canvas' : 'Medium: Tinta, Akrilik, Kertas Serat Alami & Kanvas'}</span>
+              <span>• {isEn ? 'Curated on Saatchi Art & Behance' : 'Terkurasi di Saatchi Art & Behance'}</span>
+            </div>
+          </div>
+        </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12">
           <div className="aspect-[4/3] bg-stone-200/70 rounded-lg overflow-hidden border border-stone-200 relative">
