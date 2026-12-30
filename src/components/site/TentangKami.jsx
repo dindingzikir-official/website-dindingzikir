@@ -30,11 +30,12 @@ const PLATFORMS = [
 ];
 
 const FREE_ARTWORKS = [
-  { ar: 'سُبْحَانَ ٱللَّٰهِ', title: 'Subhanallah', id: 'Mahasuci Allah — pengingat kesucian ciptaan-Nya', en: 'Glory be to Allah — awe in His creation', file: '/images/dzikir/mockup-dzikir-subhanallah.jpg', dl: 'dindingzikir-Subhanallah-Free.jpg' },
-  { ar: 'ٱلْحَمْدُ لِلَّٰهِ', title: 'Alhamdulillah', id: 'Segala puji bagi Allah — cahaya syukur di rumah', en: 'All praise to Allah — light of gratitude', file: '/images/dzikir/mockup-dzikir-alhamdulillah.jpg', dl: 'dindingzikir-Alhamdulillah-Free.jpg' },
-  { ar: 'أَسْتَغْفِرُ ٱللَّٰهَ', title: 'Astaghfirullah', id: 'Aku memohon ampun — hening membersihkan hati', en: 'I seek forgiveness — stillness in the heart', file: '/images/dzikir/mockup-dzikir-astagfirullah-in themorning.jpeg', dl: 'dindingzikir-Astaghfirullah-Free.jpeg' },
-  { ar: 'لَا إِلَٰهَ إِلَّا ٱللَّٰهُ', title: 'La Ilaha Illallah', id: 'Tiada tuhan selain Allah — muara ketenangan jiwa', en: 'No god except Allah — ultimate peace', file: '/images/dzikir/mockup-dzikir-lhailahailallah.jpeg', dl: 'dindingzikir-LaIlahaIllallah-Free.jpeg' },
+  { ar: 'سُبْحَانَ ٱللَّٰهِ', title: 'Subhanallah', id: 'Mahasuci Allah — pengingat kesucian ciptaan-Nya', en: 'Glory be to Allah — awe in His creation', thumb: '/images/dzikir/mockup-dzikir-subhanallah.jpg', file: '/images/gratis/dzikir-subhanallah.jpg', dl: 'dindingzikir-Subhanallah-HighRes.jpg' },
+  { ar: 'ٱلْحَمْدُ لِلَّٰهِ', title: 'Alhamdulillah', id: 'Segala puji bagi Allah — cahaya syukur di rumah', en: 'All praise to Allah — light of gratitude', thumb: '/images/dzikir/mockup-dzikir-alhamdulillah.jpg', file: '/images/gratis/dzikir-alhamdulillah.jpg', dl: 'dindingzikir-Alhamdulillah-HighRes.jpg' },
+  { ar: 'أَسْتَغْفِرُ ٱللَّٰهَ', title: 'Astaghfirullah', id: 'Aku memohon ampun — hening membersihkan hati', en: 'I seek forgiveness — stillness in the heart', thumb: '/images/dzikir/mockup-dzikir-astagfirullah-in themorning.jpeg', file: '/images/gratis/dzikir-astagfirullah-ori.jpg', dl: 'dindingzikir-Astaghfirullah-HighRes.jpg' },
+  { ar: 'لَا إِلَٰهَ إِلَّا ٱللَّٰهُ', title: 'La Ilaha Illallah', id: 'Tiada tuhan selain Allah — muara ketenangan jiwa', en: 'No god except Allah — ultimate peace', thumb: '/images/dzikir/mockup-dzikir-lhailahailallah.jpeg', file: '/images/gratis/dzikir-la ilaha illallah.jpg', dl: 'dindingzikir-LaIlahaIllallah-HighRes.jpg' },
 ];
+
 export default function TentangKami() {
   const { lang } = useLang();
   const isEn = lang === 'en';
