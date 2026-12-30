@@ -135,5 +135,20 @@ export default function TentangKami() {
         </div>
       </div>
 
-      {previewArt && (
+           {previewArt && (
         <div onClick={() => setPreviewArt(null)} className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-sm">
+          <div onClick={(e) => e.stopPropagation()} className="relative max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-2xl bg-[#FAF8F5] p-5 text-stone-900 shadow-2xl">
+            <button type="button" onClick={() => setPreviewArt(null)} className="float-right flex h-8 w-8 items-center justify-center rounded-full bg-stone-900 text-xs text-white hover:bg-black">✕</button>
+            <p dir="rtl" className="font-arabic text-2xl text-amber-800">{previewArt.ar}</p>
+            <h4 className="font-serif text-xl font-bold">{previewArt.title}</h4>
+            <p className="text-xs text-stone-600 mt-1 mb-4">{isEn ? previewArt.en : previewArt.id}</p>
+            <img src={previewArt.file} alt={previewArt.title} className="w-full max-h-[60vh] object-contain rounded-xl border border-stone-200 bg-white mb-4" />
+            <a href={previewArt.file} download={previewArt.dl} className="block w-full text-center py-3 px-4 bg-emerald-800 hover:bg-emerald-700 text-white text-sm font-semibold rounded-xl transition">
+              {isEn ? '↓ Download High-Res File (Free)' : '↓ Unduh File Asli Resolusi Tinggi (Gratis)'}
+            </a>
+          </div>
+        </div>
+      )}
+    </section>
+  );
+}
