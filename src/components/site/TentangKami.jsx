@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useLang } from '@/context/LanguageContext';
 
 const LINKS = {
@@ -35,10 +35,10 @@ const FREE_ARTWORKS = [
   { ar: 'أَسْتَغْفِرُ ٱللَّٰهَ', title: 'Astaghfirullah', id: 'Aku memohon ampun — hening membersihkan hati', en: 'I seek forgiveness — stillness in the heart', thumb: '/images/dzikir/mockup-dzikir-astagfirullah-in themorning.jpeg', file: '/images/gratis/dzikir-astagfirullah.jpeg', dl: 'dindingzikir-Astaghfirullah-HighRes.jpeg' },
   { ar: 'لَا إِلَٰهَ إِلَّا ٱللَّٰهُ', title: 'La Ilaha Illallah', id: 'Tiada tuhan selain Allah — muara ketenangan jiwa', en: 'No god except Allah — ultimate peace', thumb: '/images/dzikir/mockup-dzikir-lhailahailallah.jpeg', file: '/images/gratis/dzikir-lailahaillallah.jpeg', dl: 'dindingzikir-LaIlahaIllallah-HighRes.jpeg' },
 ];
-
 export default function TentangKami() {
   const { lang } = useLang();
   const isEn = lang === 'en';
+  const [previewArt, setPreviewArt] = useState(null);
 
   return (
     <section id="tentang-kami" className="py-20 px-4 sm:px-6 lg:px-8 bg-[#FAF8F5] text-stone-800 border-t border-stone-200/70">
@@ -98,15 +98,15 @@ export default function TentangKami() {
           <div className="text-center max-w-2xl mx-auto mb-8">
             <p className="text-xs font-semibold tracking-[0.2em] uppercase text-emerald-800 mb-2">{isEn ? 'FREE DZIKIR ART • CHARITY EDITION' : 'SEDEKAH KARYA • UNDUH GRATIS'}</p>
             <h3 className="text-2xl sm:text-3xl font-serif text-stone-900 mb-3">{isEn ? 'Free Calligraphy for Daily Remembrance' : 'Karya Dzikir Gratis untuk Menemani Hati'}</h3>
-            <p className="text-sm text-stone-600">{isEn ? 'Download these selected works for free as phone wallpapers or personal home prints to accompany your daily remembrance.' : 'Sesuai niat awal lahirnya dindingzikir—silakan unduh karya pilihan ini secara gratis untuk wallpaper ponsel maupun cetak pribadi di rumah sebagai pengingat dzikir sehari-hari.'}</p>
+            <p className="text-sm text-stone-600">{isEn ? 'Click any image to preview the full artwork, or download for free as phone wallpapers and personal home prints.' : 'Klik gambar untuk melihat wujud karya aslinya secara utuh, atau unduh langsung secara gratis untuk wallpaper ponsel maupun cetak pribadi di rumah.'}</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {FREE_ARTWORKS.map((art) => (
               <div key={art.title} className="bg-white rounded-xl overflow-hidden border border-stone-200 shadow-sm flex flex-col justify-between">
                 <div>
-                  <div className="aspect-square bg-stone-200 overflow-hidden">
-                   <img src={art.thumb} alt={art.title} loading="lazy" className="w-full h-full object-cover" />
-
+                  <div onClick={() => setPreviewArt(art)} className="aspect-square bg-stone-200 overflow-hidden cursor-pointer relative group">
+                    <img src={art.thumb} alt={art.title} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                    <span className="absolute bottom-2 right-2 bg-black/65 text-white text-[10px] px-2 py-0.5 rounded">{isEn ? 'Preview' : 'Lihat Utuh'}</span>
                   </div>
                   <div className="p-4">
                     <p dir="rtl" className="font-arabic text-xl text-amber-800 mb-1">{art.ar}</p>
@@ -134,6 +134,6 @@ export default function TentangKami() {
           </div>
         </div>
       </div>
-    </section>
-  );
-}
+
+      {previewArt && (
+        <div onClick={() => setPreviewArt(null)} className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-sm">
