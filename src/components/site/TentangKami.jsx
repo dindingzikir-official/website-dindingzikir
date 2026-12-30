@@ -33,7 +33,7 @@ const FREE_ARTWORKS = [
   { ar: 'سُبْحَانَ ٱللَّٰهِ', title: 'Subhanallah', id: 'Mahasuci Allah — pengingat kesucian ciptaan-Nya', en: 'Glory be to Allah — awe in His creation', thumb: '/images/dzikir/mockup-dzikir-subhanallah.jpg', file: '/images/gratis/dzikir-subhanallah.jpeg', dl: 'dindingzikir-Subhanallah-HighRes.jpeg' },
   { ar: 'ٱلْحَمْدُ لِلَّٰهِ', title: 'Alhamdulillah', id: 'Segala puji bagi Allah — cahaya syukur di rumah', en: 'All praise to Allah — light of gratitude', thumb: '/images/dzikir/mockup-alhamdulillah.jpeg', file: '/images/gratis/dzikir-alhamdulillah.jpeg', dl: 'dindingzikir-Alhamdulillah-HighRes.jpeg' },
   { ar: 'أَسْتَغْفِرُ ٱللَّٰهَ', title: 'Astaghfirullah', id: 'Aku memohon ampun — hening membersihkan hati', en: 'I seek forgiveness — stillness in the heart', thumb: '/images/dzikir/mockup-dzikir-astagfirullah-in themorning.jpeg', file: '/images/gratis/dzikir-astagfirullah.jpeg', dl: 'dindingzikir-Astaghfirullah-HighRes.jpeg' },
-  { ar: 'لَا إِلَٰهَ إِلَّا ٱللَّٰهُ', title: 'La Ilaha Illallah', id: 'Tiada tuhan selain Allah — muara ketenangan jiwa', en: 'No god except Allah — ultimate peace', thumb: '/images/dzikir/mockup-dzikir-lhailahailallah.jpeg', file: '/images/gratis/dzikir-lailahaillallah.jpeg', dl: 'dindingzikir-LaIlahaIllallah-HighRes.jpeg' },
+ { ar: 'لَا إِلَٰهَ إِلَّا ٱللَّٰهُ', title: 'La Ilaha Illallah', id: 'Tiada tuhan selain Allah — muara ketenangan jiwa', en: 'No god except Allah — ultimate peace', thumb: '/images/dzikir/mockup-dzikir-lhailahailallah.jpeg', file: '/images/gratis/dzikir-lailahaillallah.jpeg?v=2', dl: 'dindingzikir-LaIlahaIllallah-HighRes.jpeg' },
 
 
 ];
