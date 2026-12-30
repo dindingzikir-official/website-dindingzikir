@@ -136,6 +136,54 @@ export default function TentangKami() {
             ))}
           </div>
         </div>
+        <div id="proyek-interior" className="mb-14 p-6 sm:p-8 bg-[#1F1D1B] text-[#F8F6F0] rounded-2xl border border-[#8B5E3C]/40 shadow-md">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-8 space-y-3">
+              <span className="inline-block rounded-full border border-amber-500/40 bg-amber-500/10 px-3 py-1 text-[11px] font-semibold tracking-widest uppercase text-amber-300">
+                {isEn ? 'FOR INTERIOR DESIGNERS & ARCHITECTS' : 'KEMITRAAN DESAINER INTERIOR & PROYEK'}
+              </span>
+              <h3 className="text-2xl sm:text-3xl font-serif text-white leading-snug">
+                {isEn
+                  ? 'Bespoke Shodo Calligraphy Commissions for Apartments, Hotels & Executive Spaces'
+                  : 'Pemesanan Khusus Proyek Interior: Apartemen, Hotel, Villa & Ruang Kerja'}
+              </h3>
+              <p className="text-sm sm:text-base text-stone-300 leading-relaxed">
+                {isEn
+                  ? 'Collaborate directly with our Gunung Putri studio to curate cohesive hand-painted Japanese Shodo & Wabi-Sabi calligraphy across every room—tailored to your spatial moodboard with Sufistic stillness or Self-Mastery motivational themes.'
+                  : 'Berkolaborasi langsung dengan studio Gunung Putri untuk menghadirkan seri lukisan tangan kaligrafi kontemporer bergaya Shodo Jepang & Wabi-Sabi di setiap ruang proyek Anda—disesuaikan ukuran, palet warna, dan konsepnya (Sufistik yang menenangkan maupun Motivasi / Self Mastery).'}
+              </p>
+              <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-stone-300">
+                <span>✓ {isEn ? 'Custom dimensions & color palette matching' : 'Ukuran & palet warna disesuaikan moodboard ruang'}</span>
+                <span>✓ {isEn ? 'Free digital room mockup before painting' : 'Gratis simulasi mockup di foto ruangan klien'}</span>
+                <span>✓ {isEn ? 'Special trade pricing for multi-room orders' : 'Harga khusus mitra desainer untuk pesanan multi-ruang'}</span>
+                <span>✓ {isEn ? 'Signed Certificate of Authenticity per artwork' : 'Sertifikat Keaslian bertanda tangan di setiap karya'}</span>
+              </div>
+            </div>
+
+            <div className="lg:col-span-4 flex flex-col justify-center bg-stone-900/90 p-5 rounded-xl border border-stone-700/80 space-y-3">
+              <p className="text-xs text-amber-200/90 font-medium">
+                {isEn ? 'Discuss Your Project Brief:' : 'Konsultasi Konsep & Penawaran Proyek:'}
+              </p>
+              <p className="text-xs text-stone-400 leading-relaxed">
+                {isEn
+                  ? 'Share your room dimensions, number of units, and preferred theme (Sufistic / Motivational).'
+                  : 'Kirimkan estimasi jumlah ruang, ukuran dinding, dan tema pilihan (Sufistik / Motivasi) langsung ke seniman.'}
+              </p>
+              <a
+                href={`${LINKS.whatsapp}?text=${encodeURIComponent(
+                  isEn
+                    ? "Assalamu'alaikum dindingzikir, I am an Interior Designer / Project Manager interested in custom Shodo calligraphy commissions for a multi-room project."
+                    : "Assalamu'alaikum dindingzikir, saya dari tim Interior Design / Project ingin berkonsultasi mengenai pemesanan khusus (custom) lukisan kaligrafi Shodo untuk proyek ruangan/apartemen."
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block w-full text-center py-3 px-4 rounded-lg bg-[#8B5E3C] hover:bg-[#734C30] text-white text-xs sm:text-sm font-semibold tracking-wide transition"
+              >
+                {isEn ? 'Consult Interior Project via WA →' : 'Konsultasi Proyek Interior via WA →'}
+              </a>
+            </div>
+          </div>
+        </div>
 
         <div id="sedekah-karya" className="mb-14 p-6 sm:p-8 bg-stone-100/90 rounded-2xl border border-stone-200">
           <div className="text-center max-w-2xl mx-auto mb-8">
