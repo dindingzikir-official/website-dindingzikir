@@ -36,6 +36,7 @@ const FREE_ARTWORKS = [
   { ar: 'لَا إِلَٰهَ إِلَّا ٱللَّٰهُ', title: 'La Ilaha Illallah', id: 'Tiada tuhan selain Allah — muara ketenangan jiwa', en: 'No god except Allah — ultimate peace', thumb: '/images/dzikir/mockup-dzikir-lhailahailallah.jpeg', file: '/images/gratis/dzikir-la ilaha illallah.jpg', dl: 'dindingzikir-LaIlahaIllallah-HighRes.jpg' },
 ];
 
+
 export default function TentangKami() {
   const { lang } = useLang();
   const isEn = lang === 'en';
