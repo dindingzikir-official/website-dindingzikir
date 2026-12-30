@@ -106,7 +106,8 @@ export default function TentangKami() {
               <div key={art.title} className="bg-white rounded-xl overflow-hidden border border-stone-200 shadow-sm flex flex-col justify-between">
                 <div>
                   <div className="aspect-square bg-stone-200 overflow-hidden">
-                    <img src={art.file} alt={art.title} loading="lazy" className="w-full h-full object-cover" />
+                   <img src={art.thumb} alt={art.title} loading="lazy" className="w-full h-full object-cover" />
+
                   </div>
                   <div className="p-4">
                     <p dir="rtl" className="font-arabic text-xl text-amber-800 mb-1">{art.ar}</p>
