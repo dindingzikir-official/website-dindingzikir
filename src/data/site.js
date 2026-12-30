@@ -470,10 +470,10 @@ export const GALLERY = [
     story: "Kaligrafi kontemporer Subhanallah yang memadukan kemurnian bentuk huruf Arab dengan ketenangan estetika Wabi-Sabi—mengajak hati bertasbih menyaksikan kesempurnaan ciptaan Allah tanpa cela.",
     story_en: "Contemporary calligraphy of Subhanallah uniting pure Arabic letterforms with Wabi-Sabi serenity—inviting the heart to glorify Allah in awe of His flawless creation.",
   },
-  {
+    {
     index: 30,
-    img: "/images/dzikir/mockup-dzikir-alhamdulillah.jpg",
-    mockup: "/images/dzikir/mockup-dzikir-alhamdulillah.jpg",
+    img: "/images/dzikir/mockup-alhamdulillah.jpeg",
+    mockup: "/images/dzikir/mockup-alhamdulillah.jpeg",
     series: "Seri Dzikir — Mata Memandang, Hati Berdzikir",
     caption: "ALHAMDULILLAH — Cahaya Syukur di Setiap Ruang",
     caption_en: "ALHAMDULILLAH — Light of Gratitude in Every Space",
@@ -481,6 +481,7 @@ export const GALLERY = [
     story: "Karya tangan berlafaz Alhamdulillah yang menghadirkan kehangatan rasa syukur di ruang keluarga maupun ruang kerja—mengubah setiap helaan napas menjadi pengakuan atas nikmat-Nya yang tak terputus.",
     story_en: "Handcrafted calligraphy of Alhamdulillah bringing the warmth of gratitude into living and working spaces—turning every breath into an acknowledgment of His endless blessings.",
   },
+
   {
     index: 31,
     img: "/images/dzikir/mockup-dzikir-allahuakbar.jpeg",
