@@ -37,10 +37,7 @@ const FREE_TABS = [
   { id: 'tauhid', labelId: 'La Ilaha Illallah', labelEn: 'La Ilaha Illallah' },
 ];
 
-// Setiap lafaz bisa diisi 3-4 variasi desain berbeda.
-// Tinggal unggah file desain baru ke /public/images/gratis/ lalu sesuaikan path thumb, file, dan dl di bawah ini.
 const FREE_ARTWORKS = [
-  // === SUBHANALLAH (3 Variasi Desain) ===
   {
     id: 'subhanallah-1',
     lafaz: 'subhanallah',
@@ -80,8 +77,6 @@ const FREE_ARTWORKS = [
     file: '/images/gratis/dzikir-subhanallah-3.jpeg',
     dl: 'dindingzikir-Subhanallah-Varian3-HighRes.jpeg',
   },
-
-  // === ALHAMDULILLAH (3 Variasi Desain) ===
   {
     id: 'alhamdulillah-1',
     lafaz: 'alhamdulillah',
@@ -121,8 +116,6 @@ const FREE_ARTWORKS = [
     file: '/images/gratis/dzikir-alhamdulillah-3.jpeg',
     dl: 'dindingzikir-Alhamdulillah-Varian3-HighRes.jpeg',
   },
-
-  // === ASTAGHFIRULLAH (3 Variasi Desain) ===
   {
     id: 'astaghfirullah-1',
     lafaz: 'astaghfirullah',
@@ -162,8 +155,6 @@ const FREE_ARTWORKS = [
     file: '/images/gratis/dzikir-astagfirullah-3.jpeg',
     dl: 'dindingzikir-Astaghfirullah-Varian3-HighRes.jpeg',
   },
-
-  // === LA ILAHA ILLALLAH (3 Variasi Desain) ===
   {
     id: 'tauhid-1',
     lafaz: 'tauhid',
@@ -220,3 +211,9 @@ export default function TentangKami() {
     <section id="tentang-kami" className="py-20 px-4 sm:px-6 lg:px-8 bg-[#FAF8F5] text-stone-800 border-t border-stone-200/70">
       <div className="max-w-5xl mx-auto">
         <div className="text-center max-w-2xl mx-auto mb-12">
+          <p className="text-xs tracking-[0.25em] uppercase text-stone-500 mb-3">
+            {isEn ? 'ABOUT THE ARTIST' : 'TENTANGKU • DI BALIK KUAS'}
+          </p>
+          <h2 className="text-3xl sm:text-4xl font-serif text-stone-900 mb-4">
+            {isEn ? 'M. Samsudin — Walls That Calm the Heart' : 'M. Samsudin — Dinding yang Menenangkan Hati'}
+          </h2>
