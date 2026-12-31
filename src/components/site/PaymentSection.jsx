@@ -70,7 +70,7 @@ export default function PaymentSection() {
             </p>
             <div className="flex justify-between items-center bg-[#f7f5f0] border border-[#e2ddd3] px-3.5 py-2.5 rounded-sm mb-3">
               <span className="font-mono text-sm font-semibold">
-                emailanda@gmail.com
+                diens2409@gmail.com
               </span>
               <button
                 type="button"
