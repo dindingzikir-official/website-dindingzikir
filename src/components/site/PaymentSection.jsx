@@ -1,6 +1,9 @@
 import React, { useState } from "react";
+import { useLang } from "@/context/LanguageContext";
 
 export default function PaymentSection() {
+  const { lang } = useLang();
+  const isEn = lang === "en";
   const [copiedId, setCopiedId] = useState(null);
 
   const handleCopy = (text, id) => {
@@ -9,23 +12,23 @@ export default function PaymentSection() {
     setTimeout(() => setCopiedId(null), 2000);
   };
 
+  const waMessage = isEn
+    ? "Hello%20dindingzikir%2C%20I%20would%20like%20to%20confirm%20my%20payment%20for%20an%20artwork%20order."
+    : "Halo%20dindingzikir%2C%20saya%20ingin%20konfirmasi%20pembayaran%20pesanan%20karya.";
+
   return (
     <section
       id="payment-methods"
-      className="py-16 px-6 bg-[#faf8f5] border-t border-[#e5e0d8] text-[#1c1b1a]"
+      className="py-16 px-6 bg-[#F8F6F0] border-t border-[#e5e0d8] text-[#1c1b1a]"
     >
       <div className="max-w-3xl mx-auto text-center">
         <h2 className="text-2xl font-medium tracking-wide mb-3">
-          Metode Pembayaran / Payment Methods
+          {isEn ? "Payment Methods" : "Metode Pembayaran"}
         </h2>
         <p className="text-sm text-[#5a5650] leading-relaxed mb-10">
-          Pilih kanal pembayaran di bawah ini, lalu kirimkan bukti transaksi
-          melalui WhatsApp untuk konfirmasi pengiriman.
-          <br />
-          <em className="text-xs">
-            Select your preferred payment method below and send the receipt via
-            WhatsApp to confirm your order.
-          </em>
+          {isEn
+            ? "Select your preferred payment channel below, then send your transaction receipt via WhatsApp to confirm your order and shipping."
+            : "Pilih kanal pembayaran di bawah ini, lalu kirimkan bukti transaksi melalui WhatsApp untuk konfirmasi pesanan dan pengiriman."}
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
@@ -38,7 +41,7 @@ export default function PaymentSection() {
               </span>
             </div>
             <p className="text-xs text-[#6e6a63] mb-1.5">
-              Nomor Rekening / Account Number:
+              {isEn ? "Account Number:" : "Nomor Rekening:"}
             </p>
             <div className="flex justify-between items-center bg-[#f7f5f0] border border-[#e2ddd3] px-3.5 py-2.5 rounded-sm mb-3">
               <span className="font-mono text-sm font-semibold tracking-wider">
@@ -49,11 +52,18 @@ export default function PaymentSection() {
                 onClick={() => handleCopy("2861227016", "bca")}
                 className="bg-[#1c1b1a] text-[#faf8f5] text-xs px-3 py-1.5 rounded-sm hover:opacity-80 transition"
               >
-                {copiedId === "bca" ? "Tersalin ✓" : "Salin / Copy"}
+                {copiedId === "bca"
+                  ? isEn
+                    ? "Copied ✓"
+                    : "Tersalin ✓"
+                  : isEn
+                  ? "Copy"
+                  : "Salin"}
               </button>
             </div>
             <p className="text-xs text-[#3d3a36]">
-              a.n. <strong>M. Samsudin</strong>
+              {isEn ? "Account Name: " : "a.n. "}
+              <strong>M. Samsudin</strong>
             </p>
           </div>
 
@@ -66,7 +76,7 @@ export default function PaymentSection() {
               </span>
             </div>
             <p className="text-xs text-[#6e6a63] mb-1.5">
-              Email Akun / PayPal Account:
+              {isEn ? "PayPal Account Email:" : "Email Akun PayPal:"}
             </p>
             <div className="flex justify-between items-center bg-[#f7f5f0] border border-[#e2ddd3] px-3.5 py-2.5 rounded-sm mb-3">
               <span className="font-mono text-sm font-semibold">
@@ -77,16 +87,24 @@ export default function PaymentSection() {
                 onClick={() => handleCopy("diens2409@gmail.com", "paypal")}
                 className="bg-[#1c1b1a] text-[#faf8f5] text-xs px-3 py-1.5 rounded-sm hover:opacity-80 transition"
               >
-                {copiedId === "paypal" ? "Tersalin ✓" : "Salin / Copy"}
+                {copiedId === "paypal"
+                  ? isEn
+                    ? "Copied ✓"
+                    : "Tersalin ✓"
+                  : isEn
+                  ? "Copy"
+                  : "Salin"}
               </button>
             </div>
-             <a
+            <a
               href="https://paypal.me"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block text-xs text-[#1c1b1a] underline font-medium hover:opacity-75"
             >
-              Bayar Langsung via PayPal.Me &rarr;
+              {isEn
+                ? "Pay Directly via PayPal.Me →"
+                : "Bayar Langsung via PayPal.Me →"}
             </a>
           </div>
         </div>
@@ -94,12 +112,14 @@ export default function PaymentSection() {
         {/* TOMBOL KONFIRMASI WHATSAPP */}
         <div className="mt-9">
           <a
-            href="https://wa.me."
+            href={`https://wa.me{waMessage}`}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block px-7 py-3 bg-[#1c1b1a] text-[#faf8f5] text-sm tracking-wide rounded-sm hover:opacity-85 transition"
           >
-            Konfirmasi Bukti Transfer via WhatsApp
+            {isEn
+              ? "Confirm Payment Receipt via WhatsApp"
+              : "Konfirmasi Bukti Transfer via WhatsApp"}
           </a>
         </div>
       </div>
