@@ -29,19 +29,181 @@ const PLATFORMS = [
   { name: 'Behance Profile ↗', url: LINKS.behanceProfile, descId: '@msamsudin', descEn: '@msamsudin' },
 ];
 
+const FREE_TABS = [
+  { id: 'all', labelId: 'Semua Lafaz', labelEn: 'All Dhikr' },
+  { id: 'subhanallah', labelId: 'Subhanallah', labelEn: 'Subhanallah' },
+  { id: 'alhamdulillah', labelId: 'Alhamdulillah', labelEn: 'Alhamdulillah' },
+  { id: 'astaghfirullah', labelId: 'Astaghfirullah', labelEn: 'Astaghfirullah' },
+  { id: 'tauhid', labelId: 'La Ilaha Illallah', labelEn: 'La Ilaha Illallah' },
+];
+
 const FREE_ARTWORKS = [
-  { ar: 'سُبْحَانَ ٱللَّٰهِ', title: 'Subhanallah', id: 'Mahasuci Allah — pengingat kesucian ciptaan-Nya', en: 'Glory be to Allah — awe in His creation', thumb: '/images/dzikir/mockup-dzikir-subhanallah.jpg', file: '/images/gratis/dzikir-subhanallah.jpeg', dl: 'dindingzikir-Subhanallah-HighRes.jpeg' },
-  { ar: 'ٱلْحَمْدُ لِلَّٰهِ', title: 'Alhamdulillah', id: 'Segala puji bagi Allah — cahaya syukur di rumah', en: 'All praise to Allah — light of gratitude', thumb: '/images/dzikir/mockup-alhamdulillah.jpeg', file: '/images/gratis/dzikir-alhamdulillah.jpeg', dl: 'dindingzikir-Alhamdulillah-HighRes.jpeg' },
-  { ar: 'أَسْتَغْفِرُ ٱللَّٰهَ', title: 'Astaghfirullah', id: 'Aku memohon ampun — hening membersihkan hati', en: 'I seek forgiveness — stillness in the heart', thumb: '/images/dzikir/mockup-dzikir-astagfirullah-in themorning.jpeg', file: '/images/gratis/dzikir-astagfirullah.jpeg', dl: 'dindingzikir-Astaghfirullah-HighRes.jpeg' },
-  { ar: 'لَا إِلَٰهَ إِلَّا ٱللَّٰهُ', title: 'La Ilaha Illallah', id: 'Tiada tuhan selain Allah — muara ketenangan jiwa', en: 'No god except Allah — ultimate peace', thumb: '/images/dzikir/mockup-dzikir-lhailahailallah.jpeg', file: '/images/gratis/dzikir-tauhid.jpeg', dl: 'dindingzikir-LaIlahaIllallah-HighRes.jpeg' },
-
-
-
+  {
+    id: 'subhanallah-1',
+    lafaz: 'subhanallah',
+    variantId: 'Desain 01 • Shodo Ekspresif',
+    variantEn: 'Design 01 • Expressive Shodo',
+    ar: 'سُبْحَانَ ٱللَّٰهِ',
+    title: 'Subhanallah — Varian I',
+    idDesc: 'Mahasuci Allah — pengingat kesucian ciptaan-Nya',
+    enDesc: 'Glory be to Allah — awe in His creation',
+    thumb: '/images/gratis/dzikir-subhanallah.jpeg',
+    file: '/images/gratis/dzikir-subhanallah.jpeg',
+    dl: 'dindingzikir-Subhanallah-Varian1-HighRes.jpeg',
+  },
+  {
+    id: 'subhanallah-2',
+    lafaz: 'subhanallah',
+    variantId: 'Desain 02 • Wabi-Sabi Minimalis',
+    variantEn: 'Design 02 • Wabi-Sabi Minimalist',
+    ar: 'سُبْحَانَ ٱللَّٰهِ',
+    title: 'Subhanallah — Varian II',
+    idDesc: 'Komposisi ruang kosong lega untuk wallpaper & bingkai meja',
+    enDesc: 'Spacious negative-space layout for wallpaper & desk frames',
+    thumb: '/images/gratis/dzikir-subhanallah-2.jpeg',
+    file: '/images/gratis/dzikir-subhanallah-2.jpeg',
+    dl: 'dindingzikir-Subhanallah-Varian2-HighRes.jpeg',
+  },
+  {
+    id: 'subhanallah-3',
+    lafaz: 'subhanallah',
+    variantId: 'Desain 03 • Goresan Klasik Bebas',
+    variantEn: 'Design 03 • Free Classical Stroke',
+    ar: 'سُبْحَانَ ٱللَّٰهِ',
+    title: 'Subhanallah — Varian III',
+    idDesc: 'Keseimbangan anatomi huruf Arab dan tinta organik',
+    enDesc: 'Balanced Arabic letterforms with organic ink texture',
+    thumb: '/images/gratis/dzikir-subhanallah-3.jpeg',
+    file: '/images/gratis/dzikir-subhanallah-3.jpeg',
+    dl: 'dindingzikir-Subhanallah-Varian3-HighRes.jpeg',
+  },
+  {
+    id: 'alhamdulillah-1',
+    lafaz: 'alhamdulillah',
+    variantId: 'Desain 01 • Shodo Ekspresif',
+    variantEn: 'Design 01 • Expressive Shodo',
+    ar: 'ٱلْحَمْدُ لِلَّٰهِ',
+    title: 'Alhamdulillah — Varian I',
+    idDesc: 'Segala puji bagi Allah — cahaya syukur di rumah',
+    enDesc: 'All praise to Allah — light of gratitude',
+    thumb: '/images/gratis/dzikir-alhamdulillah.jpeg',
+    file: '/images/gratis/dzikir-alhamdulillah.jpeg',
+    dl: 'dindingzikir-Alhamdulillah-Varian1-HighRes.jpeg',
+  },
+  {
+    id: 'alhamdulillah-2',
+    lafaz: 'alhamdulillah',
+    variantId: 'Desain 02 • Wabi-Sabi Minimalis',
+    variantEn: 'Design 02 • Wabi-Sabi Minimalist',
+    ar: 'ٱلْحَمْدُ لِلَّٰهِ',
+    title: 'Alhamdulillah — Varian II',
+    idDesc: 'Nuansa lembut dan hangat untuk sudut ruang keluarga',
+    enDesc: 'Warm, gentle composition for family living spaces',
+    thumb: '/images/gratis/dzikir-alhamdulillah-2.jpeg',
+    file: '/images/gratis/dzikir-alhamdulillah-2.jpeg',
+    dl: 'dindingzikir-Alhamdulillah-Varian2-HighRes.jpeg',
+  },
+  {
+    id: 'alhamdulillah-3',
+    lafaz: 'alhamdulillah',
+    variantId: 'Desain 03 • Goresan Vertikal',
+    variantEn: 'Design 03 • Vertical Flow',
+    ar: 'ٱلْحَمْدُ لِلَّٰهِ',
+    title: 'Alhamdulillah — Varian III',
+    idDesc: 'Proporsi vertikal ideal untuk lockscreen ponsel',
+    enDesc: 'Vertical proportion tailored for phone lockscreens',
+    thumb: '/images/gratis/dzikir-alhamdulillah-3.jpeg',
+    file: '/images/gratis/dzikir-alhamdulillah-3.jpeg',
+    dl: 'dindingzikir-Alhamdulillah-Varian3-HighRes.jpeg',
+  },
+  {
+    id: 'astaghfirullah-1',
+    lafaz: 'astaghfirullah',
+    variantId: 'Desain 01 • Shodo Ekspresif',
+    variantEn: 'Design 01 • Expressive Shodo',
+    ar: 'أَسْتَغْفِرُ ٱللَّٰهَ',
+    title: 'Astaghfirullah — Varian I',
+    idDesc: 'Aku memohon ampun — hening membersihkan hati',
+    enDesc: 'I seek forgiveness — stillness in the heart',
+    thumb: '/images/gratis/dzikir-astagfirullah.jpeg',
+    file: '/images/gratis/dzikir-astagfirullah.jpeg',
+    dl: 'dindingzikir-Astaghfirullah-Varian1-HighRes.jpeg',
+  },
+  {
+    id: 'astaghfirullah-2',
+    lafaz: 'astaghfirullah',
+    variantId: 'Desain 02 • Kontemplasi Hening',
+    variantEn: 'Design 02 • Quiet Contemplation',
+    ar: 'أَسْتَغْفِرُ ٱللَّٰهَ',
+    title: 'Astaghfirullah — Varian II',
+    idDesc: 'Goresan ringan yang menenangkan suasana ruang kerja',
+    enDesc: 'Light, calming strokes for study and workspace walls',
+    thumb: '/images/gratis/dzikir-astagfirullah-2.jpeg',
+    file: '/images/gratis/dzikir-astagfirullah-2.jpeg',
+    dl: 'dindingzikir-Astaghfirullah-Varian2-HighRes.jpeg',
+  },
+  {
+    id: 'astaghfirullah-3',
+    lafaz: 'astaghfirullah',
+    variantId: 'Desain 03 • Tekstur Kertas Alami',
+    variantEn: 'Design 03 • Natural Paper Texture',
+    ar: 'أَسْتَغْفِرُ ٱللَّٰهَ',
+    title: 'Astaghfirullah — Varian III',
+    idDesc: 'Karakter serat organik bergaya Wabi-Sabi',
+    enDesc: 'Organic fiber character in Wabi-Sabi aesthetics',
+    thumb: '/images/gratis/dzikir-astagfirullah-3.jpeg',
+    file: '/images/gratis/dzikir-astagfirullah-3.jpeg',
+    dl: 'dindingzikir-Astaghfirullah-Varian3-HighRes.jpeg',
+  },
+  {
+    id: 'tauhid-1',
+    lafaz: 'tauhid',
+    variantId: 'Desain 01 • Shodo Ekspresif',
+    variantEn: 'Design 01 • Expressive Shodo',
+    ar: 'لَا إِلَٰهَ إِلَّا ٱللَّٰهُ',
+    title: 'La Ilaha Illallah — Varian I',
+    idDesc: 'Tiada tuhan selain Allah — muara ketenangan jiwa',
+    enDesc: 'No god except Allah — ultimate peace',
+    thumb: '/images/gratis/dzikir-tauhid.jpeg',
+    file: '/images/gratis/dzikir-tauhid.jpeg',
+    dl: 'dindingzikir-LaIlahaIllallah-Varian1-HighRes.jpeg',
+  },
+  {
+    id: 'tauhid-2',
+    lafaz: 'tauhid',
+    variantId: 'Desain 02 • Wabi-Sabi Minimalis',
+    variantEn: 'Design 02 • Wabi-Sabi Minimalist',
+    ar: 'لَا إِلَٰهَ إِلَّا ٱللَّٰهُ',
+    title: 'La Ilaha Illallah — Varian II',
+    idDesc: 'Tampilan bersih dan modern untuk cetak bingkai A4/A3',
+    enDesc: 'Clean, modern layout for A4/A3 home framing',
+    thumb: '/images/gratis/dzikir-tauhid-2.jpeg',
+    file: '/images/gratis/dzikir-tauhid-2.jpeg',
+    dl: 'dindingzikir-LaIlahaIllallah-Varian2-HighRes.jpeg',
+  },
+  {
+    id: 'tauhid-3',
+    lafaz: 'tauhid',
+    variantId: 'Desain 03 • Goresan Tegas',
+    variantEn: 'Design 03 • Bold Calligraphic',
+    ar: 'لَا إِلَٰهَ إِلَّا ٱللَّٰهُ',
+    title: 'La Ilaha Illallah — Varian III',
+    idDesc: 'Kontras tinta pekat sebagai pusat fokus ruangan',
+    enDesc: 'Deep ink contrast as a room focal point',
+    thumb: '/images/gratis/dzikir-tauhid-3.jpeg',
+    file: '/images/gratis/dzikir-tauhid-3.jpeg',
+    dl: 'dindingzikir-LaIlahaIllallah-Varian3-HighRes.jpeg',
+  },
 ];
 export default function TentangKami() {
   const { lang } = useLang();
   const isEn = lang === 'en';
   const [previewArt, setPreviewArt] = useState(null);
+  const [activeFreeTab, setActiveFreeTab] = useState('all');
+  const filteredFreeArtworks =
+    activeFreeTab === 'all'
+      ? FREE_ARTWORKS
+      : FREE_ARTWORKS.filter((item) => item.lafaz === activeFreeTab);
 
   return (
     <section id="tentang-kami" className="py-20 px-4 sm:px-6 lg:px-8 bg-[#FAF8F5] text-stone-800 border-t border-stone-200/70">
@@ -185,26 +347,71 @@ export default function TentangKami() {
           </div>
         </div>
 
-        <div id="sedekah-karya" className="mb-14 p-6 sm:p-8 bg-stone-100/90 rounded-2xl border border-stone-200">
-          <div className="text-center max-w-2xl mx-auto mb-8">
-            <p className="text-xs font-semibold tracking-[0.2em] uppercase text-emerald-800 mb-2">{isEn ? 'FREE DZIKIR ART • CHARITY EDITION' : 'SEDEKAH KARYA • UNDUH GRATIS'}</p>
-            <h3 className="text-2xl sm:text-3xl font-serif text-stone-900 mb-3">{isEn ? 'Free Calligraphy for Daily Remembrance' : 'Karya Dzikir Gratis untuk Menemani Hati'}</h3>
-            <p className="text-sm text-stone-600">{isEn ? 'Click any image to preview the full artwork, or download for free as phone wallpapers and personal home prints.' : 'Klik gambar untuk melihat wujud karya aslinya secara utuh, atau unduh langsung secara gratis untuk wallpaper ponsel maupun cetak pribadi di rumah.'}</p>
+                <div id="sedekah-karya" className="mb-14 p-6 sm:p-8 bg-stone-100/90 rounded-2xl border border-stone-200">
+          <div className="text-center max-w-2xl mx-auto mb-6">
+            <p className="text-xs font-semibold tracking-[0.2em] uppercase text-emerald-800 mb-2">
+              {isEn ? 'FREE DZIKIR ART • MULTI-DESIGN EDITION' : 'SEDEKAH KARYA • PILIHAN DESAIN GRATIS'}
+            </p>
+            <h3 className="text-2xl sm:text-3xl font-serif text-stone-900 mb-3">
+              {isEn ? 'Free Calligraphy for Daily Remembrance' : 'Karya Dzikir Gratis Sesuai Selera Ruang Anda'}
+            </h3>
+            <p className="text-sm text-stone-600">
+              {isEn
+                ? 'Select a dhikr phrase below to explore multiple artistic variations. Click any image to preview or download for free.'
+                : 'Pilih lafaz dzikir di bawah untuk melihat berbagai variasi desainnya. Klik gambar untuk melihat utuh atau unduh gratis.'}
+            </p>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {FREE_ARTWORKS.map((art) => (
-              <div key={art.title} className="bg-white rounded-xl overflow-hidden border border-stone-200 shadow-sm flex flex-col justify-between">
+
+          <div className="flex flex-wrap justify-center gap-2 mb-8">
+            {FREE_TABS.map((tab) => (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => setActiveFreeTab(tab.id)}
+                className={`px-4 py-2 rounded-full text-xs sm:text-sm font-medium border transition ${
+                  activeFreeTab === tab.id
+                    ? 'bg-emerald-800 text-white border-emerald-800'
+                    : 'bg-white text-stone-700 border-stone-300 hover:border-emerald-700'
+                }`}
+              >
+                {isEn ? tab.labelEn : tab.labelId}
+              </button>
+            ))}
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {filteredFreeArtworks.map((art) => (
+              <div key={art.id} className="bg-white rounded-xl overflow-hidden border border-stone-200 shadow-sm flex flex-col justify-between">
                 <div>
                   <div onClick={() => setPreviewArt(art)} className="aspect-square bg-stone-200 overflow-hidden cursor-pointer relative group">
                     <img src={art.thumb} alt={art.title} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
-                    <span className="absolute bottom-2 right-2 bg-black/65 text-white text-[10px] px-2 py-0.5 rounded">{isEn ? 'Preview' : 'Lihat Utuh'}</span>
+                    <span className="absolute top-2.5 left-2.5 bg-white/90 text-stone-800 text-[10px] font-semibold px-2.5 py-0.5 rounded-full">
+                      {isEn ? art.variantEn : art.variantId}
+                    </span>
+                    <span className="absolute bottom-2 right-2 bg-black/65 text-white text-[10px] px-2 py-0.5 rounded">
+                      {isEn ? 'Preview' : 'Lihat Utuh'}
+                    </span>
                   </div>
                   <div className="p-4">
                     <p dir="rtl" className="font-arabic text-xl text-amber-800 mb-1">{art.ar}</p>
                     <h4 className="font-serif font-bold text-stone-900 text-base">{art.title}</h4>
-                    <p className="text-xs text-stone-600 mt-1 leading-relaxed">{isEn ? art.en : art.id}</p>
+                    <p className="text-xs text-stone-600 mt-1 leading-relaxed">{isEn ? art.enDesc : art.idDesc}</p>
                   </div>
                 </div>
+                <div className="px-4 pb-4">
+                  <a href={art.file} download={art.dl} className="block w-full text-center py-2.5 px-3 bg-emerald-800 hover:bg-emerald-700 text-white text-xs font-semibold rounded-lg transition">
+                    {isEn ? '↓ Download Free' : '↓ Unduh Gratis'}
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <p className="text-center text-xs text-stone-500 mt-6">
+            {isEn ? 'Personal & non-commercial use only.' : 'Gratis untuk penggunaan pribadi & pengingat ibadah di rumah (tidak untuk diperjualbelikan kembali).'}
+          </p>
+        </div>
+
                 <div className="px-4 pb-4">
                   <a href={art.file} download={art.dl} className="block w-full text-center py-2.5 px-3 bg-emerald-800 hover:bg-emerald-700 text-white text-xs font-semibold rounded-lg transition">
                     {isEn ? '↓ Download Free' : '↓ Unduh Gratis'}
