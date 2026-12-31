@@ -490,7 +490,55 @@ export default function TentangKami() {
       {previewArt && (
         <div onClick={() => setPreviewArt(null)} className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-sm">
           <div onClick={(e) => e.stopPropagation()} className="relative max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-2xl bg-[#FAF8F5] p-5 text-stone-900 shadow-2xl">
-            <button type="button" onClick={() => setPreviewArt(null)} className="float-right flex h-8 w-8 items-center justify-center rounded-full bg-stone-900 text-xs text-white hover:bg-black">
+                       <button
+              type="button"
+              onClick={() => setPreviewArt(null)}
+              className="float-right flex h-8 w-8 items-center justify-center rounded-full bg-stone-900 text-xs text-white hover:bg-black"
+            >
               ✕
             </button>
+            <span className="inline-block rounded-full bg-emerald-800/10 px-3 py-0.5 text-[11px] font-medium text-emerald-900 mb-2">
+              {isEn ? previewArt.variantEn : previewArt.variantId}
+            </span>
+            <p dir="rtl" className="font-arabic text-2xl text-amber-800">
+              {previewArt.ar}
+            </p>
+            <h4 className="font-serif text-xl font-bold">{previewArt.title}</h4>
+            <p className="text-xs text-stone-600 mt-1 mb-4">
+              {isEn ? previewArt.en : previewArt.id}
+            </p>
+            <img
+              src={previewArt.file}
+              alt={previewArt.title}
+              className="w-full max-h-[55vh] object-contain rounded-xl border border-stone-200 bg-white mb-4"
+            />
+            <div className="space-y-2.5">
+              <a
+                href={previewArt.file}
+                download={previewArt.dl}
+                className="block w-full text-center py-3 px-4 bg-emerald-800 hover:bg-emerald-700 text-white text-sm font-semibold rounded-xl transition"
+              >
+                {isEn ? '↓ Download High-Res File (Free)' : '↓ Unduh File Asli Resolusi Tinggi (Gratis)'}
+              </a>
+              <a
+                href={`${LINKS.whatsapp}?text=${encodeURIComponent(
+                  isEn
+                    ? `Assalamu'alaikum dindingzikir, I downloaded the free "${previewArt.title}" design and would like to inquire about ordering a framed Art Print or original hand-painted version.`
+                    : `Assalamu'alaikum dindingzikir, saya baru mengunduh file gratis "${previewArt.title}" dan tertarik memesan versi cetak berbingkai (Art Print) atau lukisan tangan aslinya.`
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block w-full text-center py-2.5 px-4 border border-[#8B5E3C] text-[#8B5E3C] hover:bg-[#8B5E3C] hover:text-white text-xs font-semibold rounded-xl transition"
+              >
+                {isEn
+                  ? 'Want a Framed Print or Original Painting? Consult via WA →'
+                  : 'Ingin Versi Cetak Berbingkai atau Lukisan Asli? Tanya via WA →'}
+              </a>
+            </div>
+          </div>
+        </div>
+      )}
+    </section>
+  );
+}
 
