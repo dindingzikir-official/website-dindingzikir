@@ -12,6 +12,7 @@ import Katalog from "@/components/site/Katalog";
 import Galeri from "@/components/site/Galeri";
 import Testimoni from "@/components/site/Testimoni";
 import Jurnal from "@/components/site/Jurnal";
+import PaymentSection from "@/components/site/PaymentSection";
 import Footer from "@/components/site/Footer";
 import PromoModal from "@/components/site/PromoModal";
 import { LanguageProvider } from "@/context/LanguageContext";
@@ -66,6 +67,7 @@ function Site() {
         <FaqKebijakan />
         <Jurnal />
         <Testimoni />
+        <PaymentSection />
       </main>
       <Footer />
       <PromoModal open={promoOpen} onClose={() => setPromoOpen(false)} />
