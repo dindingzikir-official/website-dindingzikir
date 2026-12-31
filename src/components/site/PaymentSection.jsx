@@ -80,7 +80,7 @@ export default function PaymentSection() {
                 {copiedId === "paypal" ? "Tersalin ✓" : "Salin / Copy"}
               </button>
             </div>
-            <a
+             <a
               href="https://paypal.me"
               target="_blank"
               rel="noopener noreferrer"
@@ -106,4 +106,3 @@ export default function PaymentSection() {
     </section>
   );
 }
-
