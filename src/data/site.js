@@ -85,7 +85,7 @@ export const PRODUCTS = [
     desc: "Promo Awal Tahun 2027! 12 pilar kaligrafi Shodo seri Self Mastery (Niyat hingga Khalastu) dalam format Digital File 300 DPI siap cetak. Halaman ilustrasi dirancang tanpa tulisan nama bulan sehingga tetap abadi dibingkai sebagai hiasan dinding setelah tahun berganti. Tersedia versi A5 Kalender Meja & A4 Wall Art ($5 USD Global).",
     desc_en: "New Year 2027 Special! 12 Shodo calligraphy pillars of the Self Mastery series (Niyat to Khalastu) in 300 DPI print-ready Digital File format. Illustration pages are designed without month names so they remain timeless framed wall art long after 2027. Includes A5 Desk Calendar & A4 Wall Art editions ($5 USD Global).",
     base: 36000,
-    texture: "/images/calendar2027/calendar-self-mastery2027-cover.jpg",
+    texture: "/images/calendar2027/calendar-self-mastery2027-cover.jpg?v=2",
     texture2: "/images/calendar2027/calendar-self-mastery2027-preview.jpg",
     frame: "border-[12px] border-[#8B5E3C]",
     art: "text-[#1F1D1B]",
