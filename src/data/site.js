@@ -71,7 +71,7 @@ export const ZIKR = [
 export const TRIPTYCH = ["سُبْحَانَ ٱللَّٰهِ", "ٱلْحَمْدُ لِلَّٰهِ", "ٱللَّٰهُ أَكْبَرُ"];
 
 export const PRODUCTS = [
-    {
+  {
     id: "kalender-2027",
     series: "Digital Edition 2027",
     series_en: "2027 Digital Edition",
@@ -91,8 +91,9 @@ export const PRODUCTS = [
     art: "text-[#1F1D1B]",
     seal: "2027",
   },
-
+  {
     id: "custom-boss",
+
     series: "Custom Spesial",
     series_en: "Special Custom",
     tag: "BISA CUSTOM NAMA - KHUSUS",
