@@ -71,7 +71,27 @@ export const ZIKR = [
 export const TRIPTYCH = ["سُبْحَانَ ٱللَّٰهِ", "ٱلْحَمْدُ لِلَّٰهِ", "ٱللَّٰهُ أَكْبَرُ"];
 
 export const PRODUCTS = [
-  {
+    {
+    id: "kalender-2027",
+    series: "Digital Edition 2027",
+    series_en: "2027 Digital Edition",
+    tag: "BARU • DIGITAL FILE 300 DPI",
+    tag_en: "NEW • 300 DPI DIGITAL FILE",
+    arabic: "2027",
+    name: "Kalender Meja 2027 — The Inner Pilgrimage (Self Mastery)",
+    name_en: "2027 Desk Calendar — The Inner Pilgrimage (Self Mastery)",
+    medium: "Digital File PDF Siap Cetak (A5 Meja + A4 Wall Art) • 26 Halaman",
+    medium_en: "Print-Ready PDF Digital File (A5 Desk + A4 Wall Art) • 26 Pages",
+    desc: "12 pilar kaligrafi Shodo seri Self Mastery (Niyat hingga Khalastu) dalam format Digital File 300 DPI siap cetak. Halaman ilustrasi dirancang tanpa tulisan nama bulan sehingga tetap abadi dibingkai sebagai hiasan dinding setelah tahun berganti. Tersedia versi A5 Kalender Meja & A4 Wall Art ($9 USD Global).",
+    desc_en: "12 Shodo calligraphy pillars of the Self Mastery series (Niyat to Khalastu) in 300 DPI print-ready Digital File format. Illustration pages are designed without month names so they remain timeless framed wall art long after 2027. Includes A5 Desk Calendar & A4 Wall Art editions ($9 USD Global).",
+    base: 89000,
+    texture: "/images/calendar2027/calendar-self-mastery2027-cover.jpg",
+    texture2: "/images/calendar2027/calendar-self-mastery2027-mockup.jpg",
+    frame: "border-[12px] border-[#8B5E3C]",
+    art: "text-[#1F1D1B]",
+    seal: "2027",
+  },
+
     id: "custom-boss",
     series: "Custom Spesial",
     series_en: "Special Custom",
