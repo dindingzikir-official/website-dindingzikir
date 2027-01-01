@@ -60,8 +60,8 @@ const FREE_ARTWORKS = [
     title: 'Subhanallah — Varian II',
     id: 'Komposisi ruang kosong lega untuk wallpaper & bingkai meja',
     en: 'Spacious negative-space layout for wallpaper & desk frames',
-    thumb: '/images/gratis/dzikir-subhanallah-2.jpeg',
-    file: '/images/gratis/dzikir-subhanallah-2.jpeg',
+    thumb: '/images/gratis/dzikir-subhanallah2.jpeg',
+    file: '/images/gratis/dzikir-subhanallah2.jpeg',
     dl: 'dindingzikir-Subhanallah-Varian2-HighRes.jpeg',
   },
   {
@@ -73,8 +73,8 @@ const FREE_ARTWORKS = [
     title: 'Subhanallah — Varian III',
     id: 'Keseimbangan anatomi huruf Arab dan tinta organik',
     en: 'Balanced Arabic letterforms with organic ink texture',
-    thumb: '/images/gratis/dzikir-subhanallah-3.jpeg',
-    file: '/images/gratis/dzikir-subhanallah-3.jpeg',
+    thumb: '/images/gratis/dzikir-subhanallah3.jpeg',
+    file: '/images/gratis/dzikir-subhanallah3.jpeg',
     dl: 'dindingzikir-Subhanallah-Varian3-HighRes.jpeg',
   },
   {
@@ -99,8 +99,8 @@ const FREE_ARTWORKS = [
     title: 'Alhamdulillah — Varian II',
     id: 'Nuansa lembut dan hangat untuk sudut ruang keluarga',
     en: 'Warm, gentle composition for family living spaces',
-    thumb: '/images/gratis/dzikir-alhamdulillah-2.jpeg',
-    file: '/images/gratis/dzikir-alhamdulillah-2.jpeg',
+    thumb: '/images/gratis/dzikir-alhamdulillah2.jpeg',
+    file: '/images/gratis/dzikir-alhamdulillah2.jpeg',
     dl: 'dindingzikir-Alhamdulillah-Varian2-HighRes.jpeg',
   },
   {
@@ -112,8 +112,8 @@ const FREE_ARTWORKS = [
     title: 'Alhamdulillah — Varian III',
     id: 'Proporsi vertikal ideal untuk lockscreen ponsel',
     en: 'Vertical proportion tailored for phone lockscreens',
-    thumb: '/images/gratis/dzikir-alhamdulillah-3.jpeg',
-    file: '/images/gratis/dzikir-alhamdulillah-3.jpeg',
+    thumb: '/images/gratis/dzikir-alhamdulillah3.jpeg',
+    file: '/images/gratis/dzikir-alhamdulillah3.jpeg',
     dl: 'dindingzikir-Alhamdulillah-Varian3-HighRes.jpeg',
   },
   {
@@ -138,8 +138,8 @@ const FREE_ARTWORKS = [
     title: 'Astaghfirullah — Varian II',
     id: 'Goresan ringan yang menenangkan suasana ruang kerja',
     en: 'Light, calming strokes for study and workspace walls',
-    thumb: '/images/gratis/dzikir-astagfirullah-2.jpeg',
-    file: '/images/gratis/dzikir-astagfirullah-2.jpeg',
+    thumb: '/images/gratis/dzikir-astagfirullah2.jpeg',
+    file: '/images/gratis/dzikir-astagfirullah2.jpeg',
     dl: 'dindingzikir-Astaghfirullah-Varian2-HighRes.jpeg',
   },
   {
@@ -151,8 +151,8 @@ const FREE_ARTWORKS = [
     title: 'Astaghfirullah — Varian III',
     id: 'Karakter serat organik bergaya Wabi-Sabi',
     en: 'Organic fiber character in Wabi-Sabi aesthetics',
-    thumb: '/images/gratis/dzikir-astagfirullah-3.jpeg',
-    file: '/images/gratis/dzikir-astagfirullah-3.jpeg',
+    thumb: '/images/gratis/dzikir-astagfirullah3.jpeg',
+    file: '/images/gratis/dzikir-astagfirullah3.jpeg',
     dl: 'dindingzikir-Astaghfirullah-Varian3-HighRes.jpeg',
   },
   {
@@ -177,8 +177,8 @@ const FREE_ARTWORKS = [
     title: 'La Ilaha Illallah — Varian II',
     id: 'Tampilan bersih dan modern untuk cetak bingkai A4/A3',
     en: 'Clean, modern layout for A4/A3 home framing',
-    thumb: '/images/gratis/dzikir-tauhid-2.jpeg',
-    file: '/images/gratis/dzikir-tauhid-2.jpeg',
+    thumb: '/images/gratis/dzikir-tauhid2.jpeg',
+    file: '/images/gratis/dzikir-tauhid2.jpeg',
     dl: 'dindingzikir-LaIlahaIllallah-Varian2-HighRes.jpeg',
   },
   {
@@ -190,11 +190,12 @@ const FREE_ARTWORKS = [
     title: 'La Ilaha Illallah — Varian III',
     id: 'Kontras tinta pekat sebagai pusat fokus ruangan',
     en: 'Deep ink contrast as a room focal point',
-    thumb: '/images/gratis/dzikir-tauhid-3.jpeg',
-    file: '/images/gratis/dzikir-tauhid-3.jpeg',
+    thumb: '/images/gratis/dzikir-tauhid3.jpeg',
+    file: '/images/gratis/dzikir-tauhid3.jpeg',
     dl: 'dindingzikir-LaIlahaIllallah-Varian3-HighRes.jpeg',
   },
 ];
+
 export default function TentangKami() {
   const { lang } = useLang();
   const isEn = lang === 'en';
